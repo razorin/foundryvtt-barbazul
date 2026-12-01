@@ -1,0 +1,19 @@
+<div class="bb-chat-card bb-chat-anillo">
+  <header class="bb-chat-header">
+    <img class="bb-chat-medallion" src="systems/barbazul/assets/icons/ring.svg" alt="" />
+    <div class="bb-chat-titles">
+      <span class="bb-chat-cat">{{localize "BARBAZUL.Anillo.Titulo"}}</span>
+      <h3>{{nueva.name}}</h3>
+    </div>
+  </header>
+  {{#if renuncia}}
+    <p class="bb-chat-trigger">
+      <strong>{{anterior.name}}</strong> renuncia voluntariamente al anillo y se lo entrega a <strong>{{nueva.name}}</strong>.
+      <em>{{anterior.name}} es inmune al trauma hasta que el anillo vuelva a pasar.</em>
+    </p>
+  {{else}}
+    <p class="bb-chat-trigger">
+      El anillo de bodas pasa a manos de <strong>{{nueva.name}}</strong>, que ahora controla el cuerpo y los actos de la Novia.
+    </p>
+  {{/if}}
+</div>

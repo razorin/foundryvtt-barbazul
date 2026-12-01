@@ -1,0 +1,24 @@
+# Documentación local / PDFs del juego
+_docs/
+
+# Artefactos de empaquetado / releases locales
+dist/
+*.zip
+
+# Dependencias y entornos locales
+node_modules/
+.env
+.env.*
+
+# Archivos temporales de LevelDB (se conservan CURRENT, MANIFEST-*, *.ldb y *.log de datos)
+packs/*/LOCK
+packs/*/LOG
+packs/*/LOG.old
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

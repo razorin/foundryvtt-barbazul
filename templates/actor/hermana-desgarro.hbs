@@ -1,0 +1,27 @@
+<section class="tab bb-tab-panel bb-desgarro-panel {{tab.cssClass}}" data-group="primary" data-tab="desgarro">
+  <div class="bb-shattered-plate">
+    <img class="bb-crest-mini" src="systems/barbazul/assets/ornaments/keyhole-crest-ivory.webp" alt="" />
+    <h2 class="bb-shattered-title">{{#if system.arquetipoNombre}}{{system.arquetipoNombre}}{{else}}{{actor.name}}{{/if}}</h2>
+
+    <p class="bb-shattered-instruction">
+      {{localize "BARBAZUL.Desgarro.InstruccionLeer"}}
+    </p>
+
+    <blockquote class="bb-shattered-passage">
+      {{pasajeDesgarro}}
+    </blockquote>
+
+    <button type="button" class="bb-btn-ivory" data-action="anunciarDesgarro">
+      <i class="fas fa-scroll"></i> {{localize "BARBAZUL.Desgarro.RecitarChat"}}
+    </button>
+
+    <div class="bb-shattered-guide">
+      <p>{{localize "BARBAZUL.Desgarro.InstruccionFallo"}}</p>
+      <ul class="bb-key-list bb-key-list-ivory">
+        {{#each pautasDesgarro as |pauta|}}
+          <li>{{pauta}}</li>
+        {{/each}}
+      </ul>
+    </div>
+  </div>
+</section>

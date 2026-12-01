@@ -1,0 +1,527 @@
+[
+  {
+    "_id": "bbMovDoncella001",
+    "name": "Cuidar a Alguien",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/medallions/doncella.webp",
+    "system": {
+      "categoria": "doncella",
+      "libretoOrigen": "",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando cuides a alguien (sirviente u horror), alivias su sufrimiento y frenas su tormento, aunque puede que exija una prueba de tu sinceridad.",
+      "descripcion": "<p>Muestra compasión o cuidado hacia un sirviente u horror al que desees calmar o tranquilizar. Cualquier Hermana puede activar un movimiento de doncella en cualquier momento.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": false, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": false
+    }
+  },
+  {
+    "_id": "bbMovDoncella002",
+    "name": "Examinar un Objeto Misterioso",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/medallions/doncella.webp",
+    "system": {
+      "categoria": "doncella",
+      "libretoOrigen": "",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando examines un objeto misterioso de una habitación, haz dos preguntas:",
+      "descripcion": "<p>Se activa cuando la Novia toca, desempolva, recoge o examina físicamente un objeto que ha llamado su atención.</p>",
+      "opciones": [
+        "¿De quién es?",
+        "¿Qué recuerdos encierra?",
+        "¿Qué tiene de único o extraño?",
+        "¿Por qué lo conserva Barbazul?"
+      ],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": false, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": false
+    }
+  },
+  {
+    "_id": "bbMovDoncella003",
+    "name": "Desvelar el Peligro",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/medallions/doncella.webp",
+    "system": {
+      "categoria": "doncella",
+      "libretoOrigen": "",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando desveles el peligro de una situación tensa, haz una pregunta:",
+      "descripcion": "<p>Permite a la Novia evaluar de nuevo el lugar donde se encuentra y su seguridad cuando se siente vulnerable o amenazada.</p>",
+      "opciones": [
+        "¿Qué acecha a la Novia en la oscuridad?",
+        "¿Qué trampas le han puesto a la Novia?",
+        "¿Qué exige este lugar de la Novia?",
+        "¿Qué horror se oculta aquí de la Novia?"
+      ],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": false, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": false
+    }
+  },
+  {
+    "_id": "bbMovAnillo00001",
+    "name": "Temblar de Miedo",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/medallions/anillo.webp",
+    "system": {
+      "categoria": "anillo",
+      "libretoOrigen": "",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando tiembles de miedo, nombra aquello que más temes que suceda; la Guardesa te dirá por qué es aún peor de lo que temías. Conserva el anillo y elige dos de estas opciones, o pásalo y elige una:",
+      "descripcion": "<p>Se activa cuando el jugador de la Hermana con el anillo se retuerce, se estremece o expresa su descontento ante la escena.</p>",
+      "opciones": [
+        "Infecta a la Novia con su perversión.",
+        "Atrapa a la Novia entre sus garras.",
+        "Te habla. Márcate un trauma… Solo tú, Hermana."
+      ],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": true, "marcarTrauma": true, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": false
+    }
+  },
+  {
+    "_id": "bbMovAnillo00002",
+    "name": "Acariciar un Horror",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/medallions/anillo.webp",
+    "system": {
+      "categoria": "anillo",
+      "libretoOrigen": "",
+      "tirada": "sangre",
+      "modificadorExtra": 0,
+      "activador": "Cuando acaricies un horror, tira +Sangre.",
+      "descripcion": "<p>El gesto debe ser físico, cariñoso, suave, sensual o mostrar vulnerabilidad. Tras hacer un movimiento de anillo, pásaselo a otra Hermana.</p>",
+      "opciones": [],
+      "resultado10": "<p><strong>10+:</strong> El horror es dominado por tu caricia y se busca otra víctima.</p>",
+      "resultado79": "<p><strong>7–9:</strong> El horror es dominado por tu caricia, pero solo se busca otra víctima si colaboras de alguna manera.</p>",
+      "resultado6": "<p><strong>6−:</strong> La Guardesa asume el control y dicta lo que sucede.</p>",
+      "acciones": { "pasarAnillo": true, "marcarTrauma": false, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": false
+    }
+  },
+  {
+    "_id": "bbMovAnillo00003",
+    "name": "Sucumbir a la Violencia",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/medallions/anillo.webp",
+    "system": {
+      "categoria": "anillo",
+      "libretoOrigen": "",
+      "tirada": "carne",
+      "modificadorExtra": 0,
+      "activador": "Cuando sucumbas a la violencia, tira +Carne.",
+      "descripcion": "<p>Debes tener el deseo concreto de hacer daño físico a otro ser vivo. Tras hacer un movimiento de anillo, pásaselo a otra Hermana.</p>",
+      "opciones": [
+        "Incapacitarla",
+        "Silenciarla",
+        "Mutilarla"
+      ],
+      "resultado10": "<p><strong>10+:</strong> Inflige trauma y elige una opción para tu víctima (<em>Incapacitarla</em>, <em>Silenciarla</em> o <em>Mutilarla</em>).</p>",
+      "resultado79": "<p><strong>7–9:</strong> Inflige trauma, elige una opción para tu víctima y elige también una consecuencia: <em>Tu vulnerabilidad te expone al trauma</em> o <em>Tu descuido te deja en una situación delicada</em>.</p>",
+      "resultado6": "<p><strong>6−:</strong> La Guardesa asume el control y dicta lo que sucede.</p>",
+      "acciones": { "pasarAnillo": true, "marcarTrauma": true, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": false
+    }
+  },
+  {
+    "_id": "bbMovAnillo00004",
+    "name": "Pedir Auxilio",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/medallions/anillo.webp",
+    "system": {
+      "categoria": "anillo",
+      "libretoOrigen": "",
+      "tirada": "entereza",
+      "modificadorExtra": 0,
+      "activador": "Cuando te derrumbes y pidas auxilio, tira +Entereza.",
+      "descripcion": "<p>Confiesa en voz alta tus limitaciones cuando algo supera a la Novia. Tras hacer un movimiento de anillo, pásaselo a otra Hermana.</p>",
+      "opciones": [],
+      "resultado10": "<p><strong>10+:</strong> Un sirviente de la casa viene a ofrecerte su ayuda y calmar tu histeria.</p>",
+      "resultado79": "<p><strong>7–9:</strong> Un sirviente te ayuda, pero antes necesita una prueba de tu lealtad a Barbazul.</p>",
+      "resultado6": "<p><strong>6−:</strong> La Guardesa asume el control y dicta lo que sucede.</p>",
+      "acciones": { "pasarAnillo": true, "marcarTrauma": false, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": false
+    }
+  },
+  {
+    "_id": "bbMovAnillo00005",
+    "name": "Renunciar al Anillo",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/medallions/anillo.webp",
+    "system": {
+      "categoria": "anillo",
+      "libretoOrigen": "",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando renuncies al anillo voluntariamente, entrégaselo a la siguiente Hermana. Eres inmune al trauma hasta que esa Hermana pase de nuevo el anillo.",
+      "descripcion": "<p>Cedes el control de la Novia a otra Hermana para quedar a salvo del trauma hasta el próximo relevo del anillo.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": false, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": true },
+      "secreto": false
+    }
+  },
+  {
+    "_id": "bbMovSalida00001",
+    "name": "Escapar",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/medallions/salida.webp",
+    "system": {
+      "categoria": "salida",
+      "libretoOrigen": "",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando intentes escapar sin proponer una verdad, la Guardesa te ofrecerá un trato difícil o una fea elección. Si pagas el precio, escapas.",
+      "descripcion": "<p>Huyes de la habitación sin obtener ninguna prenda. Necesitas una oportunidad que te lo permita. Tras salir, pasa el anillo a otra Hermana.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": true, "marcarTrauma": false, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": false
+    }
+  },
+  {
+    "_id": "bbMovSalida00002",
+    "name": "Proponer una Verdad",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/medallions/salida.webp",
+    "system": {
+      "categoria": "salida",
+      "libretoOrigen": "",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando propongas una verdad sobre una habitación, explica qué crees que sucedió en la habitación, a quién y por qué. A continuación, describe la prenda que tomas para respaldar tu interpretación de lo allí sucedido y pon una cruz en el marcador correspondiente.",
+      "descripcion": "<p>Solo la Hermana con el anillo puede proponer una verdad y elegir qué prenda lleva consigo. Después, pasa el anillo a otra Hermana.</p>",
+      "opciones": [
+        "Prenda de Fidelidad: estás más cerca de demostrar que hiciste bien en depositar tu confianza en tu esposo; cúrate un trauma.",
+        "Prenda de Deslealtad: estás más cerca de demostrar que tus terribles sospechas sobre tu esposo son ciertas; márcate un trauma."
+      ],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": true, "marcarTrauma": false, "curarTrauma": false, "proponerVerdad": true, "renunciarAnillo": false },
+      "secreto": false
+    }
+  },
+  {
+    "_id": "bbCaraBruja00001",
+    "name": "La Médium (Bruja)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "bruja",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Derrama tu sangre para comulgar con los horrores de la habitación. Márcate un trauma y la Guardesa te susurrará algunas cosas que sucedieron aquí. Puede que te haga una o dos preguntas; contéstalas.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Bruja</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": true, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraBruja00002",
+    "name": "La Parca (Bruja)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "bruja",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando una Hermana se desgarre, aliméntate de un trozo del alma de la Novia y cúrate dos traumas.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Bruja</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": false, "curarTrauma": true, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraBruja00003",
+    "name": "La Víbora (Bruja)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "bruja",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando cuides a un sirviente envenenándolo con tus mentiras, se ahoga con tus palabras y muere.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Bruja</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": false, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraFatale0001",
+    "name": "La Araña (Fatale)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "fatale",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Tu belleza y encanto te proporcionan aquello que desees. Cuando uses tus artimañas femeninas para someter a un sirviente o a un horror, este te cuenta un secreto sobre Barbazul o la casa. Márcate un trauma para hacer una pregunta relacionada.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Fatale</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": true, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraFatale0002",
+    "name": "La Bailarina (Fatale)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "fatale",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Quítate una prenda de ropa para cuidar a alguien. Pierdes la prenda para siempre, pero sacias el apetito del horror o sirviente hasta que la Novia vuelva a hablar.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Fatale</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": false, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraFatale0003",
+    "name": "La Señora (Fatale)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "fatale",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Tú eres quien de verdad manda aquí. Márcate un trauma para quitarle el anillo a tu Hermana.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Fatale</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": true, "marcarTrauma": true, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraFuria00001",
+    "name": "La Bruta (Furia)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "furia",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando examines un objeto misterioso rompiéndolo, haz una pregunta adicional sobre este. Su esencia permanece en la habitación, pero ya no podrá ser examinado por ninguna Hermana.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Furia</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": false, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraFuria00002",
+    "name": "El Escudo (Furia)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "furia",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando una de tus Hermanas se marque un trauma, explícale por qué es culpa suya y luego pregúntale si te cree. Si te cree, se marca un trauma menos. Si rechaza tu explicación, márcate un trauma al experimentar la vergüenza de tu propia impotencia.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Furia</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": true, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraFuria00003",
+    "name": "El Gallo (Furia)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "furia",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Márcate un trauma para dar una orden directa a un PNJ. Este la sigue, pero elige una opción: Tu orden…",
+      "descripcion": "<p>Movimiento de cara de la <strong>Furia</strong>.</p>",
+      "opciones": [
+        "…se lleva a cabo al pie de la letra y más allá.",
+        "…es abrumadora y se ejecuta de manera torpe.",
+        "…está fuera de su alcance y un tercero interviene para llevarla a cabo."
+      ],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": true, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraMadre00001",
+    "name": "La Intercesora (Madre)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "madre",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando insistas en que un sirviente u horror masculino merece más poder del que actualmente tiene y le haces un regalo, has encontrado a tu campeón. Cúrate un trauma.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Madre</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": false, "curarTrauma": true, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraMadre00002",
+    "name": "La Mártir (Madre)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "madre",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Llevarás tu amor a los confines de este mundo. Cuando le perdones sus pecados a una Hermana, márcate un trauma para curarle dos.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Madre</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": true, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraMadre00003",
+    "name": "La Osa (Madre)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "madre",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando una Hermana provoque un trauma, puedes intervenir y castigar a la Hermana que realmente se lo merezca. Dile a la Hermana culpable que se marque el trauma, en lugar de la otra. Tú también te marcas un trauma, ya que resulta evidente que fuiste incapaz de evitar la situación.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Madre</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": true, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraVirgen0001",
+    "name": "El Lirio (Virgen)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "virgen",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Tu belleza es una vela en la oscuridad. Cuando cuides a alguien mostrándole algo hermoso, no tienes que demostrarle tu sinceridad.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Virgen</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": false, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraVirgen0002",
+    "name": "La Polilla (Virgen)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "virgen",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando examines un objeto misterioso exponiéndote a un peligro inmediato, la Guardesa te hará una pregunta de la lista del movimiento. Lo que respondas se convierte en verdad. Márcate un trauma para responder una segunda pregunta.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Virgen</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": true, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  },
+  {
+    "_id": "bbCaraVirgen0003",
+    "name": "La Víctima (Virgen)",
+    "type": "movimiento",
+    "img": "systems/barbazul/assets/icons/cara.svg",
+    "system": {
+      "categoria": "cara",
+      "libretoOrigen": "virgen",
+      "tirada": "ninguna",
+      "modificadorExtra": 0,
+      "activador": "Cuando acaricies un horror invitándolo a acercarse, márcate un trauma para obtener un 10+ en lugar de tirar los dados.",
+      "descripcion": "<p>Movimiento de cara de la <strong>Virgen</strong>.</p>",
+      "opciones": [],
+      "resultado10": "",
+      "resultado79": "",
+      "resultado6": "",
+      "acciones": { "pasarAnillo": false, "marcarTrauma": true, "curarTrauma": false, "proponerVerdad": false, "renunciarAnillo": false },
+      "secreto": true
+    }
+  }
+]

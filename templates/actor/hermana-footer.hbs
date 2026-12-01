@@ -1,0 +1,13 @@
+<footer class="bb-trauma-footer">
+  <div class="bb-trauma-ribbon">
+    <span class="bb-trauma-title">{{localize "BARBAZUL.Trauma.Marcador"}}</span>
+    <div class="bb-trauma-hearts">
+      {{#each traumaPips as |pip|}}
+        <button type="button" class="bb-heart-btn {{#if pip.filled}}is-filled{{/if}}" data-action="setTrauma" data-index="{{pip.index}}" title="{{localize 'BARBAZUL.Trauma.Nivel'}} {{pip.index}}/{{../system.trauma.max}}">
+          <img src="systems/barbazul/assets/medallions/trauma.webp" alt="Trauma {{pip.index}}" />
+        </button>
+      {{/each}}
+    </div>
+    <span class="bb-trauma-count">{{system.trauma.value}} / {{system.trauma.max}}</span>
+  </div>
+</footer>

@@ -1,0 +1,275 @@
+<section class="bb-item-body">
+  {{!-- LIBRETO (Arquetipo de Hermana arrastrable y personalizable) --}}
+  {{#if esLibreto}}
+    <div class="bb-section-block">
+      <div class="bb-inline-fields">
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Libreto.Clave"}}</span>
+          <input type="text" name="system.clave" value="{{system.clave}}" placeholder="bruja, fatale, personalizada…" />
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Libreto.AtributoFijo"}} (+1)</span>
+          <select name="system.atributoFijo">
+            {{#each atributosSelect as |a|}}
+              <option value="{{a.key}}" {{#if a.selected}}selected{{/if}}>{{a.label}}</option>
+            {{/each}}
+          </select>
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Libreto.AspectoClave"}}</span>
+          <select name="system.aspectoClave">
+            {{#each aspectosSelect as |a|}}
+              <option value="{{a.key}}" {{#if a.selected}}selected{{/if}}>{{a.label}}</option>
+            {{/each}}
+          </select>
+        </label>
+        <label class="bb-field bb-field-sm">
+          <span>{{localize "BARBAZUL.Libreto.TraumaMax"}}</span>
+          <input type="number" name="system.traumaMax" value="{{system.traumaMax}}" min="1" max="10" />
+        </label>
+      </div>
+
+      <label class="bb-field">
+        <span>{{localize "BARBAZUL.Libreto.Cita"}}</span>
+        <textarea name="system.cita" rows="2">{{system.cita}}</textarea>
+      </label>
+
+      <div class="bb-inline-fields">
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Libreto.PreguntaFisica1"}}</span>
+          <input type="text" name="system.preguntaFisica1" value="{{system.preguntaFisica1}}" />
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Libreto.PreguntaFisica2"}}</span>
+          <input type="text" name="system.preguntaFisica2" value="{{system.preguntaFisica2}}" />
+        </label>
+      </div>
+    </div>
+
+    <div class="bb-section-block">
+      <div class="bb-section-head">
+        <h2>{{localize "BARBAZUL.Lazos.Titulo"}}</h2>
+      </div>
+      <label class="bb-field">
+        <span>{{localize "BARBAZUL.Libreto.LazoIntro"}}</span>
+        <input type="text" name="system.lazoIntro" value="{{system.lazoIntro}}" />
+      </label>
+      <div class="bb-inline-fields">
+        <label class="bb-field">
+          <span>Lazo 1 (antes del nombre)</span>
+          <input type="text" name="system.lazo1Antes" value="{{system.lazo1Antes}}" />
+        </label>
+        <label class="bb-field">
+          <span>Lazo 1 (después del nombre)</span>
+          <input type="text" name="system.lazo1Despues" value="{{system.lazo1Despues}}" />
+        </label>
+      </div>
+      <div class="bb-inline-fields">
+        <label class="bb-field">
+          <span>Lazo 2 (antes del nombre)</span>
+          <input type="text" name="system.lazo2Antes" value="{{system.lazo2Antes}}" />
+        </label>
+        <label class="bb-field">
+          <span>Lazo 2 (después del nombre)</span>
+          <input type="text" name="system.lazo2Despues" value="{{system.lazo2Despues}}" />
+        </label>
+      </div>
+    </div>
+
+    <div class="bb-section-block">
+      <div class="bb-section-head">
+        <h2>{{localize "BARBAZUL.Libreto.CarasIncluidas"}}</h2>
+        {{#if editable}}
+          <button type="button" class="bb-btn-subtle" data-action="addCara">
+            <i class="fas fa-plus"></i> {{localize "BARBAZUL.Caras.Agregar"}}
+          </button>
+        {{/if}}
+      </div>
+      {{#each caras as |cara|}}
+        <div class="bb-subcard">
+          <div class="bb-subcard-head">
+            <input type="text" name="system.caras.{{cara.index}}.nombre" value="{{cara.nombre}}" placeholder="{{localize 'BARBAZUL.Caras.Nombre'}}" />
+            {{#if ../editable}}
+              <button type="button" class="bb-icon-btn bb-danger" data-action="removeCara" data-index="{{cara.index}}">
+                <i class="fas fa-trash"></i>
+              </button>
+            {{/if}}
+          </div>
+          <textarea name="system.caras.{{cara.index}}.activador" rows="2" placeholder="{{localize 'BARBAZUL.Movimientos.Activador'}}">{{cara.activador}}</textarea>
+          <div class="bb-checkbox-row">
+            <label><input type="checkbox" name="system.caras.{{cara.index}}.marcarTrauma" {{checked cara.marcarTrauma}} /> {{localize "BARBAZUL.Acciones.BotonMarcarTrauma"}}</label>
+            <label><input type="checkbox" name="system.caras.{{cara.index}}.curarTrauma" {{checked cara.curarTrauma}} /> {{localize "BARBAZUL.Acciones.BotonCurarTrauma"}}</label>
+          </div>
+        </div>
+      {{/each}}
+    </div>
+  {{/if}}
+
+  {{!-- MOVIMIENTO --}}
+  {{#if esMovimiento}}
+    <div class="bb-section-block">
+      <div class="bb-inline-fields">
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Movimientos.Categoria"}}</span>
+          <select name="system.categoria">
+            {{#each categoriasSelect as |c|}}
+              <option value="{{c.key}}" {{#if c.selected}}selected{{/if}}>{{c.label}}</option>
+            {{/each}}
+          </select>
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Movimientos.Tirada"}}</span>
+          <select name="system.tirada">
+            {{#each tiradasSelect as |t|}}
+              <option value="{{t.key}}" {{#if t.selected}}selected{{/if}}>{{t.label}}</option>
+            {{/each}}
+          </select>
+        </label>
+        <label class="bb-field bb-field-sm">
+          <span>{{localize "BARBAZUL.Movimientos.ModExtra"}}</span>
+          <input type="number" name="system.modificadorExtra" value="{{system.modificadorExtra}}" min="-5" max="5" />
+        </label>
+      </div>
+
+      <label class="bb-field">
+        <span>{{localize "BARBAZUL.Movimientos.Activador"}}</span>
+        <textarea name="system.activador" rows="3" placeholder="Cuando…">{{system.activador}}</textarea>
+      </label>
+
+      <div class="bb-checkbox-row">
+        <label><input type="checkbox" name="system.acciones.pasarAnillo" {{checked system.acciones.pasarAnillo}} /> {{localize "BARBAZUL.Acciones.PasarAnillo"}}</label>
+        <label><input type="checkbox" name="system.acciones.renunciarAnillo" {{checked system.acciones.renunciarAnillo}} /> {{localize "BARBAZUL.Acciones.RenunciarAnillo"}}</label>
+        <label><input type="checkbox" name="system.acciones.marcarTrauma" {{checked system.acciones.marcarTrauma}} /> +1 Trauma</label>
+        <label><input type="checkbox" name="system.acciones.curarTrauma" {{checked system.acciones.curarTrauma}} /> −1 Trauma</label>
+        <label><input type="checkbox" name="system.acciones.proponerVerdad" {{checked system.acciones.proponerVerdad}} /> {{localize "BARBAZUL.Acciones.AnotarPrenda"}}</label>
+      </div>
+    </div>
+
+    <div class="bb-section-block">
+      <div class="bb-section-head">
+        <h2>{{localize "BARBAZUL.Movimientos.OpcionesPreguntas"}}</h2>
+        {{#if editable}}
+          <button type="button" class="bb-btn-subtle" data-action="addOpcion">
+            <i class="fas fa-plus"></i> {{localize "BARBAZUL.Comun.Anadir"}}
+          </button>
+        {{/if}}
+      </div>
+      {{#each opciones as |op|}}
+        <div class="bb-option-edit-row">
+          <input type="text" name="system.opciones.{{op.index}}" value="{{op.texto}}" placeholder="Pregunta u opción…" />
+          {{#if ../editable}}
+            <button type="button" class="bb-icon-btn bb-danger" data-action="removeOpcion" data-index="{{op.index}}">
+              <i class="fas fa-times"></i>
+            </button>
+          {{/if}}
+        </div>
+      {{/each}}
+    </div>
+
+    {{#if system.tieneTirada}}
+      <div class="bb-section-block">
+        <div class="bb-section-head">
+          <h2>{{localize "BARBAZUL.Movimientos.ResultadosTirada"}}</h2>
+        </div>
+        <label class="bb-field">
+          <span class="bb-tier-label bb-tier-exito">10+ — {{localize "BARBAZUL.Resultado.exito"}}</span>
+          <prose-mirror name="system.resultado10" value="{{system.resultado10}}" toggled compact>{{{resultado10HTML}}}</prose-mirror>
+        </label>
+        <label class="bb-field">
+          <span class="bb-tier-label bb-tier-parcial">7–9 — {{localize "BARBAZUL.Resultado.parcial"}}</span>
+          <prose-mirror name="system.resultado79" value="{{system.resultado79}}" toggled compact>{{{resultado79HTML}}}</prose-mirror>
+        </label>
+        <label class="bb-field">
+          <span class="bb-tier-label bb-tier-fallo">6− — {{localize "BARBAZUL.Resultado.fallo"}}</span>
+          <prose-mirror name="system.resultado6" value="{{system.resultado6}}" toggled compact>{{{resultado6HTML}}}</prose-mirror>
+        </label>
+      </div>
+    {{/if}}
+  {{/if}}
+
+  {{!-- PRENDA / OBJETO MISTERIOSO --}}
+  {{#if esPrenda}}
+    <div class="bb-section-block">
+      <div class="bb-inline-fields">
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Prenda.Tipo"}}</span>
+          <select name="system.tipo">
+            {{#each tiposPrendaSelect as |t|}}
+              <option value="{{t.key}}" {{#if t.selected}}selected{{/if}}>{{t.label}}</option>
+            {{/each}}
+          </select>
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Prenda.Habitacion"}}</span>
+          <input type="text" name="system.habitacion" value="{{system.habitacion}}" />
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Habitacion.Tipo"}}</span>
+          <select name="system.tipoHabitacion">
+            {{#each tiposHabitacionSelect as |t|}}
+              <option value="{{t.key}}" {{#if t.selected}}selected{{/if}}>{{t.label}}</option>
+            {{/each}}
+          </select>
+        </label>
+      </div>
+      <div class="bb-inline-fields">
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Prenda.Forma"}}</span>
+          <input type="text" name="system.forma" value="{{system.forma}}" placeholder="dorado, deforme, vivo…" />
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Prenda.Emocion"}}</span>
+          <input type="text" name="system.emocion" value="{{system.emocion}}" placeholder="hambre, rabia, soledad…" />
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Prenda.Ubicacion"}}</span>
+          <input type="text" name="system.ubicacion" value="{{system.ubicacion}}" placeholder="bajo llave, oculto…" />
+        </label>
+      </div>
+      <label class="bb-field">
+        <span>{{localize "BARBAZUL.Prenda.Verdad"}}</span>
+        <prose-mirror name="system.verdad" value="{{system.verdad}}" toggled compact>{{{verdadHTML}}}</prose-mirror>
+      </label>
+    </div>
+  {{/if}}
+
+  {{!-- LLAVE --}}
+  {{#if esLlave}}
+    <div class="bb-section-block">
+      <div class="bb-inline-fields">
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Llave.Material"}}</span>
+          <input type="text" name="system.material" value="{{system.material}}" placeholder="hueso, oro, vidrio, metal líquido…" />
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Llave.Dientes"}}</span>
+          <input type="text" name="system.dientes" value="{{system.dientes}}" placeholder="obsidiana, espinas, dientes reales…" />
+        </label>
+      </div>
+      <div class="bb-inline-fields">
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Llave.Hermana"}}</span>
+          <input type="text" name="system.hermana" value="{{system.hermana}}" />
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Llave.Habitacion"}}</span>
+          <input type="text" name="system.habitacion" value="{{system.habitacion}}" />
+        </label>
+        <label class="bb-field bb-field-check">
+          <input type="checkbox" name="system.usada" {{checked system.usada}} />
+          <span>{{localize "BARBAZUL.Llave.Usada"}}</span>
+        </label>
+      </div>
+    </div>
+  {{/if}}
+
+  {{!-- Descripción común --}}
+  <div class="bb-section-block">
+    <div class="bb-section-head">
+      <h2>{{localize "BARBAZUL.Comun.Descripcion"}}</h2>
+    </div>
+    <prose-mirror name="system.descripcion" value="{{system.descripcion}}" toggled compact>
+      {{{descripcionHTML}}}
+    </prose-mirror>
+  </div>
+</section>

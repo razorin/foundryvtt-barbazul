@@ -1,0 +1,64 @@
+<header class="bb-sheet-header bb-hermana-header">
+  <div class="bb-header-row">
+    <div class="bb-portrait-frame bb-portrait-medallion" data-action="onEditImage" title="{{localize 'BARBAZUL.Acciones.CambiarImagen'}}">
+      <img src="{{actor.img}}" alt="{{actor.name}}" />
+    </div>
+
+    <div class="bb-header-identity">
+      <div class="bb-header-title-line">
+        <input class="bb-title-input" type="text" name="name" value="{{actor.name}}" placeholder="{{localize 'BARBAZUL.Hermana.Nombre'}}" />
+        <span class="bb-archetype-tag">
+          {{#if system.arquetipoNombre}}{{system.arquetipoNombre}}{{else}}{{localize "BARBAZUL.Hermana.ArrastraLibreto"}}{{/if}}
+        </span>
+      </div>
+
+      {{#if system.cita}}
+        <p class="bb-epigraph">{{system.cita}}</p>
+      {{else}}
+        <p class="bb-epigraph bb-muted">{{localize "BARBAZUL.Hermana.HintArrastrar"}}</p>
+      {{/if}}
+
+      <div class="bb-status-strip">
+        {{#if tieneAnillo}}
+          <span class="bb-pill bb-pill-gold"><i class="fas fa-ring"></i> {{localize "BARBAZUL.Anillo.LlevasElAnillo"}}</span>
+          <button type="button" class="bb-btn-subtle" data-action="pasarAnillo">{{localize "BARBAZUL.Acciones.PasarAnillo"}}</button>
+          <button type="button" class="bb-btn-subtle" data-action="renunciarAnillo">{{localize "BARBAZUL.Acciones.RenunciarAnillo"}}</button>
+        {{/if}}
+        {{#if esInmuneTrauma}}
+          <span class="bb-pill bb-pill-blue"><i class="fas fa-shield-alt"></i> {{localize "BARBAZUL.Anillo.InmuneTrauma"}}</span>
+        {{/if}}
+        {{#if estaDesgarrada}}
+          <span class="bb-pill bb-pill-dark"><i class="fas fa-heart-crack"></i> {{localize "BARBAZUL.Desgarro.Etiqueta"}}</span>
+          <button type="button" class="bb-btn-subtle" data-action="toggleDesgarroVista">
+            {{#if mostrarDorso}}{{localize "BARBAZUL.Desgarro.VerAnverso"}}{{else}}{{localize "BARBAZUL.Desgarro.VerDorso"}}{{/if}}
+          </button>
+        {{/if}}
+        {{#if tieneNovia}}
+          <button type="button" class="bb-btn-subtle bb-push-right" data-action="abrirNovia" title="{{noviaNombre}}">
+            <i class="fas fa-key"></i> {{localize "BARBAZUL.Novia.AbrirFicha"}}
+          </button>
+        {{/if}}
+      </div>
+    </div>
+  </div>
+
+  {{!-- Tres Atributos: Carne, Entereza, Sangre --}}
+  <div class="bb-attributes-bar">
+    {{#each atributos as |attr|}}
+      <div class="bb-attr-medallion {{#if attr.esFijo}}is-fixed{{/if}}">
+        <div class="bb-attr-controls">
+          {{#if ../editable}}
+            <button type="button" class="bb-attr-step" data-action="setAtributo" data-atributo="{{attr.key}}" data-delta="-1" title="-1">−</button>
+          {{/if}}
+          <button type="button" class="bb-attr-circle" data-action="rollAtributo" data-atributo="{{attr.key}}" title="{{attr.desc}} — {{localize 'BARBAZUL.Acciones.Tirar2d6'}}">
+            <span class="bb-attr-val">{{bbSigned attr.value}}</span>
+          </button>
+          {{#if ../editable}}
+            <button type="button" class="bb-attr-step" data-action="setAtributo" data-atributo="{{attr.key}}" data-delta="1" title="+1">+</button>
+          {{/if}}
+        </div>
+        <span class="bb-attr-label">{{attr.label}}</span>
+      </div>
+    {{/each}}
+  </div>
+</header>

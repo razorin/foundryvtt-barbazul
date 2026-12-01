@@ -1,0 +1,18 @@
+<header class="bb-sheet-header bb-item-header">
+  <div class="bb-header-row">
+    <div class="bb-portrait-frame bb-item-icon-frame" data-action="onEditImage" title="{{localize 'BARBAZUL.Acciones.CambiarImagen'}}">
+      <img src="{{item.img}}" alt="{{item.name}}" />
+    </div>
+    <div class="bb-header-identity">
+      <div class="bb-header-title-line">
+        <input class="bb-title-input" type="text" name="name" value="{{item.name}}" />
+        <span class="bb-archetype-tag">{{tipoLabel}}</span>
+      </div>
+      <div class="bb-status-strip">
+        <button type="button" class="bb-btn-gold" data-action="usarItem">
+          <i class="fas fa-dice-d6"></i> {{localize "BARBAZUL.Acciones.UsarEnviarChat"}}
+        </button>
+      </div>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,51 @@
+<section class="tab bb-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="hoja">
+  <div class="bb-two-col">
+    <div>
+      <div class="bb-section-block">
+        <div class="bb-section-head">
+          <h2>{{localize "BARBAZUL.Guardesa.Objetivos"}}</h2>
+        </div>
+        <ul class="bb-key-list">
+          {{#each guardesa.objetivos as |obj|}}
+            <li>{{obj}}</li>
+          {{/each}}
+        </ul>
+      </div>
+
+      <div class="bb-section-block">
+        <div class="bb-section-head">
+          <h2>{{localize "BARBAZUL.Guardesa.Principios"}}</h2>
+        </div>
+        <ul class="bb-key-list">
+          {{#each guardesa.principios as |p|}}
+            <li>{{p}}</li>
+          {{/each}}
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <div class="bb-section-block">
+        <div class="bb-section-head">
+          <h2>{{localize "BARBAZUL.Guardesa.Movimientos"}}</h2>
+        </div>
+        <ul class="bb-key-list">
+          {{#each guardesa.movimientos as |m|}}
+            <li>{{m}}</li>
+          {{/each}}
+        </ul>
+      </div>
+
+      <div class="bb-section-block">
+        <div class="bb-section-head">
+          <h2>{{localize "BARBAZUL.Guardesa.RitmoPartida"}}</h2>
+        </div>
+        <ol class="bb-ordered-list">
+          {{#each guardesa.pasos as |paso|}}
+            <li>{{paso}}</li>
+          {{/each}}
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,21 @@
+<div class="bb-chat-card">
+  <header class="bb-chat-header">
+    <img class="bb-chat-medallion" src="{{item.img}}" alt="" />
+    <div class="bb-chat-titles">
+      <span class="bb-chat-cat">{{tipoLabel}}</span>
+      <h3>{{item.name}}</h3>
+    </div>
+  </header>
+  {{#if system.habitacion}}
+    <p class="bb-chat-meta"><strong>{{localize "BARBAZUL.Prenda.Habitacion"}}:</strong> {{system.habitacion}}</p>
+  {{/if}}
+  {{#if system.material}}
+    <p class="bb-chat-meta"><strong>{{localize "BARBAZUL.Llave.Material"}}:</strong> {{system.material}}{{#if system.dientes}} · <strong>{{localize "BARBAZUL.Llave.Dientes"}}:</strong> {{system.dientes}}{{/if}}</p>
+  {{/if}}
+  {{#if system.verdad}}
+    <div class="bb-chat-truth">{{{system.verdad}}}</div>
+  {{/if}}
+  {{#if system.descripcion}}
+    <div class="bb-chat-desc">{{{system.descripcion}}}</div>
+  {{/if}}
+</div>

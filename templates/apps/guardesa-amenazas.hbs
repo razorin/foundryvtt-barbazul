@@ -1,0 +1,73 @@
+<section class="tab bb-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="amenazas">
+  {{!-- Selector directo de las 4 Amenazas --}}
+  <div class="bb-guardesa-top-bar">
+    <div class="bb-threat-pills">
+      {{#each amenazas as |a|}}
+        <button type="button" class="bb-threat-pill {{#if a.active}}is-active{{/if}}" data-action="elegirAmenaza" data-amenaza="{{a.key}}">
+          {{a.label}}
+        </button>
+      {{/each}}
+    </div>
+    <button type="button" class="bb-btn-gold" data-action="anunciarEntrada" title="{{localize 'BARBAZUL.Guardesa.AnunciarEntradaHint'}}">
+      <i class="fas fa-door-open"></i> {{localize "BARBAZUL.Habitacion.AnunciarEntrada"}}
+    </button>
+  </div>
+
+  {{!-- Generador instantáneo de chispa (solo en pantalla de la Guardesa, sin tocar el chat) --}}
+  <div class="bb-spark-bar">
+    <span class="bb-spark-label"><i class="fas fa-sparkles"></i> {{localize "BARBAZUL.Guardesa.Improvisar"}}:</span>
+    <button type="button" class="bb-btn-subtle" data-action="inspirarHabitacion">
+      <i class="fas fa-door-closed"></i> {{localize "BARBAZUL.Guardesa.SugerirHabitacion"}}
+    </button>
+    <button type="button" class="bb-btn-subtle" data-action="inspirarObjeto">
+      <i class="fas fa-gem"></i> {{localize "BARBAZUL.Guardesa.SugerirObjeto"}}
+    </button>
+    <button type="button" class="bb-btn-subtle" data-action="inspirarHabitante">
+      <i class="fas fa-ghost"></i> {{localize "BARBAZUL.Guardesa.SugerirHabitante"}}
+    </button>
+  </div>
+
+  {{#if chispa}}
+    <div class="bb-spark-result">
+      <strong>{{chispa.titulo}}:</strong>
+      <span>{{chispa.texto}}</span>
+    </div>
+  {{/if}}
+
+  {{!-- Aspectos de la Amenaza activa --}}
+  <div class="bb-section-block">
+    <div class="bb-section-head">
+      <h2>{{amenazaActual.label}} — {{localize "BARBAZUL.Guardesa.Aspectos"}}</h2>
+    </div>
+    <div class="bb-aspect-pills">
+      {{#each amenazaActual.aspectos as |asp|}}
+        <span class="bb-aspect-tag">{{asp}}</span>
+      {{/each}}
+    </div>
+  </div>
+
+  {{!-- 10 Movimientos de Habitación (clic para marcar como usado) --}}
+  <div class="bb-section-block">
+    <div class="bb-section-head">
+      <div>
+        <h2>{{localize "BARBAZUL.Habitacion.MovimientosTitulo"}}</h2>
+        <span class="bb-muted">{{localize "BARBAZUL.Habitacion.ClickMarcarUsado"}}</span>
+      </div>
+      {{#if tieneUsados}}
+        <button type="button" class="bb-btn-subtle" data-action="limpiarUsados">
+          <i class="fas fa-undo"></i> {{localize "BARBAZUL.Habitacion.ReiniciarUsados"}}
+        </button>
+      {{/if}}
+    </div>
+    <ul class="bb-room-moves-list">
+      {{#each movimientosHabitacion as |mov|}}
+        <li>
+          <button type="button" class="bb-room-move-btn {{#if mov.usado}}is-used{{/if}}" data-action="toggleMovimientoUsado" data-movimiento="{{mov.texto}}">
+            <i class="{{#if mov.usado}}fas fa-check-square{{else}}far fa-square{{/if}}"></i>
+            <span>{{mov.texto}}</span>
+          </button>
+        </li>
+      {{/each}}
+    </ul>
+  </div>
+</section>

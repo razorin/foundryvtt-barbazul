@@ -1,0 +1,184 @@
+[
+  {
+    "_id": "bbPrendaPeine001",
+    "name": "Peine de Nácar con Retratos",
+    "type": "prenda",
+    "img": "systems/barbazul/assets/medallions/deslealtad.webp",
+    "system": {
+      "tipo": "deslealtad",
+      "habitacion": "Vestidor",
+      "tipoHabitacion": "privada",
+      "forma": "Está inmaculado",
+      "emocion": "Obsesión",
+      "ubicacion": "Oculto",
+      "verdad": "<p>Al romper el mango aparecen bocetos de una esposa anterior observada sin descanso, y una nota temblorosa: «¿Por qué no deja de mirarme?».</p>",
+      "descripcion": "<p>Un delicado peine de nácar que brilla a la luz de las velas. Parte del mango está ligeramente suelta.</p>"
+    }
+  },
+  {
+    "_id": "bbPrendaMedall02",
+    "name": "Medallón de Oro sobre la Viga",
+    "type": "prenda",
+    "img": "systems/barbazul/assets/medallions/fidelidad.webp",
+    "system": {
+      "tipo": "fidelidad",
+      "habitacion": "Ático",
+      "tipoHabitacion": "trabajo",
+      "forma": "Es dorado",
+      "emocion": "Obsesión",
+      "ubicacion": "Oculto",
+      "verdad": "<p>Contiene el retrato de un amante secreto que nunca pudo tener; quizá la mujer se quitó la vida por culpa y no por mano de Barbazul.</p>",
+      "descripcion": "<p>Escondido en lo alto de una recia viga arañada del ático, cubierto de polvo fino.</p>"
+    }
+  },
+  {
+    "_id": "bbPrendaCartas03",
+    "name": "Cartas Manchas de Seda",
+    "type": "prenda",
+    "img": "systems/barbazul/assets/medallions/fidelidad.webp",
+    "system": {
+      "tipo": "fidelidad",
+      "habitacion": "Habitación para el sexo",
+      "tipoHabitacion": "secreta",
+      "forma": "Está viejo o podrido",
+      "emocion": "Hambre",
+      "ubicacion": "Bajo llave",
+      "verdad": "<p>Las cartas detallan deseos que la dama pidió explorar a solas; prueban que Barbazul nunca habría permitido que se lastimara estando él presente.</p>",
+      "descripcion": "<p>Un fajo de cartas perfumadas atadas con una cinta de seda deshilachada.</p>"
+    }
+  },
+  {
+    "_id": "bbPrendaDiario04",
+    "name": "Diario de Devoción Perfecta",
+    "type": "prenda",
+    "img": "systems/barbazul/assets/medallions/fidelidad.webp",
+    "system": {
+      "tipo": "fidelidad",
+      "habitacion": "Ático",
+      "tipoHabitacion": "trabajo",
+      "forma": "Está inmaculado",
+      "emocion": "Inseguridad",
+      "ubicacion": "Expuesto a la vista de todos",
+      "verdad": "<p>Cada página repite con caligrafía tensa cuánto amaba a su marido… aunque las manchas de lágrimas desmienten su calma.</p>",
+      "descripcion": "<p>Un diario encuadernado en cuero blanco sobre un escritorio de roble con profundos arañazos en el suelo.</p>"
+    }
+  },
+  {
+    "_id": "bbPrendaTijer005",
+    "name": "Tijeras Oxidadas de Belleza",
+    "type": "prenda",
+    "img": "systems/barbazul/assets/medallions/deslealtad.webp",
+    "system": {
+      "tipo": "deslealtad",
+      "habitacion": "Cuarto de invitados",
+      "tipoHabitacion": "entretenimiento",
+      "forma": "Está deforme",
+      "emocion": "Desdén",
+      "ubicacion": "Abandonado",
+      "verdad": "<p>Barbazul empuja a sus esposas a mutilarse en busca de una belleza imposible que nunca llega a satisfacerlo.</p>",
+      "descripcion": "<p>Unas tijeras de costura pesadas con restos de polvos faciales y sangre seca en los filos.</p>"
+    }
+  },
+  {
+    "_id": "bbPrendaJaula006",
+    "name": "Pluma Plateada de Jaula",
+    "type": "prenda",
+    "img": "systems/barbazul/assets/medallions/deslealtad.webp",
+    "system": {
+      "tipo": "deslealtad",
+      "habitacion": "Solario",
+      "tipoHabitacion": "entretenimiento",
+      "forma": "Está vivo",
+      "emocion": "Soledad",
+      "ubicacion": "Disfrazado bajo otra apariencia",
+      "verdad": "<p>Barbazul colecciona a sus esposas como pájaros cantores hasta que se cansa de su melodía.</p>",
+      "descripcion": "<p>Una pluma de vestido de noche que palpita suavemente cuando nadie la mira directamente.</p>"
+    }
+  },
+  {
+    "_id": "bbPrendaBebe0007",
+    "name": "Pañuelo Bordado de la Guardería",
+    "type": "prenda",
+    "img": "systems/barbazul/assets/icons/prenda.svg",
+    "system": {
+      "tipo": "objeto",
+      "habitacion": "Guardería",
+      "tipoHabitacion": "privada",
+      "forma": "Es antropomórfico",
+      "emocion": "Rabia",
+      "ubicacion": "Invisible hasta que sea provocado",
+      "verdad": "",
+      "descripcion": "<p>Un pequeño pañuelo infantil con puntadas rojas que parecen diminutos dientes afilados.</p>"
+    }
+  },
+  {
+    "_id": "bbLlaveOro000001",
+    "name": "Llave de Oro y Obsidiana",
+    "type": "llave",
+    "img": "systems/barbazul/assets/icons/llave.svg",
+    "system": {
+      "material": "Oro pulido cálido al tacto, con rubíes como gotas de sangre",
+      "dientes": "Obsidiana tallada como una daga ceremonial",
+      "hermana": "Furia",
+      "habitacion": "",
+      "usada": false,
+      "descripcion": "<p>Ornamentada con grabados antiguos a lo largo de la columna vertebral. Parece haberse dejado reposar al sol durante horas.</p>"
+    }
+  },
+  {
+    "_id": "bbLlaveHuesos002",
+    "name": "Llave de Huesos y Poemas",
+    "type": "llave",
+    "img": "systems/barbazul/assets/icons/llave.svg",
+    "system": {
+      "material": "Pequeños huesos unidos con delgadas cintas de papel",
+      "dientes": "Falanges minúsculas atadas con hilo negro",
+      "hermana": "Furia",
+      "habitacion": "Ático",
+      "usada": false,
+      "descripcion": "<p>En las cintas de papel una monja escribió poemas de amor hace cien años, destinados a un hombre que jamás llegó a ver su rostro.</p>"
+    }
+  },
+  {
+    "_id": "bbLlaveFragil003",
+    "name": "Llave Pequeña y Desgastada",
+    "type": "llave",
+    "img": "systems/barbazul/assets/icons/llave.svg",
+    "system": {
+      "material": "Hierro antiguo, frágil y pulido por el uso constante",
+      "dientes": "Dientes sencillos y afilados como agujas de coser",
+      "hermana": "",
+      "habitacion": "Sala de costura",
+      "usada": false,
+      "descripcion": "<p>Una llave práctica y modesta que sugiere una estancia de trabajo cotidiano donde algo terrible ocurrió en silencio.</p>"
+    }
+  },
+  {
+    "_id": "bbLlaveVidrio004",
+    "name": "Llave de Vidrio Esculpido",
+    "type": "llave",
+    "img": "systems/barbazul/assets/icons/llave.svg",
+    "system": {
+      "material": "Cristal soplado helado con vetas azul cobalto",
+      "dientes": "Esquirlas translúcidas que amenazan con romperse en la cerradura",
+      "hermana": "",
+      "habitacion": "",
+      "usada": false,
+      "descripcion": "<p>Refleja el rostro de la Novia distorsionado, siempre ligeramente más pálido y más bello que el real.</p>"
+    }
+  },
+  {
+    "_id": "bbLlaveAlada0005",
+    "name": "Llave Alada de Metal Líquido",
+    "type": "llave",
+    "img": "systems/barbazul/assets/icons/llave.svg",
+    "system": {
+      "material": "Plata viva y alas diminutas de polilla real",
+      "dientes": "Filigrana cambiante que vibra al acercarse a una puerta",
+      "hermana": "",
+      "habitacion": "",
+      "usada": false,
+      "descripcion": "<p>Aletea suavemente contra la palma de la Novia como si intentara huir… o guiarla hacia una trampa.</p>"
+    }
+  }
+]

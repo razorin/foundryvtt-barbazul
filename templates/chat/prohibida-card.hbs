@@ -1,0 +1,17 @@
+<div class="bb-chat-card bb-chat-prohibida">
+  <header class="bb-chat-header">
+    <img class="bb-chat-medallion" src="systems/barbazul/assets/icons/keyhole.svg" alt="" />
+    <div class="bb-chat-titles">
+      <span class="bb-chat-cat">{{localize "BARBAZUL.Prohibida.Titulo"}}</span>
+      <h3>{{#if finalCfg}}{{finalCfg.label}}{{else}}{{actor.name}}{{/if}}</h3>
+    </div>
+  </header>
+  <blockquote class="bb-chat-quote">{{intro}}</blockquote>
+  {{#if finalCfg}}
+    <ul class="bb-chat-options bb-options-dark">
+      {{#each finalCfg.preguntas as |preg|}}
+        <li>{{preg}}</li>
+      {{/each}}
+    </ul>
+  {{/if}}
+</div>

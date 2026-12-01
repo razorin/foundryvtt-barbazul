@@ -1,0 +1,159 @@
+[
+  {
+    "_id": "bbTablaHabit0001",
+    "name": "Lista de Habitaciones (39)",
+    "img": "systems/barbazul/assets/icons/llave.svg",
+    "description": "<p>Las 39 habitaciones canónicas de la hoja de la Guardesa de La Novia de Barbazul.</p>",
+    "formula": "1d39",
+    "results": [
+      "Armería", "Ático", "Aula", "Baño", "Biblioteca", "Bodega", "Cámara de tortura", "Capilla",
+      "Cocina", "Cripta", "Cuarto de invitados", "Cuarto de juguetes", "Cuarto de la colada",
+      "Cuarto de música", "Cuarto de servicio", "Cuadra", "Despensa", "Despensa del mayordomo",
+      "Dormitorio", "Enfermería", "Establos", "Estudio", "Estudio de arte", "Estudio de danza",
+      "Galería", "Guardería", "Habitación para el sexo", "Habitaciones del servicio", "Laboratorio",
+      "Mausoleo", "Observatorio", "Pajarera", "Perrera", "Sala de calderas", "Sala de esgrima",
+      "Sala de estar", "Sala de fumadores", "Sala familiar", "Salón de baile"
+    ]
+  },
+  {
+    "_id": "bbTablaTipoH0002",
+    "name": "Objetos — Paso 1: Tipo de Habitación",
+    "img": "systems/barbazul/assets/icons/prenda.svg",
+    "description": "<p>Determina el propósito y nivel de acceso de la habitación donde aparece el objeto.</p>",
+    "formula": "1d5",
+    "results": [
+      "De entretenimiento: Los invitados tienen permiso tácito para entrar en estas habitaciones.",
+      "Privada: Un huésped especial podría ser invitado a estas habitaciones.",
+      "Secreta: Los invitados no saben de la existencia de estas habitaciones.",
+      "De trabajo: Estas habitaciones no están destinadas para el uso de los invitados.",
+      "De servicio: El personal utiliza estas habitaciones para prepararse para los huéspedes."
+    ]
+  },
+  {
+    "_id": "bbTablaForma0003",
+    "name": "Objetos — Paso 2: Forma",
+    "img": "systems/barbazul/assets/icons/prenda.svg",
+    "description": "<p>Dale forma física inquietante al objeto misterioso o posible prenda.</p>",
+    "formula": "1d6",
+    "results": [
+      "Es antropomórfico",
+      "Es dorado",
+      "Está deforme",
+      "Está inmaculado",
+      "Está viejo o podrido",
+      "Está vivo"
+    ]
+  },
+  {
+    "_id": "bbTablaEmoc00004",
+    "name": "Objetos — Paso 3: Emoción",
+    "img": "systems/barbazul/assets/icons/prenda.svg",
+    "description": "<p>Inyéctale una emoción que la Novia nota, siente o ve al observar el objeto.</p>",
+    "formula": "1d6",
+    "results": [
+      "Desdén",
+      "Hambre",
+      "Inseguridad",
+      "Obsesión",
+      "Rabia",
+      "Soledad"
+    ]
+  },
+  {
+    "_id": "bbTablaUbic00005",
+    "name": "Objetos — Paso 4: Ubicación",
+    "img": "systems/barbazul/assets/icons/prenda.svg",
+    "description": "<p>Coloca el objeto en la habitación de forma significativa.</p>",
+    "formula": "1d6",
+    "results": [
+      "Abandonado",
+      "Bajo llave",
+      "Disfrazado bajo otra apariencia",
+      "Expuesto a la vista de todos",
+      "Invisible hasta que sea provocado",
+      "Oculto"
+    ]
+  },
+  {
+    "_id": "bbTablaImpulso06",
+    "name": "Sirvientes y Horrores — Impulso",
+    "img": "systems/barbazul/assets/icons/habitante.svg",
+    "description": "<p>El impulso que representa qué quiere el sirviente u horror de la Novia.</p>",
+    "formula": "1d10",
+    "results": [
+      "Autoridad",
+      "Codicia",
+      "Curiosidad",
+      "Disciplina",
+      "Honor",
+      "Libertad",
+      "Protección",
+      "Rechazo",
+      "Soledad",
+      "Venganza"
+    ]
+  },
+  {
+    "_id": "bbTablaManif0007",
+    "name": "Sirvientes y Horrores — Manifestación",
+    "img": "systems/barbazul/assets/icons/habitante.svg",
+    "description": "<p>Cómo manifiesta su impulso el sirviente u horror ante la Novia.</p>",
+    "formula": "1d4",
+    "results": [
+      "Abusa de la compasión de la Novia",
+      "Desafía abiertamente a la Novia",
+      "Muestra su necesidad por medios físicos",
+      "Pervierte su propósito"
+    ]
+  },
+  {
+    "_id": "bbTablaAmenaza08",
+    "name": "Amenazas y Aspectos de Habitación (20)",
+    "img": "systems/barbazul/assets/icons/keyhole.svg",
+    "description": "<p>Las cuatro Amenazas de Habitación y sus veinte Aspectos oficiales.</p>",
+    "formula": "1d20",
+    "results": [
+      "Cuerpo — Enfermedad",
+      "Cuerpo — Género",
+      "Cuerpo — Incapacidad",
+      "Cuerpo — Patrones de belleza",
+      "Cuerpo — Trastornos de alimentación",
+      "Maternidad — Abuso",
+      "Maternidad — Distanciamiento",
+      "Maternidad — Duelo",
+      "Maternidad — Familia",
+      "Maternidad — Sacrificio",
+      "Religión — Castigo",
+      "Religión — Inframundo",
+      "Religión — Instrucción",
+      "Religión — Posesión",
+      "Religión — Rituales",
+      "Sexualidad — Aborto",
+      "Sexualidad — Humillación",
+      "Sexualidad — Ninfomanía",
+      "Sexualidad — Perversión",
+      "Sexualidad — Violencia sexual"
+    ]
+  },
+  {
+    "_id": "bbTablaMovGua009",
+    "name": "Movimientos de la Guardesa (12)",
+    "img": "systems/barbazul/assets/icons/keyhole.svg",
+    "description": "<p>Los 12 Movimientos oficiales de la Guardesa.</p>",
+    "formula": "1d12",
+    "results": [
+      "Insinúa la presencia del horror.",
+      "Presenta pruebas del sufrimiento de otras novias.",
+      "Invoca los recuerdos y secretos de la casa.",
+      "Socava los sentidos de la Novia.",
+      "Recuérdale a la Novia sus límites físicos y sociales.",
+      "Pon a la Novia en peligro físico o emocional.",
+      "Inflige tanto trauma como debas.",
+      "Introduce un sirviente u horror.",
+      "Ofrece una oportunidad a cambio de un precio.",
+      "Utiliza sus propios movimientos contra ellos.",
+      "Haz un movimiento de habitación.",
+      "Después de cada movimiento, pregunta: «¿Qué hacéis?»."
+    ]
+  }
+]

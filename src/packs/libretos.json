@@ -1,0 +1,241 @@
+[
+  {
+    "_id": "bbLibretoBruja01",
+    "name": "Bruja",
+    "type": "libreto",
+    "img": "systems/barbazul/assets/portraits/bruja.webp",
+    "system": {
+      "clave": "bruja",
+      "cita": "Creas magia a partir de la sombra y la sangre. Los demás desean probar tu pecado y rezan por tu perdición.",
+      "atributoFijo": "sangre",
+      "aspectoClave": "cabello",
+      "traumaMax": 5,
+      "preguntaFisica1": "¿Cómo es el cabello de la Novia?",
+      "preguntaFisica2": "¿Cómo les gusta a los demás que lo lleves?",
+      "lazoIntro": "Tus hermanas no son tan importantes como el poder, pero…",
+      "lazo1Antes": "… ",
+      "lazo1Despues": " es una herramienta útil. Explica cómo te ayudó en tu búsqueda de oficios blasfemos.",
+      "lazo2Antes": "… hay un mal que se siente atraído por ",
+      "lazo2Despues": ". Explica lo que has hecho para mantener a raya a ese mal.",
+      "caras": [
+        {
+          "nombre": "La Médium",
+          "activador": "Derrama tu sangre para comulgar con los horrores de la habitación. Márcate un trauma y la Guardesa te susurrará algunas cosas que sucedieron aquí. Puede que te haga una o dos preguntas; contéstalas.",
+          "descripcion": "<p>Comulgas directamente con los ecos y horrores de la sala ofreciendo tu propia sangre.</p>",
+          "opciones": [],
+          "marcarTrauma": true,
+          "curarTrauma": false
+        },
+        {
+          "nombre": "La Parca",
+          "activador": "Cuando una Hermana se desgarre, aliméntate de un trozo del alma de la Novia y cúrate dos traumas.",
+          "descripcion": "<p>Incluso la fractura de tus Hermanas es combustible para tu oscuro poder.</p>",
+          "opciones": [],
+          "marcarTrauma": false,
+          "curarTrauma": true
+        },
+        {
+          "nombre": "La Víbora",
+          "activador": "Cuando cuides a un sirviente envenenándolo con tus mentiras, se ahoga con tus palabras y muere.",
+          "descripcion": "<p>Tus palabras dulces esconden un veneno letal para quienes sirven a Barbazul.</p>",
+          "opciones": [],
+          "marcarTrauma": false,
+          "curarTrauma": false
+        }
+      ],
+      "descripcion": "<p>Los movimientos de cara de la <strong>Bruja</strong> giran en torno a la magia, la alimentación o las mentiras. Su atributo fijo es <strong>Sangre +1</strong>; reparte un <strong>0</strong> y un <strong>−1</strong> entre Carne y Entereza.</p>"
+    }
+  },
+  {
+    "_id": "bbLibretoFatale2",
+    "name": "Fatale",
+    "type": "libreto",
+    "img": "systems/barbazul/assets/portraits/fatale.webp",
+    "system": {
+      "clave": "fatale",
+      "cita": "Tus labios rezuman sensualidad. Los demás observan cada uno de tus movimientos y ansían que tomes el control.",
+      "atributoFijo": "sangre",
+      "aspectoClave": "boca",
+      "traumaMax": 5,
+      "preguntaFisica1": "¿Cómo es la boca de la Novia?",
+      "preguntaFisica2": "¿Qué pueden hacer los demás para silenciarla?",
+      "lazoIntro": "Tus hermanas son como son, aburridas y predecibles. Pero…",
+      "lazo1Antes": "… ",
+      "lazo1Despues": " no tiene ni idea del verdadero poder de una mujer. Explica por qué quieres enseñárselo.",
+      "lazo2Antes": "… intentas atraer a ",
+      "lazo2Despues": " con tu aura seductora. Explica cómo escondes tus inseguridades de ella.",
+      "caras": [
+        {
+          "nombre": "La Araña",
+          "activador": "Tu belleza y encanto te proporcionan aquello que desees. Cuando uses tus artimañas femeninas para someter a un sirviente o a un horror, este te cuenta un secreto sobre Barbazul o la casa. Márcate un trauma para hacer una pregunta relacionada.",
+          "descripcion": "<p>Tejes redes de seducción y sometimiento para arrancar los secretos de la casa.</p>",
+          "opciones": [],
+          "marcarTrauma": true,
+          "curarTrauma": false
+        },
+        {
+          "nombre": "La Bailarina",
+          "activador": "Quítate una prenda de ropa para cuidar a alguien. Pierdes la prenda para siempre, pero sacias el apetito del horror o sirviente hasta que la Novia vuelva a hablar.",
+          "descripcion": "<p>Ofreces una pieza de tu atavío nupcial para apaciguar el hambre de la habitación.</p>",
+          "opciones": [],
+          "marcarTrauma": false,
+          "curarTrauma": false
+        },
+        {
+          "nombre": "La Señora",
+          "activador": "Tú eres quien de verdad manda aquí. Márcate un trauma para quitarle el anillo a tu Hermana.",
+          "descripcion": "<p>Arrebatas el control sobre la Novia cuando tus Hermanas flaquean.</p>",
+          "opciones": [],
+          "marcarTrauma": true,
+          "curarTrauma": false
+        }
+      ],
+      "descripcion": "<p>Los movimientos de cara de la <strong>Fatale</strong> giran en torno a la exposición, el control o el sometimiento. Su atributo fijo es <strong>Sangre +1</strong>; reparte un <strong>0</strong> y un <strong>−1</strong> entre Carne y Entereza.</p>"
+    }
+  },
+  {
+    "_id": "bbLibretoFuria03",
+    "name": "Furia",
+    "type": "libreto",
+    "img": "systems/barbazul/assets/portraits/furia.webp",
+    "system": {
+      "clave": "furia",
+      "cita": "Te aferras a la justicia con ambas manos. Otros admiran tu fuerza y se inclinan ante tu voluntad.",
+      "atributoFijo": "carne",
+      "aspectoClave": "manos",
+      "traumaMax": 5,
+      "preguntaFisica1": "¿Cómo son las manos de la Novia?",
+      "preguntaFisica2": "¿Qué debilidad dejas ver cuando otros te toman de la mano?",
+      "lazoIntro": "Te mantienes aparte de tus hermanas, pero:",
+      "lazo1Antes": "… ",
+      "lazo1Despues": " es la única capaz de tranquilizarte. Explica una ocasión en la que calmó tu rabia.",
+      "lazo2Antes": "… tienes envidia de ",
+      "lazo2Despues": ". Explica por qué nunca puedes compararte con ella.",
+      "caras": [
+        {
+          "nombre": "La Bruta",
+          "activador": "Cuando examines un objeto misterioso rompiéndolo, haz una pregunta adicional sobre este. Su esencia permanece en la habitación, pero ya no podrá ser examinado por ninguna Hermana.",
+          "descripcion": "<p>Destrozas el objeto para arrancarle un secreto más antes de que se pierda.</p>",
+          "opciones": [],
+          "marcarTrauma": false,
+          "curarTrauma": false
+        },
+        {
+          "nombre": "El Escudo",
+          "activador": "Cuando una de tus Hermanas se marque un trauma, explícale por qué es culpa suya y luego pregúntale si te cree. Si te cree, se marca un trauma menos. Si rechaza tu explicación, márcate un trauma al experimentar la vergüenza de tu propia impotencia.",
+          "descripcion": "<p>Tu dureza protege a tus Hermanas… siempre que acepten tu reprimenda.</p>",
+          "opciones": [],
+          "marcarTrauma": true,
+          "curarTrauma": false
+        },
+        {
+          "nombre": "El Gallo",
+          "activador": "Márcate un trauma para dar una orden directa a un PNJ. Este la sigue, pero elige una opción: Tu orden…",
+          "descripcion": "<p>Impones tu autoridad como señora de la casa, aunque la casa siempre tuerce las órdenes.</p>",
+          "opciones": [
+            "…se lleva a cabo al pie de la letra y más allá.",
+            "…es abrumadora y se ejecuta de manera torpe.",
+            "…está fuera de su alcance y un tercero interviene para llevarla a cabo."
+          ],
+          "marcarTrauma": true,
+          "curarTrauma": false
+        }
+      ],
+      "descripcion": "<p>Los movimientos de cara de la <strong>Furia</strong> giran en torno a la violencia, la autoridad o la protección. Su atributo fijo es <strong>Carne +1</strong>; reparte un <strong>0</strong> y un <strong>−1</strong> entre Entereza y Sangre.</p>"
+    }
+  },
+  {
+    "_id": "bbLibretoMadre04",
+    "name": "Madre",
+    "type": "libreto",
+    "img": "systems/barbazul/assets/portraits/madre.webp",
+    "system": {
+      "clave": "madre",
+      "cita": "Caminas con autoridad. Los demás ansían tu aprobación y anhelan que alivies sus heridas.",
+      "atributoFijo": "carne",
+      "aspectoClave": "cuerpo",
+      "traumaMax": 5,
+      "preguntaFisica1": "¿Cómo es el cuerpo de la Novia?",
+      "preguntaFisica2": "¿Cómo desearían cambiarlo los demás?",
+      "lazoIntro": "Tú sabes lo que más le conviene a tus hermanas y tratas de guiarlas, pero…",
+      "lazo1Antes": "… ",
+      "lazo1Despues": " te irrita con su obstinación. Explica una vez que minó tu autoridad.",
+      "lazo2Antes": "… confías en que ",
+      "lazo2Despues": " te ayude llegado el momento. Explica esa vez que te apoyó en un momento de necesidad.",
+      "caras": [
+        {
+          "nombre": "La Intercesora",
+          "activador": "Cuando insistas en que un sirviente u horror masculino merece más poder del que actualmente tiene y le haces un regalo, has encontrado a tu campeón. Cúrate un trauma.",
+          "descripcion": "<p>Alzas a un hombre de la casa por encima de su estación para que vele por la Novia.</p>",
+          "opciones": [],
+          "marcarTrauma": false,
+          "curarTrauma": true
+        },
+        {
+          "nombre": "La Mártir",
+          "activador": "Llevarás tu amor a los confines de este mundo. Cuando le perdones sus pecados a una Hermana, márcate un trauma para curarle dos.",
+          "descripcion": "<p>Absorbes el dolor ajeno como prueba de tu abnegación maternal.</p>",
+          "opciones": [],
+          "marcarTrauma": true,
+          "curarTrauma": false
+        },
+        {
+          "nombre": "La Osa",
+          "activador": "Cuando una Hermana provoque un trauma, puedes intervenir y castigar a la Hermana que realmente se lo merezca. Dile a la Hermana culpable que se marque el trauma, en lugar de la otra. Tú también te marcas un trauma, ya que resulta evidente que fuiste incapaz de evitar la situación.",
+          "descripcion": "<p>Impones disciplina severa sobre tus Hermanas cuando su imprudencia provoca daño.</p>",
+          "opciones": [],
+          "marcarTrauma": true,
+          "curarTrauma": false
+        }
+      ],
+      "descripcion": "<p>Los movimientos de cara de la <strong>Madre</strong> giran en torno al castigo, el poder o la abnegación. Su atributo fijo es <strong>Carne +1</strong>; reparte un <strong>0</strong> y un <strong>−1</strong> entre Entereza y Sangre.</p>"
+    }
+  },
+  {
+    "_id": "bbLibretoVirgen5",
+    "name": "Virgen",
+    "type": "libreto",
+    "img": "systems/barbazul/assets/portraits/virgen.webp",
+    "system": {
+      "clave": "virgen",
+      "cita": "Ves belleza donde no existe. Otros buscan consuelo en tu calor y se deleitan con tu obediencia.",
+      "atributoFijo": "entereza",
+      "aspectoClave": "ojos",
+      "traumaMax": 5,
+      "preguntaFisica1": "¿Cómo son los ojos de la Novia?",
+      "preguntaFisica2": "Cuando miran su interior, ¿cómo saben los demás que los deseas?",
+      "lazoIntro": "Confías en tus hermanas para casi todo, pero…",
+      "lazo1Antes": "… ",
+      "lazo1Despues": " mancilla tu inocencia con cada palabra. Explica cómo se convirtió en tu enemiga.",
+      "lazo2Antes": "… ",
+      "lazo2Despues": " a menudo te ayuda a gastarles bromas a los demás. Explícale aquella vez que hicisteis una travesura juntas.",
+      "caras": [
+        {
+          "nombre": "El Lirio",
+          "activador": "Tu belleza es una vela en la oscuridad. Cuando cuides a alguien mostrándole algo hermoso, no tienes que demostrarle tu sinceridad.",
+          "descripcion": "<p>Tu dulzura e inocencia desarman incluso a los espíritus más desconfiados.</p>",
+          "opciones": [],
+          "marcarTrauma": false,
+          "curarTrauma": false
+        },
+        {
+          "nombre": "La Polilla",
+          "activador": "Cuando examines un objeto misterioso exponiéndote a un peligro inmediato, la Guardesa te hará una pregunta de la lista del movimiento. Lo que respondas se convierte en verdad. Márcate un trauma para responder una segunda pregunta.",
+          "descripcion": "<p>Te acercas demasiado a la llama, pero tu mirada moldea la realidad de la habitación.</p>",
+          "opciones": [],
+          "marcarTrauma": true,
+          "curarTrauma": false
+        },
+        {
+          "nombre": "La Víctima",
+          "activador": "Cuando acaricies un horror invitándolo a acercarse, márcate un trauma para obtener un 10+ en lugar de tirar los dados.",
+          "descripcion": "<p>Te entregas al peligro con los brazos abiertos para asegurar el dominio de tu caricia.</p>",
+          "opciones": [],
+          "marcarTrauma": true,
+          "curarTrauma": false
+        }
+      ],
+      "descripcion": "<p>Los movimientos de cara de la <strong>Virgen</strong> giran en torno a la belleza, el peligro o la vulnerabilidad. Su atributo fijo es <strong>Entereza +1</strong>; reparte un <strong>0</strong> y un <strong>−1</strong> entre Carne y Sangre.</p>"
+    }
+  }
+]

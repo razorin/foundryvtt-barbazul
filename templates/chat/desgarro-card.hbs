@@ -1,0 +1,15 @@
+<div class="bb-chat-card bb-chat-desgarro">
+  <header class="bb-chat-header">
+    <img class="bb-chat-medallion" src="systems/barbazul/assets/medallions/trauma.webp" alt="" />
+    <div class="bb-chat-titles">
+      <span class="bb-chat-cat">{{localize "BARBAZUL.Desgarro.Titulo"}}</span>
+      <h3>{{actor.name}}</h3>
+    </div>
+  </header>
+  <blockquote class="bb-chat-quote">{{pasaje}}</blockquote>
+  <ul class="bb-chat-options bb-options-dark">
+    {{#each pautas as |p|}}
+      <li>{{p}}</li>
+    {{/each}}
+  </ul>
+</div>

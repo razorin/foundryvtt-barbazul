@@ -1,0 +1,182 @@
+[
+  {
+    "_id": "bbHabCadi0000001",
+    "name": "Cadi, la Anciana de los Baños",
+    "type": "habitante",
+    "img": "systems/barbazul/assets/art/sirviente-cadi.webp",
+    "system": {
+      "naturaleza": "sirviente",
+      "rol": "Criada de los baños",
+      "motivacion": "Protección — Abusa de la compasión de la Novia",
+      "habitacion": "Baño",
+      "aspectoSensorial": "Pies descalzos chapoteando sobre charcos color óxido; olor a hierro húmedo y jabón viejo.",
+      "descripcion": "<p>Una anciana sirviente que acarrea sin descanso cubos de agua pesada y herrumbrosa para preparar el baño de la Novia. Agradece cualquier gesto de compasión sincera.</p>",
+      "secretos": "<p>Ha preparado el baño para todas las esposas anteriores antes de su última noche. Si la Novia la cuida, le ofrecerá información ambigua sobre lo que vio en el desagüe.</p>"
+    }
+  },
+  {
+    "_id": "bbHabNadi0000002",
+    "name": "Nadi, la Criada Impoluta",
+    "type": "habitante",
+    "img": "systems/barbazul/assets/art/servidumbre.webp",
+    "system": {
+      "naturaleza": "sirviente",
+      "rol": "Doncella de cámara",
+      "motivacion": "Disciplina — Muestra su necesidad por medios físicos",
+      "habitacion": "Sala de billar / Pasillos",
+      "aspectoSensorial": "Vestido gris almidonado con precisión matemática, cofia gris paloma, ojo derecho con una franja rojo parduzco en el iris.",
+      "descripcion": "<p>Joven de aspecto impecable que choca los talones con rigor militar. Encuentra cualquier mechón suelto o arruga en el vestido de la Novia absolutamente inaceptable.</p>",
+      "secretos": "<p>Sus dedos se alargan y se doblan en ángulos antinaturales mientras arranca cabellos de la cabeza de la Novia para «remediar su desaliño», guardándolos cuidadosamente en su delantal.</p>"
+    }
+  },
+  {
+    "_id": "bbHabMeryem00003",
+    "name": "Meryem, la Joven Cocinera",
+    "type": "habitante",
+    "img": "systems/barbazul/assets/art/nueva-novia.webp",
+    "system": {
+      "naturaleza": "sirviente",
+      "rol": "Cocinera",
+      "motivacion": "Curiosidad — Pervierte su propósito",
+      "habitacion": "Cocina",
+      "aspectoSensorial": "Vapor denso de ollas humeantes, manos enharinadas, sonrojo nervioso y olor a caldo dulce.",
+      "descripcion": "<p>Una joven cocinera absorbida por sus cazos y fogones. Observa a la nueva señora con una mezcla de timidez y fascinación morbosa.</p>",
+      "secretos": "<p>Vio a la última novia deambular por la cocina vestida únicamente con un delantal mientras Barbazul observaba desde las sombras.</p>"
+    }
+  },
+  {
+    "_id": "bbHabGizem000004",
+    "name": "Gizem, el Anciano de la Vela",
+    "type": "habitante",
+    "img": "systems/barbazul/assets/art/guardesa.webp",
+    "system": {
+      "naturaleza": "sirviente",
+      "rol": "Mayordomo anciano",
+      "motivacion": "Honor — Desafía abiertamente a la Novia",
+      "habitacion": "Sótano / Bodega",
+      "aspectoSensorial": "Cabello plateado, vela parpadeante que ahuyenta a las criaturas, voz suave pero inquisidora.",
+      "descripcion": "<p>Un viejo criado leal hasta la médula a Barbazul. Su mera presencia hace retroceder a los horrores menores, pero siempre exige pruebas de fidelidad hacia su señor.</p>",
+      "secretos": "<p>Anota cada desliz verbal de la Novia. Cree sinceramente que una esposa obediente no tiene nada que temer en la casa.</p>"
+    }
+  },
+  {
+    "_id": "bbHabNermin00005",
+    "name": "Nermin, la Criada de las Velas",
+    "type": "habitante",
+    "img": "systems/barbazul/assets/art/novia-sombra.webp",
+    "system": {
+      "naturaleza": "sirviente",
+      "rol": "Criada",
+      "motivacion": "Autoridad — Pervierte su propósito",
+      "habitacion": "Salón principal / Galería",
+      "aspectoSensorial": "Olor a cera derretida, humo acre y cortinas chamuscadas; sonrisa demasiado amplia.",
+      "descripcion": "<p>Obedece las órdenes de la señora con un celo aterradoramente literal, llevando cada mandato hasta consecuencias destructivas.</p>",
+      "secretos": "<p>Si se le ordena iluminar la sala, acabará prendiendo fuego a las cortinas mientras pregunta sonriente si la señora puede ver ya lo suficientemente bien.</p>"
+    }
+  },
+  {
+    "_id": "bbHabSabah000006",
+    "name": "Sabah, la Lavandera Amargada",
+    "type": "habitante",
+    "img": "systems/barbazul/assets/art/hermanas-velo.webp",
+    "system": {
+      "naturaleza": "sirviente",
+      "rol": "Lavandera",
+      "motivacion": "Rechazo — Desafía abiertamente a la Novia",
+      "habitacion": "Cuarto de la colada",
+      "aspectoSensorial": "Manos agrietadas y rojas por la lejía, olor a jabón cáustico y sábanas teñidas de rosa pálido.",
+      "descripcion": "<p>Una anciana lavandera resentida que lleva décadas lavando manchas imposibles de los vestidos y las sábanas de Barbazul. Desprecia a las novias jóvenes e ingenuas.</p>",
+      "secretos": "<p>Sabe qué manchas jamás salen de la seda blanca. A pesar de su hostilidad, teme envejecer sola sin nadie que la cuide.</p>"
+    }
+  },
+  {
+    "_id": "bbHabRecortes007",
+    "name": "La Mujer de los Recortes",
+    "type": "habitante",
+    "img": "systems/barbazul/assets/art/horror-recortes.webp",
+    "system": {
+      "naturaleza": "horror",
+      "rol": "Espectro de la belleza",
+      "motivacion": "Codicia — Pervierte su propósito",
+      "habitacion": "Cuarto de invitados",
+      "aspectoSensorial": "Hedor a afeite viejo, engrudo reseco y sangre; tijeras oxidadas que tintinean con suavidad.",
+      "descripcion": "<p>Su rostro está compuesto de recortes de mujeres hermosas pegados con sangre y cubiertos de polvos. Sonríe con labios prestados y ofrece a la Novia unas tijeras para «mejorar» su cara.</p>",
+      "secretos": "<p>Anhela recortar la mandíbula de la Novia para añadirla a su colección. Amenaza de habitación: Cuerpo → Patrones de belleza.</p>"
+    }
+  },
+  {
+    "_id": "bbHabPajaro00008",
+    "name": "Las Mujeres Pájaro en Jaulas",
+    "type": "habitante",
+    "img": "systems/barbazul/assets/art/horror-espejo.webp",
+    "system": {
+      "naturaleza": "horror",
+      "rol": "Novias enjauladas",
+      "motivacion": "Libertad — Abusa de la compasión de la Novia",
+      "habitacion": "Solario / Pajarera",
+      "aspectoSensorial": "Canto lastimoso que se apaga de golpe, aroma a plantas húmedas y plumas rotas; solo su reflejo en plata revela su forma humana.",
+      "descripcion": "<p>A primera vista parecen coloridos pájaros cantores, pero reflejadas en la tetera de plata son mujeres cadavéricas hacinadas dentro de las jaulas con vestidos de noche hechos de plumas.</p>",
+      "secretos": "<p>Susurran a la Novia preguntando si su canción será tan hermosa como la suya cuando Barbazul la encierre con ellas.</p>"
+    }
+  },
+  {
+    "_id": "bbHabElizabeth09",
+    "name": "El Retrato Viviente de Elizabeth",
+    "type": "habitante",
+    "img": "systems/barbazul/assets/art/retrato-elizabeth.webp",
+    "system": {
+      "naturaleza": "horror",
+      "rol": "Lienzo cosido",
+      "motivacion": "Venganza — Muestra su necesidad por medios físicos",
+      "habitacion": "Taller / Sala de costura",
+      "aspectoSensorial": "Lienzo tibio como una piel con fiebre alta, puntadas negras que sangran al tocarlas y reflejan cada herida en el cuerpo de la Novia.",
+      "descripcion": "<p>Un retrato a medio terminar de una versión «perfeccionada» de la propia Novia, firmado por Elizabeth. Cada hilo que se rasga en el lienzo abre la misma herida en el pecho de la Novia.</p>",
+      "secretos": "<p>Inspirado en el Ejemplo Sangriento (Cap. 4). Amenaza: Cuerpo → Patrones de belleza.</p>"
+    }
+  },
+  {
+    "_id": "bbHabHombrePer10",
+    "name": "El Hombre-Perro de la Perrera",
+    "type": "habitante",
+    "img": "systems/barbazul/assets/art/horror-eco.webp",
+    "system": {
+      "naturaleza": "horror",
+      "rol": "Guardián bestial",
+      "motivacion": "Disciplina — Desafía abiertamente a la Novia",
+      "habitacion": "Perrera",
+      "aspectoSensorial": "Chasquido de dientes de metal oxidado, baba espesa, olor a hierro mojado y pelaje apelmazado.",
+      "descripcion": "<p>Un horror con cuerpo de hombre y cabeza de perro que ronda alrededor de las jaulas husmeando el miedo y el aroma de la Novia.</p>",
+      "secretos": "<p>Puede ser apaciguado momentáneamente con una prenda íntima de la Novia (como un guante de satén) que se restregará por la cara.</p>"
+    }
+  },
+  {
+    "_id": "bbHabSiamesas011",
+    "name": "Las Siamesas de Satén Negro",
+    "type": "habitante",
+    "img": "systems/barbazul/assets/art/horror-sombra.webp",
+    "system": {
+      "naturaleza": "horror",
+      "rol": "Amantes unidas",
+      "motivacion": "Soledad — Muestra su necesidad por medios físicos",
+      "habitacion": "Habitación de invitados",
+      "aspectoSensorial": "Ruido pegajoso de dientes al reír, sábanas de satén negro helado, piel que se deshilacha dejando correr sangre tibia.",
+      "descripcion": "<p>Dos mujeres desnudas unidas por el hombro y la cadera que suplican a la Novia entre risas que se una a ellas sobre el lecho.</p>",
+      "secretos": "<p>Si logran atrapar a la Novia entre sus manos desolladas, intentarán coserla o fundirla con ellas para no volver a estar solas.</p>"
+    }
+  },
+  {
+    "_id": "bbHabCristal0012",
+    "name": "La Dama de Cristal Oscuro",
+    "type": "habitante",
+    "img": "systems/barbazul/assets/art/espectro-novia.webp",
+    "system": {
+      "naturaleza": "horror",
+      "rol": "Novia del salón de baile",
+      "motivacion": "Venganza — Desafía abiertamente a la Novia",
+      "habitacion": "Salón de baile",
+      "aspectoSensorial": "Crujido de vidrio astillado al caminar, reflejos distorsionados, frío cortante que emana del suelo.",
+      "descripcion": "<p>Se alza lentamente del suelo de cristal negro del salón de baile; su cuerpo es una silueta femenina translúcida de filos cortantes.</p>",
+      "secretos": "<p>Castiga cualquier intento de violencia devolviendo esquirlas de cristal contra quien ose golpearla.</p>"
+    }
+  }
+]

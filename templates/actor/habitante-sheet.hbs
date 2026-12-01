@@ -1,0 +1,92 @@
+<div class="bb-habitante-body">
+  <header class="bb-sheet-header bb-habitante-header">
+    <div class="bb-header-row">
+      <div class="bb-portrait-frame" data-action="onEditImage" title="{{localize 'BARBAZUL.Acciones.CambiarImagen'}}">
+        <img src="{{actor.img}}" alt="{{actor.name}}" />
+      </div>
+      <div class="bb-header-identity">
+        <input class="bb-title-input" type="text" name="name" value="{{actor.name}}" placeholder="{{localize 'BARBAZUL.Habitante.Nombre'}}" />
+        <div class="bb-inline-fields">
+          <label class="bb-field">
+            <span>{{localize "BARBAZUL.Habitante.Naturaleza"}}</span>
+            <select name="system.naturaleza">
+              {{#each naturalezas as |n|}}
+                <option value="{{n.key}}" {{#if n.selected}}selected{{/if}}>{{n.label}}</option>
+              {{/each}}
+            </select>
+          </label>
+          <label class="bb-field">
+            <span>{{localize "BARBAZUL.Habitante.Rol"}}</span>
+            <input type="text" name="system.rol" value="{{system.rol}}" placeholder="p. ej. Ama de llaves, Novia ahogada…" />
+          </label>
+          <label class="bb-field">
+            <span>{{localize "BARBAZUL.Habitante.Habitacion"}}</span>
+            <input type="text" name="system.habitacion" value="{{system.habitacion}}" placeholder="…" />
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="bb-section-block">
+    <label class="bb-field">
+      <span>{{localize "BARBAZUL.Habitante.Motivacion"}}</span>
+      <input type="text" name="system.motivacion" value="{{system.motivacion}}" placeholder="¿Qué anhela o necesita este habitante?" />
+    </label>
+    <label class="bb-field">
+      <span>{{localize "BARBAZUL.Habitante.AspectoSensorial"}}</span>
+      <input type="text" name="system.aspectoSensorial" value="{{system.aspectoSensorial}}" placeholder="Olores, sonidos, textura, detalles inquietantes…" />
+    </label>
+  </div>
+
+  <div class="bb-section-block">
+    <div class="bb-section-head">
+      <h2>{{localize "BARBAZUL.Comun.Descripcion"}}</h2>
+    </div>
+    <prose-mirror name="system.descripcion" value="{{system.descripcion}}" toggled compact>
+      {{{descripcionHTML}}}
+    </prose-mirror>
+  </div>
+
+  <div class="bb-section-block">
+    <div class="bb-section-head">
+      <h2>{{localize "BARBAZUL.Habitante.Movimientos"}}</h2>
+      {{#if editable}}
+        <button type="button" class="bb-btn-subtle" data-action="crearMovimiento">
+          <i class="fas fa-plus"></i> {{localize "BARBAZUL.Movimientos.Crear"}}
+        </button>
+      {{/if}}
+    </div>
+    {{#if movimientos.length}}
+      <div class="bb-moves-list">
+        {{#each movimientos as |m|}}
+          <div class="bb-move-row">
+            <div class="bb-move-main" data-action="usarMovimiento" data-item-id="{{m.id}}">
+              <span class="bb-move-name">{{m.name}}</span>
+              {{#if m.system.activador}}<p class="bb-move-trigger">{{m.system.activador}}</p>{{/if}}
+            </div>
+            <div class="bb-item-controls">
+              <button type="button" class="bb-icon-btn" data-action="abrirItem" data-item-id="{{m.id}}"><i class="fas fa-edit"></i></button>
+              {{#if ../editable}}
+                <button type="button" class="bb-icon-btn bb-danger" data-action="borrarItem" data-item-id="{{m.id}}"><i class="fas fa-trash"></i></button>
+              {{/if}}
+            </div>
+          </div>
+        {{/each}}
+      </div>
+    {{else}}
+      <p class="bb-empty-note">{{localize "BARBAZUL.Habitante.SinMovimientos"}}</p>
+    {{/if}}
+  </div>
+
+  {{#if isGM}}
+    <div class="bb-section-block bb-gm-only">
+      <div class="bb-section-head">
+        <h2><i class="fas fa-eye-slash"></i> {{localize "BARBAZUL.Habitante.SecretosGuardesa"}}</h2>
+      </div>
+      <prose-mirror name="system.secretos" value="{{system.secretos}}" toggled compact>
+        {{{secretosHTML}}}
+      </prose-mirror>
+    </div>
+  {{/if}}
+</div>

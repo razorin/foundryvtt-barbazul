@@ -1,0 +1,175 @@
+{
+  "id": "barbazul",
+  "title": "La Novia de Barbazul",
+  "description": "Sistema nativo para Foundry VTT v14 del juego de rol de horror gótico La Novia de Barbazul (Bluebeard's Bride), creado por Whitney «Strix» Beltrán, Marissa Kelly y Sarah Richardson. Incluye ficha compartida de La Novia con sincronización de Hermanas, libretos arrastrables, Caras secretas, movimientos agrupados con tiradas 2d6+Atributo, transformación visual de Desgarro, habitaciones integradas en Escenas, HUD discreto del Anillo, sets para Dice So Nice! y compendios completos.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "razorin",
+      "url": "https://github.com/razorin",
+      "flags": {}
+    }
+  ],
+  "url": "https://github.com/razorin/foundryvtt-barbazul",
+  "manifest": "https://github.com/razorin/foundryvtt-barbazul/releases/latest/download/system.json",
+  "download": "https://github.com/razorin/foundryvtt-barbazul/releases/latest/download/barbazul.zip",
+  "bugs": "https://github.com/razorin/foundryvtt-barbazul/issues",
+  "esmodules": [
+    "module/barbazul.mjs"
+  ],
+  "styles": [
+    "styles/barbazul.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "novia": {
+        "htmlFields": [
+          "notas",
+          "epilogoNotas"
+        ]
+      },
+      "hermana": {
+        "htmlFields": [
+          "notas"
+        ]
+      },
+      "habitante": {
+        "htmlFields": [
+          "descripcion",
+          "secretos"
+        ]
+      }
+    },
+    "Item": {
+      "libreto": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "movimiento": {
+        "htmlFields": [
+          "descripcion",
+          "resultado10",
+          "resultado79",
+          "resultado6"
+        ]
+      },
+      "prenda": {
+        "htmlFields": [
+          "descripcion",
+          "verdad"
+        ]
+      },
+      "llave": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      }
+    }
+  },
+  "packFolders": [
+    {
+      "name": "La Novia de Barbazul",
+      "sorting": "m",
+      "color": "#144570",
+      "packs": [
+        "libretos",
+        "movimientos",
+        "habitantes",
+        "prendas-y-llaves",
+        "tablas",
+        "guias"
+      ]
+    }
+  ],
+  "packs": [
+    {
+      "name": "libretos",
+      "label": "Libretos de Hermanas",
+      "path": "packs/libretos",
+      "type": "Item",
+      "system": "barbazul",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "movimientos",
+      "label": "Movimientos y Caras",
+      "path": "packs/movimientos",
+      "type": "Item",
+      "system": "barbazul",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "habitantes",
+      "label": "Sirvientes y Horrores",
+      "path": "packs/habitantes",
+      "type": "Actor",
+      "system": "barbazul",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "prendas-y-llaves",
+      "label": "Prendas, Objetos y Llaves",
+      "path": "packs/prendas-y-llaves",
+      "type": "Item",
+      "system": "barbazul",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tablas",
+      "label": "Tablas de la Guardesa",
+      "path": "packs/tablas",
+      "type": "RollTable",
+      "system": "barbazul",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "guias",
+      "label": "El Cuento y Guía de la Guardesa",
+      "path": "packs/guias",
+      "type": "JournalEntry",
+      "system": "barbazul",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "flags": {
+    "hotReload": {
+      "extensions": ["css", "hbs", "json"],
+      "paths": ["styles", "templates", "lang"]
+    }
+  }
+}

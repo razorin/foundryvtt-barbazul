@@ -1,0 +1,2499 @@
+/* ==========================================================================
+   LA NOVIA DE BARBAZUL — Tema Gótico Victoriano Oscuro (Foundry VTT v14)
+   Inspirado en la portada y atmósfera de la casa: Obsidiana, Terciopelo
+   Azul Barbazul, Latón Antiguo, Sangre Seca y Hueso.
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap");
+
+:root {
+  --bb-void: #07080b;
+  --bb-stone: #0e1117;
+  --bb-panel: #141821;
+  --bb-elevated: #1b212e;
+  --bb-input: #0a0c11;
+
+  --bb-blue: #184a78;
+  --bb-blue-bright: #5b9ad6;
+  --bb-blue-deep: #0c233b;
+  --bb-blue-glow: rgba(91, 154, 214, 0.35);
+
+  --bb-gold: #b89652;
+  --bb-gold-bright: #e4c989;
+  --bb-gold-dim: #66522e;
+  --bb-gold-faint: rgba(184, 150, 82, 0.22);
+
+  --bb-crimson: #8f1b24;
+  --bb-crimson-bright: #d43945;
+  --bb-crimson-deep: #3d090f;
+  --bb-crimson-glow: rgba(180, 38, 48, 0.45);
+
+  --bb-bone: #ece3d2;
+  --bb-bone-muted: #a69b88;
+  --bb-bone-faint: #6f6659;
+
+  --bb-border: rgba(184, 150, 82, 0.28);
+  --bb-border-strong: rgba(184, 150, 82, 0.55);
+
+  --bb-font-display: "Cinzel", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --bb-font-body: "Cormorant Garamond", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --bb-font-ui: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* ==========================================================================
+   Ventanas ApplicationV2 (Actores, Items, Panel de Habitación)
+   ========================================================================== */
+
+.application.barbazul.sheet {
+  --color-text-primary: var(--bb-bone);
+  --color-text-secondary: var(--bb-bone-muted);
+  --color-border: var(--bb-border);
+  font-family: var(--bb-font-body);
+  font-size: 16px;
+  color: var(--bb-bone);
+  background: radial-gradient(ellipse at top, #152236 0%, var(--bb-stone) 38%, var(--bb-void) 100%);
+  border: 1px solid var(--bb-gold-dim);
+  box-shadow: 0 16px 46px rgba(0, 0, 0, 0.88), inset 0 0 0 1px rgba(228, 201, 137, 0.08);
+}
+
+.application.barbazul.sheet .window-header {
+  background: linear-gradient(180deg, #121a27 0%, #090c11 100%);
+  border-bottom: 1px solid var(--bb-gold-dim);
+  color: var(--bb-gold-bright);
+  font-family: var(--bb-font-display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.application.barbazul.sheet .window-header .window-title {
+  color: var(--bb-gold-bright);
+  font-size: 0.9rem;
+}
+
+.application.barbazul.sheet .window-content {
+  background: transparent;
+  color: var(--bb-bone);
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Scrollbar gótico */
+.application.barbazul ::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+.application.barbazul ::-webkit-scrollbar-track {
+  background: var(--bb-void);
+}
+.application.barbazul ::-webkit-scrollbar-thumb {
+  background: var(--bb-gold-dim);
+  border-radius: 3px;
+}
+.application.barbazul ::-webkit-scrollbar-thumb:hover {
+  background: var(--bb-gold);
+}
+
+/* Inputs oscuros con latón */
+.barbazul input[type="text"],
+.barbazul input[type="number"],
+.barbazul textarea,
+.barbazul select {
+  font-family: var(--bb-font-body);
+  font-size: 1rem;
+  color: var(--bb-bone);
+  background: var(--bb-input);
+  border: 1px solid var(--bb-gold-dim);
+  border-radius: 3px;
+  padding: 5px 9px;
+}
+
+.barbazul input::placeholder,
+.barbazul textarea::placeholder {
+  color: var(--bb-bone-faint);
+  font-style: italic;
+}
+
+.barbazul input:focus,
+.barbazul textarea:focus,
+.barbazul select:focus {
+  outline: none;
+  border-color: var(--bb-gold-bright);
+  box-shadow: 0 0 0 1px rgba(228, 201, 137, 0.28);
+}
+
+.barbazul select option {
+  background: var(--bb-stone);
+  color: var(--bb-bone);
+}
+
+.barbazul prose-mirror {
+  background: rgba(8, 10, 14, 0.65);
+  border: 1px solid var(--bb-gold-dim);
+  border-radius: 3px;
+  padding: 6px 10px;
+  color: var(--bb-bone);
+}
+
+/* ==========================================================================
+   Cabeceras de Ficha
+   ========================================================================== */
+
+.bb-sheet-header {
+  flex: 0 0 auto;
+  padding: 12px 18px 10px;
+  background: linear-gradient(180deg, rgba(19, 44, 74, 0.32) 0%, rgba(10, 12, 17, 0.72) 100%);
+  border-bottom: 1px solid var(--bb-gold-dim);
+}
+
+.bb-crest-banner {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 6px;
+}
+
+.bb-crest-img {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
+  border: none;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.7));
+}
+
+.bb-crest-mini {
+  height: 34px;
+  width: auto;
+  margin: 0 auto 8px;
+  display: block;
+  border: none;
+}
+
+.bb-header-row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.bb-portrait-frame {
+  width: 84px;
+  height: 84px;
+  flex: 0 0 84px;
+  border-radius: 5px;
+  overflow: hidden;
+  border: 2px solid var(--bb-gold);
+  box-shadow: 0 0 0 2px var(--bb-void), 0 6px 18px rgba(0, 0, 0, 0.75);
+  cursor: pointer;
+  background: var(--bb-void);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.bb-portrait-frame:hover {
+  transform: scale(1.03);
+  border-color: var(--bb-gold-bright);
+}
+
+.bb-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: none;
+  display: block;
+}
+
+.bb-portrait-medallion {
+  border-radius: 50%;
+  background: #e9dfcb;
+}
+
+.bb-portrait-novia {
+  width: 96px;
+  height: 96px;
+  flex: 0 0 96px;
+}
+
+.bb-item-icon-frame {
+  width: 68px;
+  height: 68px;
+  flex: 0 0 68px;
+}
+
+.bb-header-identity {
+  flex: 1;
+  min-width: 0;
+}
+
+.bb-header-title-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.barbazul input.bb-title-input {
+  flex: 1;
+  min-width: 180px;
+  font-family: var(--bb-font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--bb-gold-bright);
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--bb-gold-dim);
+  border-radius: 0;
+  padding: 2px 4px;
+  height: auto;
+}
+
+.barbazul input.bb-title-input:focus {
+  border-bottom-color: var(--bb-blue-bright);
+  box-shadow: none;
+}
+
+.bb-archetype-tag {
+  font-family: var(--bb-font-display);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  background: linear-gradient(180deg, var(--bb-blue-deep) 0%, #071321 100%);
+  color: var(--bb-gold-bright);
+  border: 1px solid var(--bb-gold-dim);
+  border-radius: 2px;
+}
+
+.bb-epigraph {
+  margin: 4px 0 8px;
+  font-style: italic;
+  font-size: 0.98rem;
+  color: var(--bb-bone-muted);
+  line-height: 1.3;
+}
+
+.bb-muted {
+  color: var(--bb-bone-muted);
+  font-size: 0.88rem;
+}
+
+/* --- Barra del Anillo --- */
+.bb-ring-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 12px;
+  background: linear-gradient(90deg, rgba(16, 42, 71, 0.65), rgba(20, 24, 33, 0.85));
+  border: 1px solid var(--bb-gold-dim);
+  border-left: 3px solid var(--bb-gold);
+  border-radius: 3px;
+}
+
+.bb-ring-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  border: none;
+}
+
+.bb-ring-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.bb-ring-label {
+  font-family: var(--bb-font-ui);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--bb-blue-bright);
+  font-weight: 700;
+}
+
+.bb-ring-holder {
+  font-size: 1.05rem;
+  color: var(--bb-gold-bright);
+}
+
+.bb-ring-empty {
+  color: var(--bb-bone-muted);
+}
+
+.bb-status-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.bb-push-right {
+  margin-left: auto;
+}
+
+/* --- Atributos (Carne / Entereza / Sangre) --- */
+.bb-attributes-bar {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--bb-gold-faint);
+}
+
+.bb-attr-medallion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.bb-attr-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bb-attr-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px solid var(--bb-gold);
+  background: radial-gradient(circle at 35% 30%, #242e40 0%, #0d1118 80%);
+  box-shadow: 0 0 0 2px var(--bb-void), 0 4px 12px rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  color: var(--bb-bone);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.bb-attr-medallion.is-fixed .bb-attr-circle {
+  border-color: var(--bb-blue-bright);
+  background: radial-gradient(circle at 35% 30%, #1d4e7d 0%, #0b1b2d 85%);
+  box-shadow: 0 0 12px var(--bb-blue-glow);
+}
+
+.bb-attr-circle:hover {
+  transform: scale(1.08);
+  border-color: var(--bb-gold-bright);
+  box-shadow: 0 0 14px rgba(228, 201, 137, 0.45);
+}
+
+.bb-attr-val {
+  font-family: var(--bb-font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--bb-gold-bright);
+}
+
+.bb-attr-step {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--bb-gold-dim);
+  background: var(--bb-panel);
+  color: var(--bb-bone-muted);
+  font-weight: 700;
+  font-size: 0.85rem;
+  line-height: 1;
+  padding: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bb-attr-step:hover {
+  background: var(--bb-blue);
+  color: var(--bb-bone);
+  border-color: var(--bb-gold);
+}
+
+.bb-attr-label {
+  font-family: var(--bb-font-display);
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--bb-bone-muted);
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   Pestañas (ApplicationV2 tabs)
+   ========================================================================== */
+
+.bb-sheet-tabs.tabs {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 16px;
+  background: #0a0c11;
+  border-bottom: 1px solid var(--bb-gold-dim);
+}
+
+.bb-tab-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  font-family: var(--bb-font-display);
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bb-bone-muted);
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.bb-tab-link:hover {
+  color: var(--bb-gold-bright);
+  background: rgba(184, 150, 82, 0.07);
+}
+
+.bb-tab-link.active {
+  color: var(--bb-gold-bright);
+  border-bottom-color: var(--bb-gold-bright);
+  background: rgba(24, 74, 120, 0.22);
+  font-weight: 700;
+}
+
+/* Paneles de pestañas con scroll independiente */
+.application.barbazul .tab.bb-tab-panel {
+  display: none;
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 16px 18px 20px;
+}
+
+.application.barbazul .tab.bb-tab-panel.active {
+  display: block;
+}
+
+.bb-item-body,
+.bb-habitante-body,
+.bb-room-drawer-body {
+  display: block;
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 16px 18px 20px;
+}
+
+/* ==========================================================================
+   Bloques de Sección
+   ========================================================================== */
+
+.bb-section-block {
+  background: linear-gradient(180deg, rgba(22, 27, 38, 0.88) 0%, rgba(14, 17, 23, 0.94) 100%);
+  border: 1px solid var(--bb-border);
+  border-top: 2px solid var(--bb-gold-dim);
+  border-radius: 4px;
+  padding: 13px 15px;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.42);
+}
+
+.bb-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--bb-gold-faint);
+}
+
+.bb-section-head h2 {
+  margin: 0;
+  font-family: var(--bb-font-display);
+  font-size: 0.96rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bb-gold-bright);
+  border: none;
+}
+
+.bb-section-sub {
+  margin: 2px 0 0;
+  font-size: 0.88rem;
+  font-style: italic;
+  color: var(--bb-bone-muted);
+}
+
+.bb-group-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bb-cat-medallion {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--bb-gold);
+  background: #e8decb;
+  padding: 1px;
+}
+
+.bb-mt {
+  margin-top: 14px;
+}
+
+/* ==========================================================================
+   Marcador de Prendas (Fidelidad 3 / Deslealtad 3)
+   ========================================================================== */
+
+.bb-tokens-panel {
+  text-align: center;
+  padding: 16px 16px 18px;
+  margin-bottom: 16px;
+  background: radial-gradient(ellipse at center, rgba(22, 42, 68, 0.42) 0%, rgba(10, 12, 17, 0.92) 78%);
+  border: 1px solid var(--bb-gold-dim);
+  box-shadow: inset 0 0 0 3px var(--bb-void), inset 0 0 0 4px rgba(184, 150, 82, 0.35), 0 8px 24px rgba(0, 0, 0, 0.55);
+  border-radius: 4px;
+}
+
+.bb-ribbon-title {
+  display: inline-block;
+  padding: 5px 24px;
+  background: linear-gradient(180deg, #101722 0%, #07090d 100%);
+  color: var(--bb-gold-bright);
+  font-family: var(--bb-font-display);
+  font-size: 0.84rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  border: 1px solid var(--bb-gold);
+  margin-bottom: 6px;
+}
+
+.bb-tokens-subtitle {
+  margin: 4px auto 14px;
+  max-width: 560px;
+  font-size: 0.96rem;
+  font-style: italic;
+  color: var(--bb-bone-muted);
+}
+
+.bb-tokens-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.bb-token-track {
+  padding: 12px 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(184, 150, 82, 0.22);
+  background: rgba(8, 10, 14, 0.62);
+}
+
+.bb-track-fidelidad {
+  border-top: 2px solid var(--bb-blue-bright);
+}
+
+.bb-track-deslealtad {
+  border-top: 2px solid var(--bb-crimson-bright);
+}
+
+.bb-track-heading {
+  margin: 0 0 10px;
+  font-family: var(--bb-font-display);
+  font-size: 0.88rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: none;
+}
+
+.bb-track-fidelidad .bb-track-heading {
+  color: var(--bb-blue-bright);
+}
+
+.bb-track-deslealtad .bb-track-heading {
+  color: var(--bb-crimson-bright);
+}
+
+.bb-medallion-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.bb-medallion-btn {
+  width: 62px;
+  height: 62px;
+  padding: 4px;
+  border-radius: 50%;
+  border: 2px solid var(--bb-gold-dim);
+  background: #dfd4be;
+  cursor: pointer;
+  opacity: 0.34;
+  filter: grayscale(1) brightness(0.75);
+  transition: all 0.2s ease;
+}
+
+.bb-medallion-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border: none;
+  display: block;
+}
+
+.bb-medallion-btn:hover {
+  opacity: 0.85;
+  filter: none;
+  transform: scale(1.07);
+}
+
+.bb-track-fidelidad .bb-medallion-btn.is-filled {
+  opacity: 1;
+  filter: none;
+  border-color: var(--bb-blue-bright);
+  background: #dbe8f6;
+  box-shadow: 0 0 0 3px rgba(91, 154, 214, 0.28), 0 0 18px rgba(91, 154, 214, 0.55);
+}
+
+.bb-track-deslealtad .bb-medallion-btn.is-filled {
+  opacity: 1;
+  filter: sepia(0.45) saturate(3) hue-rotate(-32deg);
+  border-color: var(--bb-crimson-bright);
+  background: #f0d0d2;
+  box-shadow: 0 0 0 3px rgba(212, 57, 69, 0.32), 0 0 18px rgba(212, 57, 69, 0.6);
+}
+
+.bb-track-badge {
+  display: inline-block;
+  margin-top: 10px;
+  font-family: var(--bb-font-ui);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.bb-badge-blue {
+  background: var(--bb-blue);
+  color: var(--bb-bone);
+  border: 1px solid var(--bb-blue-bright);
+}
+
+.bb-badge-crimson {
+  background: var(--bb-crimson);
+  color: var(--bb-bone);
+  border: 1px solid var(--bb-crimson-bright);
+}
+
+/* ==========================================================================
+   Tarjetas de Hermanas en La Novia
+   ========================================================================== */
+
+.bb-drop-hint {
+  font-size: 0.84rem;
+  color: var(--bb-bone-muted);
+  font-style: italic;
+}
+
+.bb-sisters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 10px;
+}
+
+.bb-sister-card {
+  background: linear-gradient(180deg, rgba(24, 30, 42, 0.92), rgba(13, 16, 23, 0.96));
+  border: 1px solid var(--bb-border);
+  border-radius: 4px;
+  padding: 10px 12px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.bb-sister-card.has-ring {
+  border-color: var(--bb-gold-bright);
+  box-shadow: 0 0 16px rgba(228, 201, 137, 0.22);
+}
+
+.bb-sister-card.is-shattered {
+  background: linear-gradient(180deg, #1b0a0d 0%, #090506 100%);
+  border-color: var(--bb-crimson-bright);
+  box-shadow: 0 0 14px rgba(143, 27, 36, 0.45);
+}
+
+.bb-sister-top {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.bb-sister-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--bb-gold);
+  background: #e8decb;
+  cursor: pointer;
+}
+
+.bb-sister-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.bb-sister-name {
+  display: block;
+  font-family: var(--bb-font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--bb-gold-bright);
+  cursor: pointer;
+}
+
+.bb-sister-name:hover {
+  color: var(--bb-blue-bright);
+}
+
+.bb-sister-role {
+  display: block;
+  font-size: 0.84rem;
+  font-style: italic;
+  color: var(--bb-bone-muted);
+}
+
+.bb-sister-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 5px;
+}
+
+.bb-sister-trauma-bar {
+  display: flex;
+  gap: 5px;
+  margin-top: 9px;
+  padding-top: 7px;
+  border-top: 1px solid var(--bb-gold-faint);
+}
+
+.bb-mini-heart {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #d8ccb4;
+  padding: 1px;
+  opacity: 0.25;
+  filter: grayscale(1);
+}
+
+.bb-mini-heart img {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.bb-mini-heart.is-filled {
+  opacity: 1;
+  background: #ebc5c8;
+  filter: sepia(0.6) saturate(4.5) hue-rotate(-36deg);
+  box-shadow: 0 0 8px var(--bb-crimson-glow);
+}
+
+.bb-sister-note {
+  margin: 6px 0 0;
+  font-size: 0.86rem;
+  color: var(--bb-bone-muted);
+}
+
+.bb-empty-dropzone {
+  text-align: center;
+  padding: 26px 16px;
+  border: 1px dashed var(--bb-gold-dim);
+  background: rgba(8, 10, 14, 0.45);
+  border-radius: 4px;
+  color: var(--bb-bone-muted);
+}
+
+.bb-empty-dropzone i {
+  font-size: 1.8rem;
+  color: var(--bb-gold);
+  margin-bottom: 6px;
+}
+
+/* ==========================================================================
+   Caras y Movimientos
+   ========================================================================== */
+
+.bb-faces-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.bb-face-card {
+  background: rgba(10, 13, 19, 0.75);
+  border: 1px solid var(--bb-border);
+  border-radius: 4px;
+  padding: 10px 12px;
+  transition: all 0.15s ease;
+}
+
+.bb-face-card.is-chosen {
+  border: 1px solid var(--bb-crimson-bright);
+  background: linear-gradient(180deg, rgba(143, 27, 36, 0.28), rgba(20, 10, 13, 0.92));
+  box-shadow: 0 0 14px rgba(143, 27, 36, 0.35);
+}
+
+.bb-face-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.bb-face-select-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: var(--bb-gold-bright);
+  font-family: var(--bb-font-display);
+  font-size: 0.88rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.bb-face-card.is-chosen .bb-face-select-btn i {
+  color: var(--bb-crimson-bright);
+}
+
+.bb-face-text {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.4;
+  color: var(--bb-bone);
+}
+
+.bb-secret-veil {
+  text-align: center;
+  padding: 18px;
+  background: rgba(8, 10, 14, 0.65);
+  border: 1px dashed var(--bb-gold-dim);
+  font-style: italic;
+  color: var(--bb-bone-muted);
+}
+
+.bb-moves-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.bb-move-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 9px 12px;
+  background: rgba(10, 13, 19, 0.78);
+  border: 1px solid rgba(184, 150, 82, 0.2);
+  border-left: 3px solid var(--bb-gold-dim);
+  border-radius: 3px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.bb-group-anillo .bb-move-row {
+  border-left-color: var(--bb-blue-bright);
+}
+
+.bb-group-salida .bb-move-row {
+  border-left-color: var(--bb-crimson-bright);
+}
+
+.bb-move-row:hover {
+  background: rgba(24, 74, 120, 0.22);
+  border-color: var(--bb-gold);
+}
+
+.bb-move-main {
+  flex: 1;
+  cursor: pointer;
+}
+
+.bb-move-title-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.bb-move-name {
+  font-family: var(--bb-font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--bb-bone);
+}
+
+.bb-move-trigger {
+  margin: 4px 0 0;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  color: var(--bb-bone-muted);
+}
+
+.bb-roll-chip {
+  font-family: var(--bb-font-ui);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 10px;
+  background: var(--bb-blue);
+  color: var(--bb-bone);
+  border: 1px solid var(--bb-blue-bright);
+  white-space: nowrap;
+}
+
+.bb-roll-chip.bb-chip-narrative {
+  background: rgba(184, 150, 82, 0.14);
+  color: var(--bb-gold-bright);
+  border-color: var(--bb-gold-dim);
+}
+
+/* ==========================================================================
+   Footer de Trauma (5 Corazones Agrietados)
+   ========================================================================== */
+
+.bb-trauma-footer {
+  flex: 0 0 auto;
+  padding: 9px 18px 11px;
+  background: linear-gradient(180deg, #0c0f15 0%, #06070a 100%);
+  border-top: 1px solid var(--bb-gold-dim);
+}
+
+.bb-trauma-ribbon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.bb-trauma-title {
+  font-family: var(--bb-font-display);
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--bb-gold-bright);
+  font-weight: 700;
+}
+
+.bb-trauma-hearts {
+  display: flex;
+  gap: 8px;
+}
+
+.bb-heart-btn {
+  width: 42px;
+  height: 42px;
+  padding: 3px;
+  border-radius: 50%;
+  border: 2px solid var(--bb-gold-dim);
+  background: #dfd4be;
+  cursor: pointer;
+  opacity: 0.34;
+  filter: grayscale(1) brightness(0.75);
+  transition: all 0.2s ease;
+}
+
+.bb-heart-btn img {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+.bb-heart-btn:hover {
+  opacity: 0.85;
+  transform: scale(1.08);
+}
+
+.bb-heart-btn.is-filled {
+  opacity: 1;
+  background: #f0c9cc;
+  filter: sepia(0.65) saturate(4.5) hue-rotate(-36deg);
+  border-color: var(--bb-crimson-bright);
+  box-shadow: 0 0 14px var(--bb-crimson-glow);
+}
+
+.bb-trauma-count {
+  font-family: var(--bb-font-display);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--bb-crimson-bright);
+}
+
+/* ==========================================================================
+   Desgarro & Habitación Prohibida
+   ========================================================================== */
+
+.bb-shattered-plate,
+.bb-prohibida-banner {
+  background: radial-gradient(ellipse at top, #2c090e 0%, #080607 72%);
+  color: var(--bb-bone);
+  border: 1px solid var(--bb-crimson-bright);
+  box-shadow: inset 0 0 0 3px #080607, inset 0 0 0 4px rgba(184, 150, 82, 0.38), 0 10px 28px rgba(0, 0, 0, 0.7);
+  padding: 22px 24px;
+  text-align: center;
+  margin-bottom: 14px;
+  border-radius: 4px;
+}
+
+.bb-shattered-title {
+  font-family: var(--bb-font-display);
+  font-size: 1.85rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bb-bone);
+  text-shadow: 0 2px 16px rgba(212, 57, 69, 0.85);
+  margin: 4px 0 12px;
+  border: none;
+}
+
+.bb-shattered-passage {
+  background: rgba(8, 6, 7, 0.88);
+  color: var(--bb-gold-bright);
+  padding: 16px 20px;
+  margin: 14px auto;
+  max-width: 560px;
+  font-family: var(--bb-font-display);
+  font-size: 0.96rem;
+  line-height: 1.6;
+  border: 1px solid var(--bb-gold);
+}
+
+.bb-shattered-guide {
+  max-width: 520px;
+  margin: 18px auto 0;
+  text-align: left;
+}
+
+/* Transformación carmesí-abismo cuando una Hermana entra en Desgarro */
+.application.barbazul.sheet.is-desgarrada {
+  background: radial-gradient(ellipse at top, #2e080d 0%, #090607 48%, #040304 100%);
+  border-color: var(--bb-crimson-bright);
+  box-shadow: 0 0 36px rgba(143, 27, 36, 0.55), 0 16px 46px rgba(0, 0, 0, 0.95);
+}
+
+.application.barbazul.sheet.is-desgarrada .bb-sheet-header {
+  background: linear-gradient(180deg, rgba(110, 16, 24, 0.45) 0%, rgba(9, 6, 7, 0.9) 100%);
+  border-bottom-color: var(--bb-crimson);
+}
+
+.application.barbazul.sheet.is-desgarrada .bb-section-block {
+  background: rgba(16, 8, 10, 0.9);
+  border-color: rgba(180, 38, 48, 0.38);
+  border-top-color: var(--bb-crimson-bright);
+}
+
+/* ==========================================================================
+   Formularios, Lazos, Listas y Botones
+   ========================================================================== */
+
+.bb-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.bb-aspect-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.bb-field-wide {
+  grid-column: 1 / -1;
+}
+
+.bb-inline-fields {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.bb-inline-fields .bb-field {
+  flex: 1;
+  min-width: 140px;
+}
+
+.bb-inline-fields .bb-field-sm {
+  flex: 0 0 90px;
+  min-width: 80px;
+}
+
+.bb-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bb-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.bb-field > span,
+.bb-field > label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--bb-gold-bright);
+}
+
+.bb-field > span em {
+  color: var(--bb-bone-muted);
+  font-weight: 400;
+}
+
+.bb-field-check {
+  flex-direction: row;
+  align-items: center;
+  gap: 7px;
+}
+
+.bb-bond-intro {
+  font-style: italic;
+  margin: 0 0 10px;
+  color: var(--bb-blue-bright);
+  font-weight: 600;
+}
+
+.bb-bond-card {
+  padding: 10px 12px;
+  background: rgba(10, 13, 19, 0.78);
+  border: 1px solid var(--bb-border);
+  border-left: 3px solid var(--bb-gold);
+  border-radius: 3px;
+  margin-bottom: 10px;
+}
+
+.bb-bond-sentence {
+  margin: 0 0 7px;
+  line-height: 1.5;
+  color: var(--bb-bone);
+}
+
+.barbazul input.bb-bond-inline {
+  display: inline-block;
+  width: 135px;
+  padding: 1px 6px;
+  border: none;
+  border-bottom: 1px solid var(--bb-blue-bright);
+  background: transparent;
+  font-weight: 700;
+  color: var(--bb-blue-bright);
+}
+
+.bb-key-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 6px 0;
+}
+
+.bb-key-list li {
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 6px;
+  line-height: 1.4;
+  color: var(--bb-bone);
+}
+
+.bb-key-list li::before {
+  content: "⚷";
+  position: absolute;
+  left: 2px;
+  top: 0;
+  color: var(--bb-gold-bright);
+  font-weight: 700;
+}
+
+.bb-item-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bb-item-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 10px;
+  background: rgba(10, 13, 19, 0.78);
+  border: 1px solid var(--bb-border);
+  border-radius: 3px;
+}
+
+.bb-prenda-fidelidad {
+  border-left: 3px solid var(--bb-blue-bright);
+}
+
+.bb-prenda-deslealtad {
+  border-left: 3px solid var(--bb-crimson-bright);
+}
+
+.bb-item-thumb {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--bb-gold);
+  background: #e8decb;
+  cursor: pointer;
+}
+
+.bb-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.bb-item-name {
+  display: block;
+  font-weight: 700;
+  color: var(--bb-bone);
+  cursor: pointer;
+}
+
+.bb-item-name:hover {
+  color: var(--bb-gold-bright);
+}
+
+.bb-item-sub {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--bb-bone-muted);
+}
+
+.bb-item-controls,
+.bb-btn-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Botones góticos */
+.bb-btn-gold,
+.bb-btn-crimson,
+.bb-btn-ivory,
+.bb-btn-subtle {
+  font-family: var(--bb-font-ui);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 5px 11px;
+  border-radius: 3px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  line-height: 1.2;
+  transition: filter 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.bb-btn-gold {
+  background: linear-gradient(180deg, #1d4a75 0%, #102a46 100%);
+  color: var(--bb-gold-bright);
+  border: 1px solid var(--bb-gold);
+}
+
+.bb-btn-crimson {
+  background: linear-gradient(180deg, #9e1f2a 0%, #5e1017 100%);
+  color: var(--bb-bone);
+  border: 1px solid var(--bb-crimson-bright);
+}
+
+.bb-btn-ivory {
+  background: linear-gradient(180deg, #27201a 0%, #14100d 100%);
+  color: var(--bb-gold-bright);
+  border: 1px solid var(--bb-gold);
+}
+
+.bb-btn-subtle {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--bb-bone);
+  border: 1px solid var(--bb-gold-dim);
+}
+
+.bb-btn-gold:hover,
+.bb-btn-crimson:hover,
+.bb-btn-ivory:hover,
+.bb-btn-subtle:hover {
+  filter: brightness(1.18);
+  border-color: var(--bb-gold-bright);
+}
+
+.bb-icon-btn {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--bb-bone-muted);
+  border-radius: 3px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bb-icon-btn:hover {
+  background: rgba(184, 150, 82, 0.16);
+  color: var(--bb-gold-bright);
+}
+
+.bb-icon-btn.bb-danger:hover {
+  color: var(--bb-crimson-bright);
+  background: rgba(143, 27, 36, 0.25);
+}
+
+.bb-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--bb-font-ui);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.bb-pill-gold {
+  background: rgba(184, 150, 82, 0.2);
+  color: var(--bb-gold-bright);
+  border: 1px solid var(--bb-gold);
+}
+
+.bb-pill-blue {
+  background: rgba(24, 74, 120, 0.45);
+  color: #a9d0f5;
+  border: 1px solid var(--bb-blue-bright);
+}
+
+.bb-pill-crimson {
+  background: rgba(143, 27, 36, 0.42);
+  color: #f5b3b8;
+  border: 1px solid var(--bb-crimson-bright);
+}
+
+.bb-pill-dark {
+  background: #090607;
+  color: var(--bb-crimson-bright);
+  border: 1px solid var(--bb-crimson-bright);
+}
+
+.bb-subcard {
+  padding: 10px;
+  border: 1px solid var(--bb-border);
+  border-radius: 3px;
+  margin-bottom: 8px;
+  background: rgba(8, 10, 14, 0.65);
+}
+
+.bb-subcard-head,
+.bb-option-edit-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.bb-subcard-head input,
+.bb-option-edit-row input {
+  flex: 1;
+}
+
+.bb-checkbox-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+  font-size: 0.88rem;
+  color: var(--bb-bone);
+}
+
+.bb-checkbox-row label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.bb-gm-only {
+  border-top-color: var(--bb-crimson-bright);
+  background: linear-gradient(180deg, rgba(61, 9, 15, 0.45), rgba(14, 10, 12, 0.92));
+}
+
+.bb-empty-note {
+  font-style: italic;
+  color: var(--bb-bone-muted);
+  margin: 6px 0;
+}
+
+.bb-utility-bar {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 6px;
+}
+
+/* ==========================================================================
+   Panel de Habitación de Escena (La Guardesa)
+   ========================================================================== */
+
+.bb-room-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.bb-room-header h2 {
+  margin: 0;
+  font-family: var(--bb-font-display);
+  font-size: 1.15rem;
+  color: var(--bb-gold-bright);
+  border: none;
+}
+
+.bb-kicker {
+  font-family: var(--bb-font-ui);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--bb-blue-bright);
+  font-weight: 700;
+}
+
+.bb-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 10px;
+}
+
+.bb-aspect-chip {
+  font-family: var(--bb-font-ui);
+  font-size: 0.78rem;
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--bb-gold-dim);
+  background: var(--bb-input);
+  color: var(--bb-bone-muted);
+  cursor: pointer;
+}
+
+.bb-aspect-chip.is-active,
+.bb-aspect-chip:hover {
+  background: var(--bb-blue);
+  color: var(--bb-bone);
+  border-color: var(--bb-blue-bright);
+}
+
+.bb-room-moves-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.bb-room-move-btn {
+  width: 100%;
+  text-align: left;
+  padding: 7px 11px;
+  background: rgba(10, 13, 19, 0.78);
+  border: 1px solid var(--bb-border);
+  border-radius: 3px;
+  color: var(--bb-bone);
+  font-family: var(--bb-font-body);
+  font-size: 0.96rem;
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  cursor: pointer;
+  transition: background 0.15s ease, opacity 0.15s ease;
+}
+
+.bb-room-move-btn i {
+  color: var(--bb-gold);
+  font-size: 0.85rem;
+}
+
+.bb-room-move-btn:hover {
+  background: rgba(24, 74, 120, 0.25);
+  border-color: var(--bb-gold);
+}
+
+.bb-room-move-btn.is-used {
+  opacity: 0.5;
+  text-decoration: line-through;
+  background: rgba(61, 9, 15, 0.3);
+  border-color: rgba(143, 27, 36, 0.4);
+}
+
+.bb-room-move-btn.is-used i {
+  color: var(--bb-crimson-bright);
+}
+
+/* ==========================================================================
+   HUD Discreto del Anillo y Prendas
+   ========================================================================== */
+
+#barbazul-bride-hud {
+  position: fixed;
+  left: 16px;
+  bottom: 84px;
+  z-index: 60;
+  pointer-events: auto;
+  width: auto;
+  height: auto;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.bb-hud-dock {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px 6px 6px;
+  background: linear-gradient(180deg, rgba(16, 21, 31, 0.95), rgba(8, 10, 14, 0.98));
+  color: var(--bb-bone);
+  border: 1px solid var(--bb-gold);
+  border-radius: 999px;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.78);
+  font-family: var(--bb-font-body);
+}
+
+.bb-hud-dock.is-collapsed {
+  padding: 4px;
+}
+
+.bb-hud-toggle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--bb-gold);
+  background: var(--bb-void);
+  padding: 2px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bb-hud-toggle img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: none;
+}
+
+.bb-hud-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bb-hud-section {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+}
+
+.bb-hud-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  border: none;
+}
+
+.bb-hud-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.bb-hud-text strong {
+  font-size: 0.94rem;
+  color: var(--bb-gold-bright);
+}
+
+.bb-hud-kicker {
+  font-family: var(--bb-font-ui);
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bb-bone-muted);
+}
+
+.bb-kicker-blue {
+  color: var(--bb-blue-bright);
+}
+
+.bb-kicker-crimson {
+  color: #e67c84;
+}
+
+.bb-hud-divider {
+  width: 1px;
+  height: 24px;
+  background: var(--bb-gold-faint);
+}
+
+.bb-hud-tokens {
+  gap: 10px;
+}
+
+.bb-hud-track {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.bb-hud-pips {
+  display: flex;
+  gap: 4px;
+}
+
+.bb-hud-pip {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid rgba(236, 227, 210, 0.4);
+  background: transparent;
+}
+
+.bb-pip-blue.is-filled {
+  background: var(--bb-blue-bright);
+  border-color: #bfe0ff;
+  box-shadow: 0 0 8px var(--bb-blue-glow);
+}
+
+.bb-pip-crimson.is-filled {
+  background: var(--bb-crimson-bright);
+  border-color: #ffb8bd;
+  box-shadow: 0 0 8px var(--bb-crimson-glow);
+}
+
+.bb-hud-gm {
+  display: flex;
+  gap: 4px;
+}
+
+.bb-hud-btn {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--bb-bone);
+  border: 1px solid var(--bb-gold-dim);
+  border-radius: 14px;
+  padding: 3px 9px;
+  font-family: var(--bb-font-ui);
+  font-size: 0.74rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.bb-hud-btn:hover {
+  background: var(--bb-blue);
+  border-color: var(--bb-gold-bright);
+}
+
+/* ==========================================================================
+   Tarjetas de Chat (Góticas Oscuras — anula el borde por defecto de Foundry)
+   ========================================================================== */
+
+li.chat-message:has(.bb-chat-card) {
+  background: linear-gradient(180deg, #131822 0%, #090b10 100%) !important;
+  border: 1px solid var(--bb-gold-dim) !important;
+  border-top: 2px solid var(--bb-gold) !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.65) !important;
+  color: var(--bb-bone) !important;
+  padding: 6px 8px 8px !important;
+}
+
+li.chat-message:has(.bb-chat-desgarro),
+li.chat-message:has(.bb-chat-prohibida) {
+  border-color: var(--bb-crimson-bright) !important;
+  border-top-color: var(--bb-crimson-bright) !important;
+}
+
+li.chat-message:has(.bb-chat-card) .message-header {
+  color: var(--bb-bone-muted);
+  border-bottom: 1px solid var(--bb-gold-faint);
+  padding-bottom: 4px;
+  margin-bottom: 6px;
+}
+
+li.chat-message:has(.bb-chat-card) .message-header .message-sender {
+  font-family: var(--bb-font-display);
+  color: var(--bb-gold-bright);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+li.chat-message:has(.bb-chat-card) .message-metadata,
+li.chat-message:has(.bb-chat-card) .message-metadata a {
+  color: var(--bb-bone-muted);
+}
+
+li.chat-message:has(.bb-chat-card) .message-content {
+  padding: 0;
+  margin: 0;
+}
+
+.bb-chat-card {
+  font-family: var(--bb-font-body);
+  background: transparent;
+  color: var(--bb-bone);
+  border: none;
+  border-radius: 3px;
+  padding: 4px 2px 2px;
+}
+
+.bb-chat-card.bb-chat-desgarro,
+.bb-chat-card.bb-chat-prohibida {
+  background: radial-gradient(ellipse at top, rgba(66, 12, 20, 0.55) 0%, transparent 80%);
+  padding: 6px;
+}
+
+.bb-chat-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 7px;
+  margin-bottom: 7px;
+  border-bottom: 1px solid var(--bb-gold-faint);
+}
+
+.bb-chat-medallion {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--bb-gold);
+  background: #e8decb;
+}
+
+.bb-chat-cat {
+  display: block;
+  font-family: var(--bb-font-ui);
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--bb-blue-bright);
+  font-weight: 700;
+}
+
+.bb-chat-desgarro .bb-chat-cat,
+.bb-chat-prohibida .bb-chat-cat {
+  color: var(--bb-crimson-bright);
+}
+
+.bb-chat-header h3 {
+  margin: 0;
+  font-family: var(--bb-font-display);
+  font-size: 0.98rem;
+  color: var(--bb-gold-bright);
+  border: none;
+}
+
+.bb-chat-trigger {
+  margin: 0 0 8px;
+  font-size: 0.96rem;
+  line-height: 1.4;
+  font-style: italic;
+  color: var(--bb-bone);
+}
+
+.bb-chat-quote {
+  margin: 6px 0 8px;
+  padding: 8px 10px;
+  border-left: 3px solid var(--bb-gold);
+  background: rgba(0, 0, 0, 0.35);
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--bb-gold-bright);
+}
+
+.bb-chat-roll-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  background: rgba(7, 8, 11, 0.65);
+  border: 1px solid var(--bb-gold-faint);
+  border-radius: 3px;
+  margin-bottom: 8px;
+}
+
+.bb-chat-dice {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bb-die-face {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #1b4a78 0%, #0d233a 100%);
+  color: var(--bb-gold-bright);
+  border: 1px solid var(--bb-gold);
+  font-family: var(--bb-font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bb-die-mod {
+  font-size: 0.9rem;
+  color: var(--bb-bone-muted);
+}
+
+.bb-chat-total {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.bb-total-num {
+  font-family: var(--bb-font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--bb-gold-bright);
+}
+
+.bb-total-tier {
+  font-family: var(--bb-font-ui);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 2px 8px;
+  border-radius: 8px;
+  margin-top: 3px;
+}
+
+.bb-badge-exito {
+  background: var(--bb-blue);
+  color: var(--bb-bone);
+  border: 1px solid var(--bb-blue-bright);
+}
+
+.bb-badge-parcial {
+  background: rgba(184, 150, 82, 0.25);
+  color: var(--bb-gold-bright);
+  border: 1px solid var(--bb-gold);
+}
+
+.bb-badge-fallo {
+  background: var(--bb-crimson);
+  color: var(--bb-bone);
+  border: 1px solid var(--bb-crimson-bright);
+}
+
+.bb-chat-outcomes {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.bb-outcome {
+  padding: 5px 8px;
+  border-radius: 2px;
+  font-size: 0.9rem;
+  opacity: 0.42;
+  border-left: 2px solid transparent;
+  color: var(--bb-bone-muted);
+}
+
+.bb-outcome p {
+  margin: 0;
+}
+
+.bb-outcome.is-active {
+  opacity: 1;
+  color: var(--bb-bone);
+  background: rgba(24, 74, 120, 0.28);
+  border-left-color: var(--bb-blue-bright);
+  font-weight: 600;
+}
+
+.bb-tier-parcial .bb-outcome.is-active {
+  background: rgba(184, 150, 82, 0.2);
+  border-left-color: var(--bb-gold-bright);
+}
+
+.bb-tier-fallo .bb-outcome.is-active {
+  background: rgba(143, 27, 36, 0.34);
+  border-left-color: var(--bb-crimson-bright);
+}
+
+.bb-chat-options {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bb-chat-options li {
+  padding: 5px 8px 5px 22px;
+  position: relative;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(184, 150, 82, 0.2);
+  cursor: pointer;
+  font-size: 0.92rem;
+  color: var(--bb-bone);
+}
+
+.bb-chat-options li::before {
+  content: "⚷";
+  position: absolute;
+  left: 6px;
+  color: var(--bb-gold);
+}
+
+.bb-chat-options li.is-picked {
+  background: rgba(24, 74, 120, 0.35);
+  border-color: var(--bb-blue-bright);
+  color: var(--bb-gold-bright);
+  font-weight: 700;
+}
+
+.bb-chat-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding-top: 7px;
+  border-top: 1px solid var(--bb-gold-faint);
+}
+
+.bb-chat-btn {
+  font-family: var(--bb-font-ui);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 3px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid transparent;
+}
+
+.bb-chat-btn-gold {
+  background: linear-gradient(180deg, #1b2230, #0d1118);
+  color: var(--bb-gold-bright);
+  border-color: var(--bb-gold);
+}
+
+.bb-chat-btn-blue {
+  background: var(--bb-blue);
+  color: var(--bb-bone);
+  border-color: var(--bb-blue-bright);
+}
+
+.bb-chat-btn-crimson {
+  background: var(--bb-crimson);
+  color: var(--bb-bone);
+  border-color: var(--bb-crimson-bright);
+}
+
+.bb-tier-label {
+  font-family: var(--bb-font-ui);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.bb-tier-exito { color: var(--bb-blue-bright); }
+.bb-tier-parcial { color: var(--bb-gold-bright); }
+.bb-tier-fallo { color: var(--bb-crimson-bright); }
+
+/* ==========================================================================
+   Movimientos legibles en ficha + Botones de 1 clic + Pantalla de la Guardesa
+   ========================================================================== */
+
+.bb-move-bar-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.bb-roll-btn {
+  font-family: var(--bb-font-ui);
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #1f5589 0%, #102e4d 100%);
+  color: var(--bb-gold-bright);
+  border: 1px solid var(--bb-blue-bright);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: filter 0.15s ease, box-shadow 0.15s ease;
+}
+
+.bb-roll-btn:hover {
+  filter: brightness(1.18);
+  box-shadow: 0 0 12px var(--bb-blue-glow);
+}
+
+.bb-move-inline-options {
+  margin: 6px 0 2px;
+  padding-left: 2px;
+  font-size: 0.92rem;
+}
+
+.bb-move-inline-options li {
+  margin-bottom: 3px;
+  color: var(--bb-bone);
+}
+
+.bb-move-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+  padding-top: 7px;
+  border-top: 1px solid var(--bb-gold-faint);
+}
+
+.bb-btn-xs {
+  font-size: 0.72rem;
+  padding: 3px 8px;
+}
+
+/* Pantalla de la Guardesa */
+.bb-guardesa-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.bb-threat-pills {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.bb-threat-pill {
+  font-family: var(--bb-font-display);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 3px;
+  background: var(--bb-panel);
+  color: var(--bb-bone-muted);
+  border: 1px solid var(--bb-gold-dim);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.bb-threat-pill:hover {
+  color: var(--bb-gold-bright);
+  border-color: var(--bb-gold);
+}
+
+.bb-threat-pill.is-active {
+  background: linear-gradient(180deg, #1d4a75 0%, #0e2640 100%);
+  color: var(--bb-gold-bright);
+  border-color: var(--bb-blue-bright);
+  box-shadow: 0 0 12px var(--bb-blue-glow);
+  font-weight: 700;
+}
+
+.bb-spark-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 9px 12px;
+  margin-bottom: 12px;
+  background: rgba(10, 13, 19, 0.82);
+  border: 1px solid var(--bb-border);
+  border-radius: 4px;
+}
+
+.bb-spark-label {
+  font-family: var(--bb-font-ui);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--bb-gold-bright);
+  font-weight: 700;
+}
+
+.bb-spark-result {
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  background: linear-gradient(90deg, rgba(24, 74, 120, 0.35), rgba(143, 27, 36, 0.25));
+  border: 1px solid var(--bb-gold);
+  border-left: 4px solid var(--bb-gold-bright);
+  border-radius: 3px;
+  font-size: 1rem;
+  color: var(--bb-bone);
+}
+
+.bb-spark-result strong {
+  color: var(--bb-gold-bright);
+  margin-right: 6px;
+}
+
+.bb-aspect-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.bb-aspect-tag {
+  font-family: var(--bb-font-ui);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 14px;
+  background: rgba(24, 74, 120, 0.3);
+  color: var(--bb-bone);
+  border: 1px solid var(--bb-blue-bright);
+}
+
+.bb-ordered-list {
+  margin: 4px 0;
+  padding-left: 20px;
+  color: var(--bb-bone);
+}
+
+.bb-ordered-list li {
+  margin-bottom: 5px;
+  line-height: 1.4;
+}
+
+.bb-municion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px;
+}
+
+.bb-municion-card {
+  padding: 10px 12px;
+  background: rgba(10, 13, 19, 0.82);
+  border: 1px solid var(--bb-border);
+  border-left: 3px solid var(--bb-gold);
+  border-radius: 3px;
+  font-size: 0.92rem;
+}
+
+.bb-municion-card.is-shattered {
+  border-left-color: var(--bb-crimson-bright);
+  background: rgba(34, 10, 14, 0.78);
+}
+
+.bb-municion-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--bb-gold-faint);
+}
+
+.bb-municion-head strong {
+  font-family: var(--bb-font-display);
+  color: var(--bb-gold-bright);
+}
+
+.bb-municion-card p {
+  margin: 3px 0;
+  line-height: 1.35;
+}
+
+.bb-municion-bond {
+  font-style: italic;
+  color: var(--bb-blue-bright);
+}
+
+/* ==========================================================================
+   Vista única de La Novia, Hermanas activas/inactivas y Menú Contextual
+   ========================================================================== */
+
+.bb-novia-body {
+  display: block;
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 16px 18px 20px;
+}
+
+.bb-count-tag {
+  font-family: var(--bb-font-ui);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--bb-bone-muted);
+  margin-left: 4px;
+}
+
+.bb-sister-card.is-inactive {
+  opacity: 0.45;
+  filter: saturate(0.35);
+  border-style: dashed;
+}
+
+.bb-sister-card.is-inactive:hover {
+  opacity: 0.78;
+}
+
+.bb-owner-dot {
+  font-size: 0.7rem;
+  color: var(--bb-bone-faint);
+}
+
+.bb-owner-dot.is-online {
+  color: #4bd17f;
+  text-shadow: 0 0 6px rgba(75, 209, 127, 0.65);
+}
+
+.bb-pill-muted {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--bb-bone-muted);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+/* Menú contextual flotante (clic derecho sobre Hermana) */
+.bb-context-menu {
+  position: fixed;
+  z-index: 9999;
+  min-width: 215px;
+  padding: 5px;
+  background: linear-gradient(180deg, #161c28 0%, #0a0d13 100%);
+  border: 1px solid var(--bb-gold);
+  border-radius: 4px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.85);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.bb-ctx-item {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  color: var(--bb-bone);
+  font-family: var(--bb-font-ui);
+  font-size: 0.8rem;
+  padding: 7px 10px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+}
+
+.bb-ctx-item i {
+  width: 15px;
+  text-align: center;
+  color: var(--bb-gold-bright);
+}
+
+.bb-ctx-item:hover {
+  background: rgba(24, 74, 120, 0.42);
+  color: var(--bb-gold-bright);
+}
+
+.bb-ctx-item.is-danger:hover {
+  background: rgba(143, 27, 36, 0.48);
+  color: #ffb8bd;
+}
+
+.bb-ctx-item.is-danger i {
+  color: var(--bb-crimson-bright);
+}
+
+/* ==========================================================================
+   UX de Movimientos en Hermana: Colapsables, Filtros, Buscador y Cara Compacta
+   ========================================================================== */
+
+.bb-moves-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  padding: 7px 10px;
+  background: rgba(10, 13, 19, 0.85);
+  border: 1px solid var(--bb-border);
+  border-radius: 4px;
+}
+
+.bb-filter-pills {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.bb-filter-pill {
+  font-family: var(--bb-font-ui);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--bb-bone-muted);
+  border: 1px solid var(--bb-gold-dim);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.bb-filter-pill:hover {
+  color: var(--bb-gold-bright);
+  border-color: var(--bb-gold);
+}
+
+.bb-filter-pill.is-active {
+  background: var(--bb-blue);
+  color: var(--bb-bone);
+  border-color: var(--bb-blue-bright);
+}
+
+.bb-search-wrap {
+  flex: 1;
+  min-width: 150px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.bb-search-wrap i {
+  position: absolute;
+  left: 9px;
+  font-size: 0.76rem;
+  color: var(--bb-bone-faint);
+  pointer-events: none;
+}
+
+.barbazul .bb-search-wrap input {
+  width: 100%;
+  padding: 4px 8px 4px 27px;
+  font-size: 0.86rem;
+  height: 28px;
+}
+
+.bb-collapsible-head {
+  margin-bottom: 10px;
+}
+
+.bb-section-block.is-collapsed .bb-collapsible-head {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.bb-collapse-trigger {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+}
+
+.bb-collapse-trigger:hover h2 {
+  color: var(--bb-blue-bright);
+}
+
+.bb-chevron {
+  font-size: 0.78rem;
+  color: var(--bb-gold);
+  width: 12px;
+  text-align: center;
+}
+
+.bb-collapse-titles {
+  flex: 1;
+  min-width: 0;
+}
+
+.bb-chosen-face-name {
+  color: var(--bb-crimson-bright);
+}
+
+.bb-faces-grid.is-single {
+  grid-template-columns: 1fr;
+}
+
+.bb-move-inline-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 2px 14px;
+}
+
+.bb-move-row.is-hidden-search {
+  display: none;
+}
+
+.bb-move-group.is-ring-ready {
+  border-top-color: var(--bb-gold-bright);
+  box-shadow: 0 0 16px rgba(228, 201, 137, 0.14);
+}
+
+.bb-move-group.is-ring-locked {
+  opacity: 0.86;
+}
+
+.bb-ring-req-tag {
+  font-family: var(--bb-font-ui);
+  font-size: 0.64rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 1px 7px;
+  margin-left: 6px;
+  border-radius: 8px;
+  background: rgba(184, 150, 82, 0.14);
+  color: var(--bb-bone-muted);
+  border: 1px solid var(--bb-gold-dim);
+  vertical-align: middle;
+}

@@ -1,0 +1,83 @@
+<div class="bb-chat-card {{#if tier}}bb-tier-{{tier}}{{/if}}">
+  <header class="bb-chat-header">
+    {{#if medallion}}
+      <img class="bb-chat-medallion" src="{{medallion}}" alt="" />
+    {{/if}}
+    <div class="bb-chat-titles">
+      <span class="bb-chat-cat">{{categoriaLabel}}</span>
+      <h3>{{titulo}}</h3>
+    </div>
+  </header>
+
+  {{#if activador}}
+    <p class="bb-chat-trigger">{{activador}}</p>
+  {{/if}}
+
+  {{#if tieneTirada}}
+    <div class="bb-chat-roll-box">
+      <div class="bb-chat-dice">
+        {{#each diceResults as |die|}}
+          <span class="bb-die-face">{{die}}</span>
+        {{/each}}
+        <span class="bb-die-mod">{{modText}} <em>({{atributoLabel}})</em></span>
+      </div>
+      <div class="bb-chat-total">
+        <span class="bb-total-num">{{total}}</span>
+        <span class="bb-total-tier bb-badge-{{tier}}">{{tierLabel}}</span>
+      </div>
+    </div>
+
+    <div class="bb-chat-outcomes">
+      {{#if resultado10}}
+        <div class="bb-outcome {{#if (bbEq tier 'exito')}}is-active{{/if}}">{{{resultado10}}}</div>
+      {{/if}}
+      {{#if resultado79}}
+        <div class="bb-outcome {{#if (bbEq tier 'parcial')}}is-active{{/if}}">{{{resultado79}}}</div>
+      {{/if}}
+      {{#if resultado6}}
+        <div class="bb-outcome {{#if (bbEq tier 'fallo')}}is-active{{/if}}">{{{resultado6}}}</div>
+      {{/if}}
+    </div>
+  {{/if}}
+
+  {{#if opciones.length}}
+    <ul class="bb-chat-options">
+      {{#each opciones as |op|}}
+        <li data-bb-action="toggleOpcion" title="{{localize 'BARBAZUL.Chat.MarcarOpcion'}}">{{op}}</li>
+      {{/each}}
+    </ul>
+  {{/if}}
+
+  {{#if (bbOr acciones.pasarAnillo (bbOr acciones.renunciarAnillo (bbOr acciones.marcarTrauma (bbOr acciones.curarTrauma acciones.proponerVerdad))))}}
+    <footer class="bb-chat-actions">
+      {{#if acciones.proponerVerdad}}
+        <button type="button" class="bb-chat-btn bb-chat-btn-blue" data-bb-action="anotarPrenda" data-tipo="fidelidad" data-actor-id="{{actor.id}}">
+          <i class="fas fa-lock"></i> {{localize "BARBAZUL.Prenda.Fidelidad"}} (−1 Trauma)
+        </button>
+        <button type="button" class="bb-chat-btn bb-chat-btn-crimson" data-bb-action="anotarPrenda" data-tipo="deslealtad" data-actor-id="{{actor.id}}">
+          <i class="fas fa-key"></i> {{localize "BARBAZUL.Prenda.Deslealtad"}} (+1 Trauma)
+        </button>
+      {{/if}}
+      {{#if acciones.pasarAnillo}}
+        <button type="button" class="bb-chat-btn bb-chat-btn-gold" data-bb-action="pasarAnillo">
+          <i class="fas fa-ring"></i> {{localize "BARBAZUL.Acciones.PasarAnillo"}}
+        </button>
+      {{/if}}
+      {{#if acciones.renunciarAnillo}}
+        <button type="button" class="bb-chat-btn bb-chat-btn-blue" data-bb-action="renunciarAnillo">
+          <i class="fas fa-shield-alt"></i> {{localize "BARBAZUL.Acciones.RenunciarAnillo"}}
+        </button>
+      {{/if}}
+      {{#if acciones.marcarTrauma}}
+        <button type="button" class="bb-chat-btn bb-chat-btn-crimson" data-bb-action="ajustarTrauma" data-delta="1" data-actor-id="{{actor.id}}">
+          <i class="fas fa-heart-crack"></i> +1 Trauma
+        </button>
+      {{/if}}
+      {{#if acciones.curarTrauma}}
+        <button type="button" class="bb-chat-btn bb-chat-btn-blue" data-bb-action="ajustarTrauma" data-delta="-1" data-actor-id="{{actor.id}}">
+          <i class="fas fa-heart"></i> −1 Trauma
+        </button>
+      {{/if}}
+    </footer>
+  {{/if}}
+</div>

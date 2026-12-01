@@ -1,0 +1,60 @@
+<section class="tab bb-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="municion">
+  {{!-- Munición leída automáticamente de las Hermanas (Regalos, Aspecto, Miedos, Lazos) --}}
+  <div class="bb-section-block">
+    <div class="bb-section-head">
+      <h2>{{localize "BARBAZUL.Guardesa.MunicionTitulo"}}</h2>
+      <span class="bb-muted">{{localize "BARBAZUL.Guardesa.MunicionSub"}}</span>
+    </div>
+
+    {{#if municionHermanas.length}}
+      <div class="bb-municion-grid">
+        {{#each municionHermanas as |h|}}
+          <article class="bb-municion-card {{#if h.desgarrada}}is-shattered{{/if}}">
+            <header class="bb-municion-head">
+              <strong>{{h.name}}</strong>
+              <span class="bb-muted">{{h.arquetipo}} · Trauma {{h.trauma}}</span>
+            </header>
+            {{#if h.regalo}}<p><strong>{{localize "BARBAZUL.Preparativos.RegaloCorto"}}:</strong> {{h.regalo}}</p>{{/if}}
+            {{#if h.aspecto}}<p><strong>{{localize "BARBAZUL.Guardesa.AspectoCorto"}}:</strong> {{h.aspecto}}{{#if h.debilidad}} — <em>{{h.debilidad}}</em>{{/if}}</p>{{/if}}
+            {{#if h.renuncia}}<p><strong>{{localize "BARBAZUL.Guardesa.DejoAtras"}}:</strong> {{h.renuncia}}</p>{{/if}}
+            {{#if h.sospecha}}<p><strong>{{localize "BARBAZUL.Guardesa.Sospecha"}}:</strong> {{h.sospecha}}</p>{{/if}}
+            {{#if h.lazo1}}<p class="bb-municion-bond">{{h.lazo1}}</p>{{/if}}
+            {{#if h.lazo2}}<p class="bb-municion-bond">{{h.lazo2}}</p>{{/if}}
+          </article>
+        {{/each}}
+      </div>
+    {{else}}
+      <p class="bb-empty-note">{{localize "BARBAZUL.Guardesa.SinHermanas"}}</p>
+    {{/if}}
+  </div>
+
+  {{!-- La Habitación Prohibida (preguntas listas para leer en voz alta) --}}
+  <div class="bb-section-block">
+    <div class="bb-section-head">
+      <h2>{{localize "BARBAZUL.Prohibida.Titulo"}}</h2>
+      <button type="button" class="bb-btn-gold" data-action="anunciarProhibida">
+        <i class="fas fa-scroll"></i> {{localize "BARBAZUL.Prohibida.LeerEnChat"}}
+      </button>
+    </div>
+    <p class="bb-epigraph">{{prohibidaIntro}}</p>
+
+    <div class="bb-chip-row">
+      {{#each finales as |f|}}
+        <button type="button" class="bb-aspect-chip {{#if f.active}}is-active{{/if}}" data-action="elegirFinal" data-final="{{f.key}}">
+          {{f.label}}
+        </button>
+      {{/each}}
+    </div>
+
+    {{#if finalActual}}
+      <div class="bb-prohibida-questions">
+        <h3>{{finalActual.label}}</h3>
+        <ul class="bb-key-list">
+          {{#each finalActual.preguntas as |preg|}}
+            <li>{{preg}}</li>
+          {{/each}}
+        </ul>
+      </div>
+    {{/if}}
+  </div>
+</section>

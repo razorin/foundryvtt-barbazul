@@ -1,0 +1,47 @@
+<header class="bb-sheet-header bb-novia-header">
+  <div class="bb-crest-banner">
+    <img class="bb-crest-img" src="systems/barbazul/assets/ornaments/keyhole-crest-gold.webp" alt="" />
+  </div>
+
+  <div class="bb-header-row">
+    <div class="bb-portrait-frame bb-portrait-novia" data-action="onEditImage" title="{{localize 'BARBAZUL.Acciones.CambiarImagen'}}">
+      <img src="{{actor.img}}" alt="{{actor.name}}" />
+    </div>
+
+    <div class="bb-header-identity">
+      <div class="bb-header-title-line">
+        <input class="bb-title-input" type="text" name="name" value="{{actor.name}}" placeholder="{{localize 'BARBAZUL.Novia.Nombre'}}" />
+        {{#if isGM}}
+          <div class="bb-btn-group">
+            {{#unless esNoviaActiva}}
+              <button type="button" class="bb-btn-subtle" data-action="definirNoviaActiva" title="{{localize 'BARBAZUL.Novia.DefinirActivaHint'}}">
+                <i class="fas fa-crown"></i> {{localize "BARBAZUL.Novia.DefinirActiva"}}
+              </button>
+            {{/unless}}
+            <button type="button" class="bb-btn-crimson" data-action="reiniciarPartida" title="{{localize 'BARBAZUL.Novia.ResetHint'}}">
+              <i class="fas fa-rotate-left"></i> {{localize "BARBAZUL.Novia.ResetBoton"}}
+            </button>
+          </div>
+        {{/if}}
+      </div>
+      <p class="bb-epigraph">«Ella prometió atenerse exactamente a cualquier cosa que le ordenara» — <em>Charles Perrault</em></p>
+
+      <div class="bb-ring-bar">
+        <img class="bb-ring-icon" src="systems/barbazul/assets/icons/ring.svg" alt="" />
+        <div class="bb-ring-info">
+          <span class="bb-ring-label">{{localize "BARBAZUL.Anillo.PortadoraActual"}}</span>
+          {{#if portadora}}
+            <strong class="bb-ring-holder">{{portadora.name}} <em>({{portadora.arquetipo}})</em></strong>
+          {{else}}
+            <em class="bb-ring-empty">{{localize "BARBAZUL.Anillo.Nadie"}}</em>
+          {{/if}}
+        </div>
+        {{#if editable}}
+          <button type="button" class="bb-btn-gold" data-action="pasarAnilloDialog">
+            <i class="fas fa-ring"></i> {{localize "BARBAZUL.Acciones.PasarAnillo"}}
+          </button>
+        {{/if}}
+      </div>
+    </div>
+  </div>
+</header>

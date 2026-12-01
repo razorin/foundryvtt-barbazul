@@ -1,0 +1,79 @@
+<section class="tab bb-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="preparativos">
+  <div class="bb-two-col">
+    {{!-- Preparativos de Boda (notas breves opcionales de 1 línea para recordar en mesa) --}}
+    <div class="bb-section-block">
+      <div class="bb-section-head">
+        <h2>{{localize "BARBAZUL.Preparativos.Titulo"}}</h2>
+      </div>
+
+      <div class="bb-stack">
+        <label class="bb-field">
+          <span>{{system.preparativos.preguntaFisica1}}</span>
+          <input type="text" name="system.preparativos.respuestaFisica1" value="{{system.preparativos.respuestaFisica1}}" placeholder="…" />
+        </label>
+        <label class="bb-field">
+          <span>{{system.preparativos.preguntaFisica2}}</span>
+          <input type="text" name="system.preparativos.respuestaFisica2" value="{{system.preparativos.respuestaFisica2}}" placeholder="…" />
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Preparativos.Renuncia"}}</span>
+          <input type="text" name="system.preparativos.renuncia" value="{{system.preparativos.renuncia}}" placeholder="…" />
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Preparativos.GestoAmoroso"}}</span>
+          <input type="text" name="system.preparativos.gestoAmoroso" value="{{system.preparativos.gestoAmoroso}}" placeholder="…" />
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Preparativos.RegaloBoda"}}</span>
+          <input type="text" name="system.preparativos.regaloBoda" value="{{system.preparativos.regaloBoda}}" placeholder="…" />
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Preparativos.ConfianzaSospecha"}}</span>
+          <input type="text" name="system.preparativos.confianzaSospecha" value="{{system.preparativos.confianzaSospecha}}" placeholder="…" />
+        </label>
+      </div>
+    </div>
+
+    {{!-- Lazos entre Hermanas --}}
+    <div class="bb-section-block">
+      <div class="bb-section-head">
+        <h2>{{localize "BARBAZUL.Lazos.Titulo"}}</h2>
+      </div>
+
+      {{#if system.lazos.intro}}
+        <p class="bb-bond-intro">{{system.lazos.intro}}</p>
+      {{/if}}
+
+      <datalist id="bb-sisters-datalist-{{actor.id}}">
+        {{#each otrasHermanas as |nombre|}}
+          <option value="{{nombre}}"></option>
+        {{/each}}
+      </datalist>
+
+      <div class="bb-bond-card">
+        <p class="bb-bond-sentence">
+          <span>{{system.lazos.lazo1Antes}}</span>
+          <input class="bb-bond-inline" type="text" name="system.lazos.lazo1Hermana" value="{{system.lazos.lazo1Hermana}}" list="bb-sisters-datalist-{{actor.id}}" placeholder="Hermana" />
+          <span>{{system.lazos.lazo1Despues}}</span>
+        </p>
+        <input type="text" name="system.lazos.lazo1Nota" value="{{system.lazos.lazo1Nota}}" placeholder="{{localize 'BARBAZUL.Lazos.NotaPlaceholder'}}" />
+      </div>
+
+      <div class="bb-bond-card">
+        <p class="bb-bond-sentence">
+          <span>{{system.lazos.lazo2Antes}}</span>
+          <input class="bb-bond-inline" type="text" name="system.lazos.lazo2Hermana" value="{{system.lazos.lazo2Hermana}}" list="bb-sisters-datalist-{{actor.id}}" placeholder="Hermana" />
+          <span>{{system.lazos.lazo2Despues}}</span>
+        </p>
+        <input type="text" name="system.lazos.lazo2Nota" value="{{system.lazos.lazo2Nota}}" placeholder="{{localize 'BARBAZUL.Lazos.NotaPlaceholder'}}" />
+      </div>
+
+      <div class="bb-section-head bb-mt">
+        <h2>{{localize "BARBAZUL.Comun.Notas"}}</h2>
+      </div>
+      <prose-mirror name="system.notas" value="{{system.notas}}" toggled compact>
+        {{{notasHTML}}}
+      </prose-mirror>
+    </div>
+  </div>
+</section>

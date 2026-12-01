@@ -1,0 +1,219 @@
+<section class="bb-novia-body">
+  {{!-- Marcador de Prendas (Fidelidad 3 / Deslealtad 3) --}}
+  <div class="bb-tokens-panel">
+    <div class="bb-ribbon-title">
+      <span>{{localize "BARBAZUL.Novia.MarcadorPrendas"}}</span>
+    </div>
+    <p class="bb-tokens-subtitle">
+      ¿Llegas a la habitación prohibida como una <strong>Novia fiel</strong>, satisfecha de haber confiado en tu esposo?
+      ¿O eres una <strong>Novia desleal</strong>, llena de crueles sospechas sobre él?
+    </p>
+
+    <div class="bb-tokens-grid">
+      <div class="bb-token-track bb-track-fidelidad {{#if system.fidelidadCompleta}}is-complete{{/if}}">
+        <h3 class="bb-track-heading">{{localize "BARBAZUL.Prenda.Fidelidad"}}</h3>
+        <div class="bb-medallion-row">
+          {{#each fidelidadPips as |pip|}}
+            <button type="button" class="bb-medallion-btn {{#if pip.filled}}is-filled{{/if}}" data-action="setFidelidad" data-index="{{pip.index}}" title="{{localize 'BARBAZUL.Prenda.MarcarFidelidad'}}">
+              <img src="systems/barbazul/assets/medallions/fidelidad.webp" alt="Fidelidad {{pip.index}}" />
+            </button>
+          {{/each}}
+        </div>
+        {{#if system.fidelidadCompleta}}
+          <span class="bb-track-badge bb-badge-blue">{{localize "BARBAZUL.Novia.FidelidadCompleta"}}</span>
+        {{/if}}
+      </div>
+
+      <div class="bb-token-track bb-track-deslealtad {{#if system.deslealtadCompleta}}is-complete{{/if}}">
+        <h3 class="bb-track-heading">{{localize "BARBAZUL.Prenda.Deslealtad"}}</h3>
+        <div class="bb-medallion-row">
+          {{#each deslealtadPips as |pip|}}
+            <button type="button" class="bb-medallion-btn {{#if pip.filled}}is-filled{{/if}}" data-action="setDeslealtad" data-index="{{pip.index}}" title="{{localize 'BARBAZUL.Prenda.MarcarDeslealtad'}}">
+              <img src="systems/barbazul/assets/medallions/deslealtad.webp" alt="Deslealtad {{pip.index}}" />
+            </button>
+          {{/each}}
+        </div>
+        {{#if system.deslealtadCompleta}}
+          <span class="bb-track-badge bb-badge-crimson">{{localize "BARBAZUL.Novia.DeslealtadCompleta"}}</span>
+        {{/if}}
+      </div>
+    </div>
+  </div>
+
+  {{!-- Las Hermanas participantes (activar/desactivar, clic derecho, carga masiva) --}}
+  <div class="bb-section-block">
+    <div class="bb-section-head">
+      <div>
+        <h2>{{localize "BARBAZUL.Novia.LasHermanas"}} <span class="bb-count-tag">({{numActivas}}/{{numTotal}})</span></h2>
+        <span class="bb-drop-hint"><i class="fas fa-mouse-pointer"></i> {{localize "BARBAZUL.Novia.HintMenuContextual"}}</span>
+      </div>
+      {{#if isGM}}
+        <div class="bb-btn-group">
+          {{#if faltanLibretos}}
+            <button type="button" class="bb-btn-gold" data-action="cargarTodasHermanas" title="{{localize 'BARBAZUL.Novia.CargarTodasHint'}}">
+              <i class="fas fa-users"></i> {{localize "BARBAZUL.Novia.CargarTodas"}}
+            </button>
+          {{/if}}
+          {{#if hermanas.length}}
+            <button type="button" class="bb-btn-subtle" data-action="sincronizarConectadas" title="{{localize 'BARBAZUL.Novia.SyncConectadasHint'}}">
+              <i class="fas fa-wifi"></i> {{localize "BARBAZUL.Novia.SyncConectadas"}}
+            </button>
+          {{/if}}
+        </div>
+      {{/if}}
+    </div>
+
+    {{#if hermanas.length}}
+      <div class="bb-sisters-grid">
+        {{#each hermanas as |h|}}
+          <article class="bb-sister-card {{#if h.tieneAnillo}}has-ring{{/if}} {{#if h.desgarrada}}is-shattered{{/if}} {{#unless h.activa}}is-inactive{{/unless}}" data-hermana-id="{{h.id}}">
+            <div class="bb-sister-top">
+              <img class="bb-sister-avatar" src="{{h.img}}" alt="{{h.name}}" data-action="abrirHermana" data-hermana-id="{{h.id}}" />
+              <div class="bb-sister-meta">
+                <a class="bb-sister-name" data-action="abrirHermana" data-hermana-id="{{h.id}}">{{h.name}}</a>
+                <span class="bb-sister-role">
+                  {{h.arquetipo}}
+                  {{#if h.jugadoraNombre}}
+                    · <span class="bb-owner-dot {{#if h.jugadoraConectada}}is-online{{/if}}" title="{{h.jugadoraNombre}}">●</span> {{h.jugadoraNombre}}
+                  {{/if}}
+                </span>
+                <div class="bb-sister-badges">
+                  {{#unless h.activa}}
+                    <span class="bb-pill bb-pill-muted"><i class="fas fa-moon"></i> {{localize "BARBAZUL.Novia.Inactiva"}}</span>
+                  {{/unless}}
+                  {{#if h.tieneAnillo}}
+                    <span class="bb-pill bb-pill-gold"><i class="fas fa-ring"></i> {{localize "BARBAZUL.Anillo.ConAnillo"}}</span>
+                  {{/if}}
+                  {{#if h.inmune}}
+                    <span class="bb-pill bb-pill-blue"><i class="fas fa-shield-alt"></i> {{localize "BARBAZUL.Anillo.Inmune"}}</span>
+                  {{/if}}
+                  {{#if h.desgarrada}}
+                    <span class="bb-pill bb-pill-dark"><i class="fas fa-heart-crack"></i> {{localize "BARBAZUL.Desgarro.Etiqueta"}}</span>
+                  {{/if}}
+                  {{#if h.caraRevelada}}
+                    <span class="bb-pill bb-pill-crimson"><i class="fas fa-mask"></i> {{h.caraNombre}}</span>
+                  {{/if}}
+                </div>
+              </div>
+              <div class="bb-sister-actions">
+                {{#if h.activa}}
+                  {{#unless h.desgarrada}}
+                    {{#unless h.tieneAnillo}}
+                      <button type="button" class="bb-icon-btn" data-action="entregarAnillo" data-hermana-id="{{h.id}}" title="{{localize 'BARBAZUL.Acciones.DarAnillo'}}">
+                        <i class="fas fa-ring"></i>
+                      </button>
+                    {{/unless}}
+                  {{/unless}}
+                {{/if}}
+                {{#if ../editable}}
+                  <button type="button" class="bb-icon-btn" data-action="toggleHermanaActiva" data-hermana-id="{{h.id}}" title="{{#if h.activa}}{{localize 'BARBAZUL.Novia.CtxDesactivar'}}{{else}}{{localize 'BARBAZUL.Novia.CtxActivar'}}{{/if}}">
+                    <i class="{{#if h.activa}}fas fa-toggle-on{{else}}fas fa-toggle-off{{/if}}"></i>
+                  </button>
+                {{/if}}
+              </div>
+            </div>
+
+            <div class="bb-sister-trauma-bar" title="{{localize 'BARBAZUL.Trauma.Marcador'}}: {{h.traumaValue}}/{{h.traumaMax}}">
+              {{#each h.traumaPips as |pip|}}
+                <span class="bb-mini-heart {{#if pip.filled}}is-filled{{/if}}">
+                  <img src="systems/barbazul/assets/medallions/trauma.webp" alt="" />
+                </span>
+              {{/each}}
+            </div>
+
+            {{#if h.regaloBoda}}
+              <p class="bb-sister-note"><strong>{{localize "BARBAZUL.Preparativos.RegaloCorto"}}:</strong> {{h.regaloBoda}}</p>
+            {{/if}}
+          </article>
+        {{/each}}
+      </div>
+    {{else}}
+      <div class="bb-empty-dropzone">
+        <i class="fas fa-book-dead"></i>
+        <p>{{localize "BARBAZUL.Novia.SinHermanas"}}</p>
+        {{#if isGM}}
+          <button type="button" class="bb-btn-gold" data-action="cargarTodasHermanas">
+            <i class="fas fa-users"></i> {{localize "BARBAZUL.Novia.CargarTodas"}}
+          </button>
+        {{/if}}
+      </div>
+    {{/if}}
+  </div>
+
+  {{!-- Aspecto físico compuesto de La Novia --}}
+  <div class="bb-section-block">
+    <div class="bb-section-head">
+      <h2>{{localize "BARBAZUL.Novia.AspectoFisico"}}</h2>
+    </div>
+    <div class="bb-aspect-grid">
+      <label class="bb-field">
+        <span>{{localize "BARBAZUL.Aspecto.Cabello"}} <em>(Bruja)</em></span>
+        <input type="text" name="system.aspecto.cabello" value="{{aspectoCompuesto.cabello}}" placeholder="…" />
+      </label>
+      <label class="bb-field">
+        <span>{{localize "BARBAZUL.Aspecto.Boca"}} <em>(Fatale)</em></span>
+        <input type="text" name="system.aspecto.boca" value="{{aspectoCompuesto.boca}}" placeholder="…" />
+      </label>
+      <label class="bb-field">
+        <span>{{localize "BARBAZUL.Aspecto.Manos"}} <em>(Furia)</em></span>
+        <input type="text" name="system.aspecto.manos" value="{{aspectoCompuesto.manos}}" placeholder="…" />
+      </label>
+      <label class="bb-field">
+        <span>{{localize "BARBAZUL.Aspecto.Cuerpo"}} <em>(Madre)</em></span>
+        <input type="text" name="system.aspecto.cuerpo" value="{{aspectoCompuesto.cuerpo}}" placeholder="…" />
+      </label>
+      <label class="bb-field bb-field-wide">
+        <span>{{localize "BARBAZUL.Aspecto.Ojos"}} <em>(Virgen)</em></span>
+        <input type="text" name="system.aspecto.ojos" value="{{aspectoCompuesto.ojos}}" placeholder="…" />
+      </label>
+    </div>
+  </div>
+
+  {{!-- Recuerdos / Prendas recogidas (opcional) --}}
+  {{#if (bbOr prendas.length editable)}}
+    <div class="bb-section-block">
+      <div class="bb-section-head">
+        <h2>{{localize "BARBAZUL.Novia.PrendasRecogidas"}}</h2>
+        {{#if editable}}
+          <div class="bb-btn-group">
+            <button type="button" class="bb-btn-subtle" data-action="crearPrenda" data-tipo="fidelidad" title="{{localize 'BARBAZUL.Prenda.NuevaFidelidad'}}">
+              <i class="fas fa-plus"></i> {{localize "BARBAZUL.Prenda.Fidelidad"}}
+            </button>
+            <button type="button" class="bb-btn-subtle" data-action="crearPrenda" data-tipo="deslealtad" title="{{localize 'BARBAZUL.Prenda.NuevaDeslealtad'}}">
+              <i class="fas fa-plus"></i> {{localize "BARBAZUL.Prenda.Deslealtad"}}
+            </button>
+          </div>
+        {{/if}}
+      </div>
+
+      {{#if prendas.length}}
+        <ul class="bb-item-list">
+          {{#each prendas as |p|}}
+            <li class="bb-item-row bb-prenda-{{p.system.tipo}}">
+              <img class="bb-item-thumb" src="{{p.img}}" alt="{{p.name}}" data-action="usarItem" data-item-id="{{p.id}}" />
+              <div class="bb-item-info">
+                <a class="bb-item-name" data-action="abrirItem" data-item-id="{{p.id}}">{{p.name}}</a>
+                <span class="bb-item-sub">
+                  {{bbPrendaLabel p.system.tipo}}
+                  {{#if p.system.habitacion}} · {{p.system.habitacion}}{{/if}}
+                </span>
+              </div>
+              <div class="bb-item-controls">
+                <button type="button" class="bb-icon-btn" data-action="abrirItem" data-item-id="{{p.id}}" title="{{localize 'BARBAZUL.Acciones.Editar'}}">
+                  <i class="fas fa-edit"></i>
+                </button>
+                {{#if ../editable}}
+                  <button type="button" class="bb-icon-btn bb-danger" data-action="borrarItem" data-item-id="{{p.id}}" title="{{localize 'BARBAZUL.Acciones.Borrar'}}">
+                    <i class="fas fa-trash"></i>
+                  </button>
+                {{/if}}
+              </div>
+            </li>
+          {{/each}}
+        </ul>
+      {{else}}
+        <p class="bb-empty-note">{{localize "BARBAZUL.Novia.SinPrendasOpcional"}}</p>
+      {{/if}}
+    </div>
+  {{/if}}
+</section>
