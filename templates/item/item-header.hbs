@@ -9,9 +9,23 @@
         <span class="bb-archetype-tag">{{tipoLabel}}</span>
       </div>
       <div class="bb-status-strip">
-        <button type="button" class="bb-btn-gold" data-action="usarItem">
-          <i class="fas fa-dice-d6"></i> {{localize "BARBAZUL.Acciones.UsarEnviarChat"}}
-        </button>
+        {{#if esHabitacion}}
+          {{#if esGM}}
+            <button type="button" class="bb-btn-gold bb-btn-xs" data-action="abrirEnPantalla">
+              <i class="fas fa-key"></i> {{localize "BARBAZUL.Habitacion.AbrirEnPantalla"}}
+            </button>
+            <button type="button" class="bb-btn-subtle bb-btn-xs" data-action="activarEscenaHabitacion" title="{{localize 'BARBAZUL.Habitacion.ActivarEscenaHint'}}">
+              <i class="fas fa-map"></i> {{localize "BARBAZUL.Habitacion.ActivarEscena"}}
+            </button>
+            <button type="button" class="bb-btn-subtle bb-btn-xs" data-action="mostrarIlustracion" title="{{localize 'BARBAZUL.Habitacion.MostrarIlustracionHint'}}">
+              <i class="fas fa-image"></i> {{localize "BARBAZUL.Habitacion.MostrarIlustracion"}}
+            </button>
+          {{/if}}
+        {{else}}
+          <button type="button" class="bb-btn-gold" data-action="usarItem">
+            <i class="fas fa-dice-d6"></i> {{localize "BARBAZUL.Acciones.UsarEnviarChat"}}
+          </button>
+        {{/if}}
       </div>
     </div>
   </div>

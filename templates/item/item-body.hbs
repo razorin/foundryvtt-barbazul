@@ -263,13 +263,129 @@
     </div>
   {{/if}}
 
-  {{!-- Descripción común --}}
-  <div class="bb-section-block">
-    <div class="bb-section-head">
-      <h2>{{localize "BARBAZUL.Comun.Descripcion"}}</h2>
+  {{!-- HABITACIÓN (Editable y extensible — El Libro de las Habitaciones o propia) --}}
+  {{#if esHabitacion}}
+    <div class="bb-section-block">
+      <div class="bb-inline-fields">
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Habitacion.Ala"}}</span>
+          <select name="system.ala">
+            {{#each alasSelect as |a|}}
+              <option value="{{a.key}}" {{#if a.selected}}selected{{/if}}>{{a.label}}</option>
+            {{/each}}
+          </select>
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Habitacion.Amenaza"}}</span>
+          <select name="system.amenaza">
+            {{#each amenazasSelect as |am|}}
+              <option value="{{am.key}}" {{#if am.selected}}selected{{/if}}>{{am.label}}</option>
+            {{/each}}
+          </select>
+        </label>
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Habitacion.Aspecto"}}</span>
+          <input type="text" name="system.aspecto" value="{{system.aspecto}}" list="bb-aspectos-{{item.id}}" placeholder="{{localize 'BARBAZUL.Habitacion.AspectoPlaceholder'}}" />
+          <datalist id="bb-aspectos-{{item.id}}">
+            {{#each aspectosSugeridos as |asp|}}
+              <option value="{{asp}}"></option>
+            {{/each}}
+          </datalist>
+        </label>
+      </div>
+
+      <div class="bb-inline-fields bb-scene-link-row">
+        <label class="bb-field">
+          <span>{{localize "BARBAZUL.Habitacion.EscenaVinculada"}}</span>
+          <select name="system.escenaUuid">
+            <option value="">{{localize "BARBAZUL.Habitacion.EscenaAutomatica"}}</option>
+            {{#each escenasSelect as |sc|}}
+              <option value="{{sc.uuid}}" {{#if sc.selected}}selected{{/if}}>{{sc.name}}</option>
+            {{/each}}
+          </select>
+        </label>
+        {{#if escenaVinculada}}
+          <button type="button" class="bb-btn-subtle bb-btn-xs bb-scene-open-btn" data-action="abrirEscenaVinculada" title="{{localize 'BARBAZUL.Habitacion.ConfigurarEscena'}}">
+            <i class="fas fa-cog"></i> {{localize "BARBAZUL.Habitacion.ConfigurarEscena"}}
+          </button>
+        {{/if}}
+      </div>
+      <p class="bb-muted bb-scene-hint">{{localize "BARBAZUL.Habitacion.EscenaVinculadaHint"}}</p>
     </div>
-    <prose-mirror name="system.descripcion" value="{{system.descripcion}}" toggled compact>
-      {{{descripcionHTML}}}
-    </prose-mirror>
-  </div>
+
+    <div class="bb-section-block">
+      <div class="bb-section-head">
+        <h2>{{localize "BARBAZUL.Habitacion.DescripcionEntrada"}}</h2>
+      </div>
+      <prose-mirror name="system.descripcion" value="{{system.descripcion}}" toggled compact>
+        {{{descripcionHTML}}}
+      </prose-mirror>
+    </div>
+
+    <div class="bb-section-block">
+      <div class="bb-section-head">
+        <h2>{{localize "BARBAZUL.Habitacion.ObjetosMisteriosos"}}</h2>
+        {{#if editable}}
+          <button type="button" class="bb-btn-subtle bb-btn-xs" data-action="addObjetoHabitacion">
+            <i class="fas fa-plus"></i> {{localize "BARBAZUL.Comun.Anadir"}}
+          </button>
+        {{/if}}
+      </div>
+      {{#each objetosHabitacion as |obj|}}
+        <div class="bb-option-edit-row">
+          <input type="text" name="system.objetos.{{obj.index}}" value="{{obj.texto}}" placeholder="{{localize 'BARBAZUL.Habitacion.ObjetoPlaceholder'}}" />
+          {{#if ../editable}}
+            <button type="button" class="bb-icon-btn bb-danger" data-action="removeObjetoHabitacion" data-index="{{obj.index}}">
+              <i class="fas fa-times"></i>
+            </button>
+          {{/if}}
+        </div>
+      {{/each}}
+    </div>
+
+    <div class="bb-section-block">
+      <div class="bb-section-head">
+        <h2><i class="fas fa-skull"></i> {{localize "BARBAZUL.Habitacion.HorroresSecretos"}}</h2>
+        {{#if editable}}
+          <button type="button" class="bb-btn-subtle bb-btn-xs" data-action="addHorrorHabitacion">
+            <i class="fas fa-plus"></i> {{localize "BARBAZUL.Habitacion.AnadirHorror"}}
+          </button>
+        {{/if}}
+      </div>
+      {{#each horroresHabitacion as |hor|}}
+        <div class="bb-subcard bb-horror-edit-card">
+          <div class="bb-subcard-head">
+            <input type="text" class="bb-horror-name-input" name="system.horrores.{{hor.index}}.nombre" value="{{hor.nombre}}" placeholder="{{localize 'BARBAZUL.Habitacion.HorrorNombrePlaceholder'}}" />
+            {{#if ../editable}}
+              <button type="button" class="bb-icon-btn bb-danger" data-action="removeHorrorHabitacion" data-index="{{hor.index}}" data-tooltip="{{localize 'BARBAZUL.Acciones.Borrar'}}">
+                <i class="fas fa-trash"></i>
+              </button>
+            {{/if}}
+          </div>
+          <textarea class="bb-horror-textarea" name="system.horrores.{{hor.index}}.texto" rows="6" placeholder="{{localize 'BARBAZUL.Habitacion.HorrorTextoPlaceholder'}}">{{hor.texto}}</textarea>
+        </div>
+      {{/each}}
+    </div>
+
+    <div class="bb-section-block">
+      <div class="bb-section-head">
+        <h2>{{localize "BARBAZUL.Habitacion.NotasGuardesa"}}</h2>
+      </div>
+      <prose-mirror name="system.notasGuardesa" value="{{system.notasGuardesa}}" toggled compact>
+        {{{notasGuardesaHTML}}}
+      </prose-mirror>
+    </div>
+  {{/if}}
+
+  {{!-- Descripción común --}}
+  {{#unless esHabitacion}}
+    <div class="bb-section-block">
+      <div class="bb-section-head">
+        <h2>{{localize "BARBAZUL.Comun.Descripcion"}}</h2>
+      </div>
+      <prose-mirror name="system.descripcion" value="{{system.descripcion}}" toggled compact>
+        {{{descripcionHTML}}}
+      </prose-mirror>
+    </div>
+  {{/unless}}
 </section>

@@ -92,6 +92,14 @@ export const BARBAZUL = {
     servicio: "BARBAZUL.Habitacion.Tipos.Servicio",
   },
 
+  ALAS_HABITACION: {
+    norte: "BARBAZUL.Habitacion.Alas.Norte",
+    oeste: "BARBAZUL.Habitacion.Alas.Oeste",
+    este: "BARBAZUL.Habitacion.Alas.Este",
+    sur: "BARBAZUL.Habitacion.Alas.Sur",
+    personalizada: "BARBAZUL.Habitacion.Alas.Personalizada",
+  },
+
   AMENAZAS_HABITACION: {
     cuerpo: {
       label: "Cuerpo",

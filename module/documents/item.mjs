@@ -6,6 +6,7 @@ const DEFAULT_ITEM_ICONS = {
   movimiento: "systems/barbazul/assets/icons/movimiento.svg",
   prenda: "systems/barbazul/assets/icons/prenda.svg",
   llave: "systems/barbazul/assets/icons/llave.svg",
+  habitacion: "systems/barbazul/assets/icons/keyhole.svg",
 };
 
 export class BarbazulItem extends Item {
@@ -25,14 +26,28 @@ export class BarbazulItem extends Item {
       }
       this.updateSource({ img });
     }
+
+    // Las Habitaciones contienen Horrores secretos: nacen privadas (solo Guardesa) salvo que se indique otra cosa
+    if (this.type === "habitacion" && !data.ownership) {
+      this.updateSource({ ownership: { default: 0 } });
+    }
   }
 
   /**
-   * Activa el Item en mesa (tirada/tarjeta de Movimiento o tarjeta descriptiva de Prenda/Llave/Libreto).
+   * Activa el Item en mesa (tirada/tarjeta de Movimiento, carga de Habitación en Pantalla de Guardesa,
+   * o tarjeta descriptiva de Prenda/Llave/Libreto).
    */
   async usar(options = {}) {
     if (this.type === "movimiento") {
       return BarbazulRoller.ejecutarMovimiento(this, options);
+    }
+
+    if (this.type === "habitacion") {
+      if (game.user.isGM && game.barbazul?.guardesaScreen) {
+        await game.barbazul.guardesaScreen.cargarHabitacion(this);
+        await game.barbazul.guardesaScreen.render({ force: true, tab: "amenazas" });
+      }
+      return null;
     }
 
     const actor = options.actor ?? this.actor ?? null;
