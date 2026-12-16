@@ -2,7 +2,7 @@
   "id": "barbazul",
   "title": "La Novia de Barbazul",
   "description": "Sistema nativo para Foundry VTT v14 del juego de rol de horror gótico La Novia de Barbazul (Bluebeard's Bride), creado por Whitney «Strix» Beltrán, Marissa Kelly y Sarah Richardson. Incluye ficha compartida de La Novia con sincronización de Hermanas, libretos arrastrables, Caras secretas, movimientos agrupados con tiradas 2d6+Atributo, transformación visual de Desgarro, habitaciones integradas en Escenas, HUD discreto del Anillo, sets para Dice So Nice! y compendios completos.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -80,6 +80,12 @@
         "htmlFields": [
           "descripcion"
         ]
+      },
+      "habitacion": {
+        "htmlFields": [
+          "descripcion",
+          "notasGuardesa"
+        ]
       }
     }
   },
@@ -91,6 +97,7 @@
       "packs": [
         "libretos",
         "movimientos",
+        "habitaciones",
         "habitantes",
         "prendas-y-llaves",
         "tablas",
@@ -118,6 +125,17 @@
       "system": "barbazul",
       "ownership": {
         "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "habitaciones",
+      "label": "Habitaciones (El Libro)",
+      "path": "packs/habitaciones",
+      "type": "Item",
+      "system": "barbazul",
+      "ownership": {
+        "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
       }
     },

@@ -22,15 +22,16 @@ https://github.com/razorin/foundryvtt-barbazul/releases/latest/download/system.j
   - **Movimientos agrupados y colapsables** (*Doncella*, *Anillo*, *Salida*, *Caras*) con **barra de filtros rápidos**, **buscador instantáneo**, preguntas y opciones visibles directamente en la ficha en rejilla de 2 columnas, tiradas `2d6 + Atributo` destacando `10+ / 7–9 / 6−` y acciones de 1 clic sin modales (*Proponer una Verdad*, *Renunciar al Anillo*).
   - **Marcador de Trauma (5 corazones)** con transformación visual carmesí-abismo al entrar en **Desgarro** y recitación del pasaje ritual.
 - **Pantalla de la Guardesa (solo DJ)**:
-  - Accesible en 1 clic desde el HUD discreto en 3 pestañas: **Amenazas e Improvisación** (4 Amenazas, 20 Aspectos, 40 Movimientos de Habitación marcables + generador instantáneo de chispa para Habitación, Objeto y Habitante), **Hoja de la Guardesa** (Objetivos, Principios y 12 Movimientos) y **Miedos y Final** (munición leída en vivo de las Hermanas + **La Habitación Prohibida** con los 6 desenlaces).
+  - Accesible en 1 clic desde el HUD discreto en 3 pestañas: **Amenazas e Improvisación** (Pool persistente de **Preparadas para la partida** con Drag & Drop para añadir y reordenar, multiselección para sorteo aleatorio acotado, **menú contextual con clic derecho** para activar escena, enseñar ilustración o anunciar entrada sin abrir hojas, catálogo deduplicado con buscador instantáneo y filtros por Origen/Ala/Amenaza, control de habitaciones visitadas, generación automática de **Escenas nativas Foundry v14** con ajustes configurables desde el sistema, separación limpia frente a escenas libres, más las 4 Amenazas, 20 Aspectos, 40 Movimientos de Habitación marcables y generador instantáneo de chispa), **Hoja de la Guardesa** (Objetivos, Principios y 12 Movimientos) y **Miedos y Final** (munición leída en vivo de las Hermanas + **La Habitación Prohibida** con los 6 desenlaces).
+- **Item `Habitación` editable y extensible**: ficha gótica propia para crear habitaciones desde cero o personalizar cualquiera de las 40 oficiales (ilustración, Ala, Amenaza, Aspecto con sugerencias, descripción, Objetos Misteriosos, Horrores secretos, notas privadas de la Guardesa y vínculo opcional a cualquier Escena propia por selector o arrastrar y soltar).
 - **Actor `Habitante`**: fichas para Sirvientes y Horrores con motivación, detalles sensoriales, movimientos propios y secretos de Guardesa.
 - **Tema gótico victoriano oscuro + Dice So Nice!**: tarjetas de chat integradas sin bordes por defecto, paleta de obsidiana, azul Barbazul, latón antiguo y sangre seca, sistema de dados propio con cerradura en el 6 del `d6` y 3 sets cromáticos (*Terciopelo de Barbazul*, *Marfil y Sangre*, *Desgarro*).
-- **6 compendios completos**: Libretos (5), Movimientos y Caras (25), Sirvientes y Horrores (12), Prendas y Llaves (12), Tablas de la Guardesa (9) y Diarios/Guías (4).
+- **7 compendios completos**: Libretos (5), Movimientos y Caras (25), **Habitaciones — El Libro (40 Items editables organizados en 4 carpetas por Ala con sus ilustraciones oficiales, solo Guardesa)**, Sirvientes y Horrores (12), Prendas y Llaves (12), Tablas de la Guardesa (10, incluida tabla `1d40`) y Diarios/Guías (5, incluido *El Libro de las Habitaciones* completo para la Guardesa).
 
 ## Desarrollo y mantenimiento
 
 ```bash
-# Recompilar los 6 compendios LevelDB desde src/packs/*.json
+# Recompilar los 7 compendios LevelDB desde src/packs/*.json
 node tools/build-packs.mjs
 
 # Ejecutar la batería de pruebas automatizadas (incluye validación estricta Foundry v14)
