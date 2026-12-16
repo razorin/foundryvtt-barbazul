@@ -12,6 +12,7 @@ import { registerDiceSoNice } from "./dice/dice-so-nice.mjs";
 import { BarbazulGuardesaScreen } from "./apps/guardesa-screen.mjs";
 import { BarbazulBrideHUD } from "./apps/bride-hud.mjs";
 import { registerHandlebarsHelpers } from "./helpers/handlebars.mjs";
+import { BarbazulRooms } from "./helpers/room-scene.mjs";
 
 Hooks.once("init", async () => {
   console.log("La Novia de Barbazul | Inicializando sistema nativo para Foundry VTT v14");
@@ -23,6 +24,7 @@ Hooks.once("init", async () => {
     BarbazulItem,
     BarbazulRoller,
     BarbazulChat,
+    BarbazulRooms,
     BarbazulGuardesaScreen,
     guardesaScreen: null,
     hud: null,
@@ -44,6 +46,7 @@ Hooks.once("init", async () => {
     movimiento: dataModels.MovimientoData,
     prenda: dataModels.PrendaData,
     llave: dataModels.LlaveData,
+    habitacion: dataModels.HabitacionData,
   };
 
   // Ajustes del sistema
@@ -67,6 +70,71 @@ Hooks.once("init", async () => {
     onChange: (enabled) => {
       if (enabled) game.barbazul.hud?.render(true);
       else game.barbazul.hud?.close();
+    },
+  });
+
+  // Ajustes configurables para las Escenas creadas automáticamente desde Habitaciones
+  const ColorField = foundry.data?.fields?.ColorField;
+  game.settings.register(BARBAZUL.SYSTEM_ID, "escenaAutoColorFondo", {
+    name: "BARBAZUL.Settings.EscenaAutoColorFondo",
+    hint: "BARBAZUL.Settings.EscenaAutoColorFondoHint",
+    scope: "world",
+    config: true,
+    type: ColorField ? new ColorField({ nullable: false, initial: "#000000" }) : String,
+    default: "#000000",
+  });
+
+  game.settings.register(BARBAZUL.SYSTEM_ID, "escenaAutoPadding", {
+    name: "BARBAZUL.Settings.EscenaAutoPadding",
+    hint: "BARBAZUL.Settings.EscenaAutoPaddingHint",
+    scope: "world",
+    config: true,
+    type: Number,
+    range: { min: 0, max: 0.5, step: 0.05 },
+    default: 0,
+  });
+
+  game.settings.register(BARBAZUL.SYSTEM_ID, "escenaAutoSinCuadricula", {
+    name: "BARBAZUL.Settings.EscenaAutoSinCuadricula",
+    hint: "BARBAZUL.Settings.EscenaAutoSinCuadriculaHint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true,
+  });
+
+  game.settings.register(BARBAZUL.SYSTEM_ID, "escenaAutoVisionToken", {
+    name: "BARBAZUL.Settings.EscenaAutoVisionToken",
+    hint: "BARBAZUL.Settings.EscenaAutoVisionTokenHint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: false,
+  });
+
+  game.settings.register(BARBAZUL.SYSTEM_ID, "escenaAutoNavegacion", {
+    name: "BARBAZUL.Settings.EscenaAutoNavegacion",
+    hint: "BARBAZUL.Settings.EscenaAutoNavegacionHint",
+    scope: "world",
+    config: true,
+    type: Boolean,
+    default: true,
+  });
+
+  game.settings.register(BARBAZUL.SYSTEM_ID, "estadoHabitaciones", {
+    name: "BARBAZUL.Settings.EstadoHabitaciones",
+    scope: "world",
+    config: false,
+    type: Object,
+    default: {
+      preparadas: [],
+      visitadas: [],
+      examinados: {},
+    },
+    onChange: () => {
+      if (game.barbazul.guardesaScreen?.rendered) {
+        game.barbazul.guardesaScreen.render();
+      }
     },
   });
 
@@ -99,7 +167,7 @@ Hooks.once("init", async () => {
   });
 
   DocumentSheetConfig.registerSheet(Item, BARBAZUL.SYSTEM_ID, BarbazulItemSheet, {
-    types: ["libreto", "movimiento", "prenda", "llave"],
+    types: ["libreto", "movimiento", "prenda", "llave", "habitacion"],
     makeDefault: true,
     label: "BARBAZUL.Sheet.Item",
   });
@@ -138,6 +206,7 @@ Hooks.once("ready", () => {
   // Instancia singleton de la Pantalla de la Guardesa (solo DJ)
   if (game.user.isGM) {
     game.barbazul.guardesaScreen = new BarbazulGuardesaScreen();
+    game.barbazul.guardesaScreen.syncWithActiveScene();
   }
 
   // HUD discreto del Anillo y Prendas
@@ -168,14 +237,27 @@ Hooks.once("ready", () => {
   Hooks.on("updateActor", refreshSyncedViews);
   Hooks.on("createActor", refreshSyncedViews);
   Hooks.on("deleteActor", refreshSyncedViews);
+
+  // Refrescar Pantalla de la Guardesa en vivo si se crean/editan/borran Habitaciones del Mundo
+  const refreshRoomViews = (doc) => {
+    if (doc?.type !== "habitacion") return;
+    if (game.barbazul.guardesaScreen) {
+      game.barbazul.guardesaScreen.invalidateCatalogo();
+      if (game.barbazul.guardesaScreen.rendered) game.barbazul.guardesaScreen.render();
+    }
+  };
+  Hooks.on("createItem", refreshRoomViews);
+  Hooks.on("updateItem", refreshRoomViews);
+  Hooks.on("deleteItem", refreshRoomViews);
+
   Hooks.on("userConnected", () => {
     for (const app of foundry.applications.instances.values()) {
       if (app instanceof BarbazulNoviaSheet) app.render();
     }
   });
-  Hooks.on("canvasReady", () => {
+  Hooks.on("canvasReady", async () => {
     if (game.barbazul.guardesaScreen) {
-      game.barbazul.guardesaScreen.syncWithActiveScene();
+      await game.barbazul.guardesaScreen.syncWithActiveScene();
       if (game.barbazul.guardesaScreen.rendered) game.barbazul.guardesaScreen.render();
     }
   });

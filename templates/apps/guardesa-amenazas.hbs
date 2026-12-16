@@ -1,4 +1,298 @@
 <section class="tab bb-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="amenazas">
+  {{!-- 1. POOL PERSISTENTE DE PREPARADAS PARA ESTA PARTIDA --}}
+  <div class="bb-section-block bb-prepared-pool {{#unless poolAbierto}}is-collapsed{{/unless}}">
+    <div class="bb-section-head bb-collapsible-head">
+      <button type="button" class="bb-collapse-trigger" data-action="togglePool">
+        <i class="fas {{#if poolAbierto}}fa-chevron-down{{else}}fa-chevron-right{{/if}} bb-chevron"></i>
+        <div class="bb-collapse-titles">
+          <h2>
+            <i class="fas fa-star bb-pool-star"></i>
+            {{localize "BARBAZUL.Habitacion.PoolTitulo"}}
+            <span class="bb-count-tag">({{preparadasDisponibles}}/{{totalPreparadas}})</span>
+          </h2>
+        </div>
+      </button>
+      <div class="bb-browser-head-actions">
+        {{#if totalSeleccionadasPool}}
+          <button type="button" class="bb-btn-subtle bb-btn-xs" data-action="limpiarSeleccionPool" data-tooltip="{{localize 'BARBAZUL.Habitacion.LimpiarSeleccionHint'}}">
+            <i class="fas fa-square-minus"></i> {{localize "BARBAZUL.Habitacion.Deseleccionar"}}
+          </button>
+        {{/if}}
+        {{#if totalVisitadas}}
+          <button type="button" class="bb-btn-subtle bb-btn-xs" data-action="reiniciarVisitadas" data-tooltip="{{localize 'BARBAZUL.Habitacion.ReiniciarVisitadasHint'}}">
+            <i class="fas fa-rotate-left"></i> {{localize "BARBAZUL.Habitacion.ReiniciarVisitadas"}}
+          </button>
+        {{/if}}
+        {{#if totalPreparadas}}
+          <button type="button" class="bb-btn-subtle bb-btn-xs" data-action="vaciarPool" data-tooltip="{{localize 'BARBAZUL.Habitacion.VaciarPoolHint'}}">
+            <i class="fas fa-broom"></i>
+          </button>
+        {{/if}}
+        <button type="button" class="bb-btn-gold bb-btn-xs" data-action="aleatoriaPreparadas" {{#unless hayPreparadasDisponibles}}disabled{{/unless}} data-tooltip="{{aleatoriaPoolHint}}">
+          <i class="fas fa-dice"></i> {{aleatoriaPoolLabel}}
+        </button>
+      </div>
+    </div>
+
+    {{#if poolAbierto}}
+      {{#if preparadas.length}}
+        <div class="bb-pool-grid">
+          {{#each preparadas as |r|}}
+            <div class="bb-room-row bb-pool-row {{#if r.seleccionada}}is-selected{{/if}} {{#if r.marcadaSorteo}}is-checked-for-roll{{/if}} {{#if r.visitada}}is-visited{{/if}} {{#if r.esMundo}}is-world{{/if}}" draggable="true" data-key="{{r.key}}">
+              <button type="button" class="bb-pool-check-btn {{#if r.marcadaSorteo}}is-checked{{/if}}" data-action="toggleSeleccionPool" data-key="{{r.key}}" {{#if r.visitada}}disabled{{/if}} data-tooltip="{{#if r.visitada}}{{localize 'BARBAZUL.Habitacion.VisitadaNoSorteo'}}{{else}}{{localize 'BARBAZUL.Habitacion.MarcarParaSorteoHint'}}{{/if}}">
+                <i class="{{#if r.marcadaSorteo}}fas fa-check-square{{else}}far fa-square{{/if}}"></i>
+              </button>
+              <span class="bb-drag-grip" data-tooltip="{{localize 'BARBAZUL.Habitacion.ArrastrarReordenar'}}"><i class="fas fa-grip-vertical"></i></span>
+              <button type="button" class="bb-room-row-main" data-action="seleccionarHabitacion" data-key="{{r.key}}" data-tooltip="{{r.tooltip}}" title="{{r.tooltip}}">
+                <img class="bb-room-pick-thumb" src="{{r.thumb}}" alt="" loading="lazy" />
+                <div class="bb-room-pick-meta">
+                  <strong>
+                    {{r.name}}
+                    {{#if r.esMundo}}<span class="bb-origin-tag">{{r.etiquetaOrigen}}</span>{{/if}}
+                    {{#if r.visitada}}<span class="bb-visited-pill">{{localize "BARBAZUL.Habitacion.Visitada"}}</span>{{/if}}
+                  </strong>
+                  <span>{{r.alaLabel}} · {{r.amenazaLabel}}{{#if r.aspecto}} → {{r.aspecto}}{{/if}}</span>
+                </div>
+              </button>
+              <div class="bb-room-row-tools">
+                <button type="button" class="bb-icon-btn bb-tool-visited {{#if r.visitada}}is-active{{/if}}" data-action="toggleVisitada" data-key="{{r.key}}" data-tooltip="{{#if r.visitada}}{{localize 'BARBAZUL.Habitacion.DesmarcarVisitada'}}{{else}}{{localize 'BARBAZUL.Habitacion.MarcarVisitada'}}{{/if}}">
+                  <i class="fas {{#if r.visitada}}fa-undo{{else}}fa-check{{/if}}"></i>
+                </button>
+                <button type="button" class="bb-icon-btn bb-danger" data-action="togglePreparada" data-key="{{r.key}}" data-tooltip="{{localize 'BARBAZUL.Habitacion.QuitarPreparadas'}}">
+                  <i class="fas fa-times"></i>
+                </button>
+              </div>
+            </div>
+          {{/each}}
+        </div>
+        <p class="bb-muted bb-pool-hint">
+          <i class="fas fa-mouse-pointer"></i> {{localize "BARBAZUL.Habitacion.PoolHintCtx"}}
+        </p>
+      {{else}}
+        <div class="bb-pool-empty">
+          <i class="fas fa-hand-pointer"></i>
+          <span>{{localize "BARBAZUL.Habitacion.PoolVacio"}}</span>
+        </div>
+      {{/if}}
+    {{/if}}
+  </div>
+
+  {{!-- Aviso discreto si la escena activa en Foundry es una escena libre (portada, mapa, pasillo...) --}}
+  {{#unless habitacionActual}}
+    {{#if escenaLibreNombre}}
+      <div class="bb-free-scene-strip">
+        <i class="fas fa-theater-masks"></i>
+        <span>{{localize "BARBAZUL.Habitacion.EscenaLibre"}}: <strong>{{escenaLibreNombre}}</strong></span>
+      </div>
+    {{/if}}
+  {{/unless}}
+
+  {{!-- 2. DOSSIER VIVO DE LA HABITACIÓN SELECCIONADA O ACTIVA --}}
+  {{#if habitacionActual}}
+    <div class="bb-section-block bb-active-room-dossier {{#if habitacionActual.visitada}}is-visited-dossier{{/if}}">
+      <div class="bb-active-room-head">
+        <img class="bb-active-room-thumb" src="{{habitacionActual.thumb}}" alt="{{habitacionActual.name}}" data-action="mostrarIlustracion" data-tooltip="{{localize 'BARBAZUL.Habitacion.MostrarIlustracion'}}" />
+        <div class="bb-active-room-info">
+          <div class="bb-active-room-title-row">
+            <h2 data-tooltip="{{habitacionActual.name}}" title="{{habitacionActual.name}}">{{habitacionActual.name}}</h2>
+            <button type="button" class="bb-icon-btn" data-action="cerrarHabitacionActual" data-tooltip="{{localize 'BARBAZUL.Habitacion.CerrarDossier'}}">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+          <div class="bb-active-room-badges">
+            <span class="bb-pill bb-pill-gold">{{habitacionActual.alaLabel}}</span>
+            <span class="bb-pill bb-pill-blue">{{habitacionActual.amenazaLabel}}{{#if habitacionActual.aspecto}} → {{habitacionActual.aspecto}}{{/if}}</span>
+            {{#if habitacionActual.esMundo}}
+              <span class="bb-pill bb-pill-world">{{habitacionActual.etiquetaOrigen}}</span>
+            {{/if}}
+            {{#if habitacionActual.visitada}}
+              <span class="bb-pill bb-pill-visited"><i class="fas fa-check-double"></i> {{localize "BARBAZUL.Habitacion.Visitada"}}</span>
+            {{/if}}
+            {{#if habitacionActual.esEscenaActiva}}
+              <span class="bb-pill bb-pill-online"><i class="fas fa-map-marker-alt"></i> {{localize "BARBAZUL.Habitacion.EscenaEnLienzo"}}</span>
+            {{else if habitacionActual.escenaVinculadaNombre}}
+              <span class="bb-pill bb-pill-scene" data-tooltip="{{localize 'BARBAZUL.Habitacion.EscenaVinculada'}}"><i class="fas fa-link"></i> {{habitacionActual.escenaVinculadaNombre}}</span>
+            {{/if}}
+          </div>
+          <div class="bb-active-room-actions">
+            {{#unless habitacionActual.esEscenaActiva}}
+              <button type="button" class="bb-btn-gold bb-btn-xs" data-action="activarEscenaHabitacion" data-tooltip="{{localize 'BARBAZUL.Habitacion.ActivarEscenaHint'}}">
+                <i class="fas fa-map"></i> {{localize "BARBAZUL.Habitacion.ActivarEscena"}}
+              </button>
+            {{/unless}}
+            <button type="button" class="bb-btn-subtle bb-btn-xs" data-action="mostrarIlustracion" data-tooltip="{{localize 'BARBAZUL.Habitacion.MostrarIlustracionHint'}}">
+              <i class="fas fa-image"></i> {{localize "BARBAZUL.Habitacion.MostrarIlustracion"}}
+            </button>
+            <button type="button" class="bb-btn-subtle bb-btn-xs {{#if habitacionActual.preparada}}is-starred{{/if}}" data-action="togglePreparada" data-key="{{habitacionActual.key}}">
+              <i class="{{#if habitacionActual.preparada}}fas{{else}}far{{/if}} fa-star"></i>
+              {{#if habitacionActual.preparada}}{{localize "BARBAZUL.Habitacion.EnPreparadas"}}{{else}}{{localize "BARBAZUL.Habitacion.AnadirPreparadas"}}{{/if}}
+            </button>
+            <button type="button" class="bb-btn-subtle bb-btn-xs" data-action="toggleVisitada" data-key="{{habitacionActual.key}}">
+              <i class="fas {{#if habitacionActual.visitada}}fa-undo{{else}}fa-check{{/if}}"></i>
+              {{#if habitacionActual.visitada}}{{localize "BARBAZUL.Habitacion.DesmarcarVisitada"}}{{else}}{{localize "BARBAZUL.Habitacion.MarcarVisitada"}}{{/if}}
+            </button>
+            <button type="button" class="bb-btn-subtle bb-btn-xs" data-action="editarHabitacionActual" data-tooltip="{{#if habitacionActual.esMundo}}{{localize 'BARBAZUL.Habitacion.EditarHint'}}{{else}}{{localize 'BARBAZUL.Habitacion.PersonalizarHint'}}{{/if}}">
+              <i class="fas fa-pen"></i> {{#if habitacionActual.esMundo}}{{localize "BARBAZUL.Habitacion.Editar"}}{{else}}{{localize "BARBAZUL.Habitacion.Personalizar"}}{{/if}}
+            </button>
+            <button type="button" class="bb-btn-subtle bb-btn-xs" data-action="anunciarEntrada" data-tooltip="{{localize 'BARBAZUL.Guardesa.AnunciarEntradaHint'}}">
+              <i class="fas fa-door-open"></i> {{localize "BARBAZUL.Habitacion.AnunciarEntrada"}}
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {{!-- Descripción de entrada (colapsable) --}}
+      {{#if habitacionActual.descripcionHTML}}
+        <div class="bb-dossier-subblock">
+          <button type="button" class="bb-collapse-trigger bb-sub-trigger" data-action="toggleDescHabitacion">
+            <i class="fas {{#if habitacionActual.descColapsada}}fa-chevron-right{{else}}fa-chevron-down{{/if}} bb-chevron"></i>
+            <strong>{{localize "BARBAZUL.Habitacion.DescripcionEntrada"}}</strong>
+          </button>
+          {{#unless habitacionActual.descColapsada}}
+            <div class="bb-dossier-desc">{{{habitacionActual.descripcionHTML}}}</div>
+          {{/unless}}
+        </div>
+      {{/if}}
+
+      {{!-- Objetos Misteriosos (marcables) --}}
+      {{#if habitacionActual.objetos.length}}
+        <div class="bb-dossier-subblock">
+          <strong class="bb-sub-heading">{{localize "BARBAZUL.Habitacion.ObjetosMisteriosos"}}</strong>
+          <div class="bb-dossier-objects">
+            {{#each habitacionActual.objetos as |obj|}}
+              <button type="button" class="bb-obj-check-btn {{#if obj.examinado}}is-used{{/if}}" data-action="toggleObjetoExaminado" data-objeto="{{obj.texto}}">
+                <i class="{{#if obj.examinado}}fas fa-check-square{{else}}far fa-square{{/if}}"></i>
+                <span>{{obj.texto}}</span>
+              </button>
+            {{/each}}
+          </div>
+        </div>
+      {{/if}}
+
+      {{!-- Horrores secretos (desplegables individualmente) --}}
+      {{#if habitacionActual.horrores.length}}
+        <div class="bb-dossier-subblock">
+          <strong class="bb-sub-heading bb-sub-crimson"><i class="fas fa-skull"></i> {{localize "BARBAZUL.Habitacion.HorroresSecretos"}}</strong>
+          <div class="bb-horrors-stack">
+            {{#each habitacionActual.horrores as |hor|}}
+              <div class="bb-horror-accordion {{#if hor.abierto}}is-open{{/if}}">
+                <button type="button" class="bb-horror-toggle" data-action="toggleHorror" data-idx="{{hor.idx}}">
+                  <i class="fas {{#if hor.abierto}}fa-chevron-down{{else}}fa-chevron-right{{/if}} bb-chevron"></i>
+                  <span>{{hor.nombre}}</span>
+                </button>
+                {{#if hor.abierto}}
+                  <p class="bb-horror-body">{{hor.texto}}</p>
+                {{/if}}
+              </div>
+            {{/each}}
+          </div>
+        </div>
+      {{/if}}
+
+      {{!-- Notas privadas de la Guardesa --}}
+      {{#if habitacionActual.notasGuardesaHTML}}
+        <div class="bb-dossier-subblock bb-dossier-notes">
+          <strong class="bb-sub-heading"><i class="fas fa-feather-alt"></i> {{localize "BARBAZUL.Habitacion.NotasGuardesa"}}</strong>
+          <div class="bb-dossier-notes-body">{{{habitacionActual.notasGuardesaHTML}}}</div>
+        </div>
+      {{/if}}
+    </div>
+  {{/if}}
+
+  {{!-- 3. CATÁLOGO DEDUPLICADO CON BUSCADOR Y FILTROS --}}
+  <div class="bb-section-block bb-book-browser {{#unless catalogoAbierto}}is-collapsed{{/unless}}">
+    <div class="bb-section-head bb-collapsible-head">
+      <button type="button" class="bb-collapse-trigger" data-action="toggleCatalogo">
+        <i class="fas {{#if catalogoAbierto}}fa-chevron-down{{else}}fa-chevron-right{{/if}} bb-chevron"></i>
+        <div class="bb-collapse-titles">
+          <h2>{{localize "BARBAZUL.Habitacion.LibroTitulo"}} <span class="bb-count-tag">({{catalogoDisponibles}}/{{totalCatalogo}})</span></h2>
+        </div>
+      </button>
+      <div class="bb-browser-head-actions">
+        <button type="button" class="bb-btn-subtle bb-btn-xs" data-action="nuevaHabitacion" data-tooltip="{{localize 'BARBAZUL.Habitacion.NuevaHint'}}">
+          <i class="fas fa-plus"></i> {{localize "BARBAZUL.Habitacion.Nueva"}}
+        </button>
+        <button type="button" class="bb-btn-gold bb-btn-xs" data-action="aleatoriaCatalogo" {{#unless hayCatalogoDisponibles}}disabled{{/unless}} data-tooltip="{{#if hayCatalogoDisponibles}}{{localize 'BARBAZUL.Habitacion.AleatoriaHint'}}{{else}}{{localize 'BARBAZUL.Notif.SinHabitacionesDisponibles'}}{{/if}}">
+          <i class="fas fa-dice"></i> {{localize "BARBAZUL.Habitacion.Aleatoria"}}
+        </button>
+      </div>
+    </div>
+
+    {{#if catalogoAbierto}}
+      <div class="bb-book-filters">
+        <div class="bb-room-search-bar">
+          <i class="fas fa-search"></i>
+          <input type="search" data-bb-room-search value="{{busqueda}}" placeholder="{{localize 'BARBAZUL.Habitacion.BuscarPlaceholder'}}" autocomplete="off" />
+          {{#if busqueda}}
+            <button type="button" class="bb-icon-btn" data-action="limpiarBusqueda" data-tooltip="{{localize 'BARBAZUL.Habitacion.LimpiarBusqueda'}}">
+              <i class="fas fa-times"></i>
+            </button>
+          {{/if}}
+        </div>
+
+        <div class="bb-filter-row">
+          <span class="bb-filter-label">{{localize "BARBAZUL.Habitacion.Origen"}}:</span>
+          <div class="bb-filter-pills">
+            {{#each origenesFiltro as |o|}}
+              <button type="button" class="bb-filter-pill {{#if o.active}}is-active{{/if}}" data-action="setFiltroOrigen" data-origen="{{o.key}}">
+                {{o.label}}
+              </button>
+            {{/each}}
+          </div>
+        </div>
+        <div class="bb-filter-row">
+          <span class="bb-filter-label">{{localize "BARBAZUL.Habitacion.Ala"}}:</span>
+          <div class="bb-filter-pills">
+            {{#each alasFiltro as |a|}}
+              <button type="button" class="bb-filter-pill {{#if a.active}}is-active{{/if}}" data-action="setFiltroAla" data-ala="{{a.key}}">
+                {{a.label}}
+              </button>
+            {{/each}}
+          </div>
+        </div>
+        <div class="bb-filter-row">
+          <span class="bb-filter-label">{{localize "BARBAZUL.Habitacion.Amenaza"}}:</span>
+          <div class="bb-filter-pills">
+            {{#each amenazasFiltro as |am|}}
+              <button type="button" class="bb-filter-pill {{#if am.active}}is-active{{/if}}" data-action="setFiltroAmenaza" data-amenaza="{{am.key}}">
+                {{am.label}}
+              </button>
+            {{/each}}
+          </div>
+        </div>
+      </div>
+
+      <div class="bb-room-picker-grid">
+        {{#each habitacionesFiltradas as |r|}}
+          <div class="bb-room-row bb-catalog-row {{#if r.seleccionada}}is-selected{{/if}} {{#if r.visitada}}is-visited{{/if}} {{#if r.esMundo}}is-world{{/if}}" data-key="{{r.key}}" data-search="{{r.searchHaystack}}">
+            <button type="button" class="bb-room-row-main" data-action="seleccionarHabitacion" data-key="{{r.key}}" data-tooltip="{{r.tooltip}}" title="{{r.tooltip}}">
+              <img class="bb-room-pick-thumb" src="{{r.thumb}}" alt="" loading="lazy" />
+              <div class="bb-room-pick-meta">
+                <strong>
+                  {{r.name}}
+                  {{#if r.esMundo}}<span class="bb-origin-tag">{{r.etiquetaOrigen}}</span>{{/if}}
+                  {{#if r.visitada}}<span class="bb-visited-pill">{{localize "BARBAZUL.Habitacion.Visitada"}}</span>{{/if}}
+                </strong>
+                <span>{{r.amenazaLabel}}{{#if r.aspecto}} → {{r.aspecto}}{{/if}}</span>
+              </div>
+            </button>
+            <div class="bb-room-row-tools">
+              <button type="button" class="bb-icon-btn bb-tool-star {{#if r.preparada}}is-starred{{/if}}" data-action="togglePreparada" data-key="{{r.key}}" data-tooltip="{{#if r.preparada}}{{localize 'BARBAZUL.Habitacion.QuitarPreparadas'}}{{else}}{{localize 'BARBAZUL.Habitacion.AnadirPreparadas'}}{{/if}}">
+                <i class="{{#if r.preparada}}fas{{else}}far{{/if}} fa-star"></i>
+              </button>
+              <button type="button" class="bb-icon-btn bb-tool-visited {{#if r.visitada}}is-active{{/if}}" data-action="toggleVisitada" data-key="{{r.key}}" data-tooltip="{{#if r.visitada}}{{localize 'BARBAZUL.Habitacion.DesmarcarVisitada'}}{{else}}{{localize 'BARBAZUL.Habitacion.MarcarVisitada'}}{{/if}}">
+                <i class="fas {{#if r.visitada}}fa-undo{{else}}fa-check{{/if}}"></i>
+              </button>
+            </div>
+          </div>
+        {{/each}}
+      </div>
+      <p class="bb-muted bb-empty-filter" data-bb-catalog-empty {{#if habitacionesFiltradas.length}}hidden{{/if}}>
+        {{localize "BARBAZUL.Habitacion.SinResultados"}}
+      </p>
+    {{/if}}
+  </div>
+
   {{!-- Selector directo de las 4 Amenazas --}}
   <div class="bb-guardesa-top-bar">
     <div class="bb-threat-pills">
@@ -8,12 +302,14 @@
         </button>
       {{/each}}
     </div>
-    <button type="button" class="bb-btn-gold" data-action="anunciarEntrada" title="{{localize 'BARBAZUL.Guardesa.AnunciarEntradaHint'}}">
-      <i class="fas fa-door-open"></i> {{localize "BARBAZUL.Habitacion.AnunciarEntrada"}}
-    </button>
+    {{#unless habitacionActual}}
+      <button type="button" class="bb-btn-gold" data-action="anunciarEntrada" data-tooltip="{{localize 'BARBAZUL.Guardesa.AnunciarEntradaHint'}}">
+        <i class="fas fa-door-open"></i> {{localize "BARBAZUL.Habitacion.AnunciarEntrada"}}
+      </button>
+    {{/unless}}
   </div>
 
-  {{!-- Generador instantáneo de chispa (solo en pantalla de la Guardesa, sin tocar el chat) --}}
+  {{!-- Generador instantáneo de chispa --}}
   <div class="bb-spark-bar">
     <span class="bb-spark-label"><i class="fas fa-sparkles"></i> {{localize "BARBAZUL.Guardesa.Improvisar"}}:</span>
     <button type="button" class="bb-btn-subtle" data-action="inspirarHabitacion">

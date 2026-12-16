@@ -1,4 +1,5 @@
 import { BARBAZUL } from "../config.mjs";
+import { BarbazulRooms } from "../helpers/room-scene.mjs";
 
 const DEFAULT_IMGS = {
   novia: "systems/barbazul/assets/art/portada-novia.webp",
@@ -424,7 +425,7 @@ export class BarbazulActor extends Actor {
   /**
    * Reinicia una Hermana para una nueva partida conservando su Libreto, Caras y Movimientos.
    */
-  async reiniciarParaNuevaPartida() {
+  async reiniciarParaNuevaPartida(options = {}) {
     if (this.type === "hermana") {
       const fijo = this.system.atributoFijo || "sangre";
       const otros = ["carne", "entereza", "sangre"].filter((k) => k !== fijo);
@@ -485,9 +486,11 @@ export class BarbazulActor extends Actor {
         "system.notas": "",
       });
 
-      // Limpiar también el estado de la Pantalla de la Guardesa si existe
+      // Limpiar también el estado de habitaciones y la Pantalla de la Guardesa
       if (game.barbazul?.guardesaScreen) {
-        game.barbazul.guardesaScreen.resetSessionState?.();
+        await game.barbazul.guardesaScreen.resetSessionState?.(options);
+      } else {
+        await BarbazulRooms.resetWorldState(options);
       }
     }
   }

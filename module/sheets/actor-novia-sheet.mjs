@@ -397,13 +397,52 @@ export class BarbazulNoviaSheet extends api.HandlebarsApplicationMixin(sheets.Ac
 
   static async _onReiniciarPartida() {
     if (!game.user.isGM) return;
-    const confirmed = await foundry.applications.api.DialogV2.confirm({
+    const result = await foundry.applications.api.DialogV2.wait({
       window: { title: game.i18n.localize("BARBAZUL.Novia.ResetTitulo"), icon: "fas fa-rotate-left" },
-      content: `<p>${game.i18n.localize("BARBAZUL.Novia.ResetConfirm")}</p>`,
+      content: `
+        <form class="bb-dialog-form">
+          <p>${game.i18n.localize("BARBAZUL.Novia.ResetConfirm")}</p>
+          <div class="bb-reset-options">
+            <label class="bb-reset-opt">
+              <input type="checkbox" name="vaciarPreparadas" />
+              <span>${game.i18n.localize("BARBAZUL.Novia.ResetVaciarPreparadas")}</span>
+            </label>
+            <label class="bb-reset-opt">
+              <input type="checkbox" name="borrarEscenasAuto" />
+              <span>${game.i18n.localize("BARBAZUL.Novia.ResetBorrarEscenasAuto")}</span>
+            </label>
+          </div>
+        </form>
+      `,
+      buttons: [
+        {
+          action: "confirm",
+          label: game.i18n.localize("BARBAZUL.Novia.ResetBoton"),
+          icon: "fas fa-rotate-left",
+          default: true,
+          callback: (_event, button) => {
+            const form = button.form;
+            return {
+              confirmed: true,
+              vaciarPreparadas: Boolean(form?.elements?.vaciarPreparadas?.checked),
+              borrarEscenasAuto: Boolean(form?.elements?.borrarEscenasAuto?.checked),
+            };
+          },
+        },
+        {
+          action: "cancel",
+          label: game.i18n.localize("Cancel"),
+          icon: "fas fa-times",
+          callback: () => null,
+        },
+      ],
       rejectClose: false,
     });
-    if (!confirmed) return;
-    await this.actor.reiniciarParaNuevaPartida();
+    if (!result?.confirmed) return;
+    await this.actor.reiniciarParaNuevaPartida({
+      vaciarPreparadas: result.vaciarPreparadas,
+      borrarEscenasAuto: result.borrarEscenasAuto,
+    });
     ui.notifications?.info(game.i18n.localize("BARBAZUL.Notif.PartidaReiniciada"));
   }
 
