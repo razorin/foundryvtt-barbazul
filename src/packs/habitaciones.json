@@ -1,0 +1,1322 @@
+[
+  {
+    "_id": "bbHabEsc01lasala",
+    "name": "La Sala de Música",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-sala-de-musica.webp",
+    "system": {
+      "slug": "la-sala-de-musica",
+      "orden": 1,
+      "ala": "norte",
+      "amenaza": "religion",
+      "aspecto": "Inframundo",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-sala-de-musica.webp",
+      "descripcion": "<p>Las puertas son de madera oscura y tienen dos relucientes teclas de piano a modo de picaporte. Si alguien las pulsa, las puertas se abren produciendo un suave tono que reverbera por las paredes.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>La sala es una gigantesca habitación circular con un techo abovedado y repleta de instrumentos musicales de fina manufactura: pianos, chelos, flautas, violas, tambores, guitarras, armónicas, campanas… Ves todo tipo de instrumentos imaginables, incluyendo una extraña caja metálica con una serie de botones y una larga antena que sobresale por un extremo. Este objeto está rodeado por un círculo de sillas de respaldo alto, y encima del asiento de cada una descansa una vela de color zafiro. La habitación está en silencio, como si hubiera un concierto a punto de comenzar. Las paredes están adornadas con un fresco que muestra un desfile de músicos y el suelo de mármol está decorado con una cenefa concéntrica de notas musicales.</p>",
+      "objetos": [
+        "Una cenefa de notas musicales",
+        "Un theremín",
+        "Un fresco de un desfile de músicos",
+        "Velas de color zafiro sobre unas sillas de respaldo alto"
+      ],
+      "horrores": [
+        {
+          "nombre": "El theremín",
+          "texto": "Cuando pasas tu mano por encima de la extraña caja, esta emite un suave gemido. Cuanto más cerca de la antena, más agudo es el sonido. Conforme el lamento se vuelve más fuerte, como si fuera el grito de una joven sufriendo, el instrumento se retuerce y adopta la forma de un torso de mujer. Sus pechos han sido amputados, los intestinos están enrollados en torno al cuello y un hilo de sangre carmesí gotea desde su melena roja como el fuego. Las notas musicales incrustadas en el suelo de mármol se iluminan con un brillo fantasmal. El grito se vuelve más fuerte y una energía oscura inunda tus venas. Enjambres de insectos salen volando de los instrumentos, creando una cacofonía de sonidos y formando un torbellino en torno a ti."
+        },
+        {
+          "nombre": "El fresco de un desfile de músicos",
+          "texto": "La pintura muestra un desfile interminable de hombres y mujeres que participan en algún tipo de celebración tocando instrumentos, volando cometas y huyendo alegremente de unos hombres disfrazados de diablos. Cada vez que te fijas en una nueva escena, aparece la misma novia. Su cabello es rojo y sedoso y va vestida con un camisón entreabierto por el que aciertas a ver cómo sus tripas se enroscan alrededor de su garganta, como si fueran las cuerdas del mástil de un chelo."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc02lasala",
+    "name": "La Sala de Esgrima",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-sala-de-esgrima.webp",
+    "system": {
+      "slug": "la-sala-de-esgrima",
+      "orden": 2,
+      "ala": "norte",
+      "amenaza": "maternidad",
+      "aspecto": "Duelo",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-sala-de-esgrima.webp",
+      "descripcion": "<p>Al entrar en la habitación, tu delicada mejilla roza contra la fría plata de las dos espadas talladas sobre la reluciente puerta, cruzadas una sobre la otra.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>El brillo de la luna se filtra por el sucio lucernario de la sala de esgrima, atravesando el aroma a telas podridas que flota por la habitación. El eco de tus pasos rebota contra las paredes de piedra. Frente a la puerta hay una fila de sillas de madera noble tapizadas con terciopelo rojo y desgastado, de las que cuelgan cadenas y grilletes. La silla del centro está decorada con una refinada talla de unos lobos dando caza a un ciervo. En uno de los laterales de la sala hay una hilera de floretes que centellean bajo la luz de la luna. En la pared opuesta, flanqueado por unos maltrechos maniquíes de entrenamiento, cuelga un retrato de Barbazul con una mujer y un niño.</p>",
+      "objetos": [
+        "Floretes",
+        "Sillas de madera noble",
+        "Un retrato de familia",
+        "Maniquíes de entrenamiento"
+      ],
+      "horrores": [
+        {
+          "nombre": "Los floretes",
+          "texto": "La empuñadura de cada florete es única, aunque todas tienen algún elemento en común. Las armas están decoradas con el rostro de hermosas mujeres de gesto triste y lágrimas metálicas sobre sus mejillas. Si tocas un florete, te cortas con el borde increíblemente afilado de la espada. Se forma una diminuta gota de sangre de color rubí sobre la herida, pero cada vez que te la limpias, aparece otra. La pequeña herida no desaparece y resulta imposible de curar."
+        },
+        {
+          "nombre": "Las sillas de madera noble",
+          "texto": "Un gruesa capa de polvo cubre todas las sillas, a excepción de la del centro, que está perfectamente limpia, como esperando que te sientes en ella. Al sentarte, los grilletes se cierran en torno a tus muñecas y tobillos. Dos figuras fantasmales emergen del suelo rodeadas de volutas de humo azul: un sombrío y terrorífico esqueleto y un niño que te mira con gesto dulce. Las figuras empiezan a batirse en un duelo empleando floretes de entrenamiento con punta redondeada. El chiquillo lanza una estocada afortunada que impacta contra el hombro del esqueleto y de repente se hace el silencio. La criatura rompe su florete contra su rodilla, agarra al niño del cuello y hunde el extremo punzante de la espada en su corazón. Un lamento inconsolable atenaza tu pecho y te sube por el cuello como un torrente, formando un grito desgarrado en tu boca."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc03lagale",
+    "name": "La Galería",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-galeria.webp",
+    "system": {
+      "slug": "la-galeria",
+      "orden": 3,
+      "ala": "norte",
+      "amenaza": "cuerpo",
+      "aspecto": "Enfermedad",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-galeria.webp",
+      "descripcion": "<p>La puerta doble está hecha de un metal frío y verdoso. Es evidente que lleva mucho tiempo sin cuidarse, aunque está decorada con un gusto exquisito: la parte superior está adornada con unas flores metálicas que brotan del centro y en la inferior hay dos leones rampantes colocados frente a frente.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>La sala es una galería de arte abandonada de cuyas paredes cuelgan un gran número de lienzos apenas iluminados por la última luz del día. Los vivos colores de las pinturas están cubiertos por una gruesa capa de polvo, visible incluso desde la distancia. La habitación todavía huele a la cera de las velas que reposan sobre los fríos candelabros, aunque te llama la atención una solitaria vela colocada en el suelo y unas alegres esculturas hechas con el mismo metal verdoso de la puerta representando a varias mujeres a lo largo de las diferentes fases de la vida. Dan la impresión de estar tan llenas de vida que temes tocarlas y te limitas a estudiarlas por el rabillo del ojo al pasar junto a ellas. En el centro de la galería hay una escultura a medio terminar de una mano esquelética, junto a un caballete con una pintura cubierta por una sábana manchada.</p>",
+      "objetos": [
+        "Una gran cantidad de lienzos",
+        "Una vela colocada en el suelo",
+        "La escultura a medio terminar de una mano esquelética",
+        "Un caballete cubierto por una sábana manchada"
+      ],
+      "horrores": [
+        {
+          "nombre": "La escultura a medio terminar de una mano esquelética",
+          "texto": "La mano se deshace en polvo en cuanto la tocas. La tenue luz del ocaso te permite ver algo blanco entre los restos. Si buscas entre el polvo, descubres unos frágiles huesos astillados. Te lleva solo un instante reconocer que son huesos humanos: las delicadas y finas falanges de una joven, probablemente de tu misma edad."
+        },
+        {
+          "nombre": "El caballete cubierto por una sábana manchada",
+          "texto": "La sábana resulta grasienta al tacto. Parece pesada y envuelve bien al caballete, por lo que no crees que resulte fácil de quitar. Si haces el esfuerzo, descubres el vibrante retrato de una anciana cuyos ojos y rostro están pintados con un asombroso realismo. Si te acercas más, te das cuenta de que la piel y los ojos son de verdad. Están en perfecto estado de conservación y han sido colocados sobre el tosco boceto de una vieja y demacrada dama."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc04lahabi",
+    "name": "La Habitación del Té",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-habitacion-del-te.webp",
+    "system": {
+      "slug": "la-habitacion-del-te",
+      "orden": 4,
+      "ala": "norte",
+      "amenaza": "sexualidad",
+      "aspecto": "Violencia sexual",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-habitacion-del-te.webp",
+      "descripcion": "<p>La puerta de doble hoja está decorada con líneas rectas y sinuosas combinadas para formar un conjunto sugerente. El marco es de roble blanco y adornos de cristal. El tirador está hecho de vidrio y parece delicado.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Te encuentras en una minúscula habitación del té llena de armarios atestados de delicadísimas vajillas de porcelana pintadas a mano con mariposas, gatitos, zorros y polluelos. Las paredes y el suelo están forrados de tela azul de damasco con motivos florales, muy femenina. Huele a cerrado, el aire resulta sofocante y te cuesta respirar. Tienes miedo de que el más leve movimiento provoque un desastre y acabes sepultada bajo miles de esquirlas de porcelana. Como si no fuera suficiente, el resto de la estancia está ocupada por un enorme sofá de seda azul cuyo respaldo se curva imitando el ala de una mariposa. Al lado hay una mesita de madera con una taza dorada y una tetera con una reluciente tapa bañada en oro.</p>",
+      "objetos": [
+        "Armarios atestados de vajilla de porcelana pintada a mano",
+        "Un enorme sofá de seda azul",
+        "Una tetera con la tapa bañada en oro",
+        "Una taza dorada"
+      ],
+      "horrores": [
+        {
+          "nombre": "El enorme sofá de seda azul",
+          "texto": "El sofá, de color azul tornasolado y apariencia bastante cómoda, te invita a relajarte. El respaldo del sofá se cierra sobre tu cuerpo. Su abrazo es cada vez más fuerte, hasta que no puedes respirar. Mientras, la tela azul se desgarra y empieza a acariciar tu cuerpo. Luego, lentamente, empieza a abrirse paso entre tus labios, adentrándose con violencia por tu garganta, latiendo como si estuviera viva. La seda se torna cada vez más cálida, como si fuera piel."
+        },
+        {
+          "nombre": "La tetera con la tapa bañada en oro",
+          "texto": "La tapa está bien sujeta y se resiste a cualquier movimiento que pudiera abrirla. Un líquido oscuro se derrama por la boca y las rendijas de la tetera, hasta formar un charco en el suelo del que se alza una mujer. «Deberías relajarte y dejar de fingir. No eres ninguna estrecha», le dice a la Novia. Si te resistes a las insinuaciones de la mujer, te empuja con violencia contra uno de los armarios llenos de porcelana."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc05lasala",
+    "name": "La Sala de Juegos",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-sala-de-juegos.webp",
+    "system": {
+      "slug": "la-sala-de-juegos",
+      "orden": 5,
+      "ala": "norte",
+      "amenaza": "sexualidad",
+      "aspecto": "Humillación",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-sala-de-juegos.webp",
+      "descripcion": "<p>La sencilla puerta de roble tiene un picaporte oxidado que rechina al girarse. Empujas la enorme hoja, que se abre con un gruñido.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Te encuentras en el interior de una sala de juegos. Las paredes están cubiertas por mosaicos azules pintados con motivos geométricos. El lugar apesta a lejía y amoniaco y ves numerosas lámparas de gas que sisean al arrojar su luz fantasmal. Hay varias bolas de diferentes colores repartidas por el tapete de una mesa de billar de madera y tela roja. Detrás hay tres sofás y una estufa ennegrecida de aspecto frío. Al otro extremo de la habitación hay un armario de color carmesí con una puerta medio descolgada.</p>",
+      "objetos": [
+        "Una mesa de billar de madera y tela roja",
+        "Varias bolas de billar de diferentes colores",
+        "Una estufa ennegrecida de aspecto frío",
+        "Un armario carmesí con una puerta medio descolgada"
+      ],
+      "horrores": [
+        {
+          "nombre": "La mesa de billar de madera y tela roja",
+          "texto": "Cuando examinas el billar descubres unos restos de arañazos apenas distinguibles bajo una capa de pintura reciente. El borde de la mesa tiene marcas de lo que solo puedes suponer que son dientes y las troneras están llenas de una sustancia oscura y espesa. Si tocas el líquido, la mesa empieza a temblar como si estuviera poseída. Las troneras comienzan a escupir una viscosa sustancia roja. Las bolas, hechas con huesos humanos, flotan en el aire como si alguien las estuviera cogiendo y se estrellan contra ti con despiadada puntería y enorme fuerza."
+        },
+        {
+          "nombre": "El armario carmesí con una puerta medio descolgada",
+          "texto": "El impoluto armario de color rojo oscuro parece estar en perfectas condiciones, excepto por la puerta izquierda, que cuelga de un solo gozne, y el picaporte, que luce una mancha de color rubí. Si descuelgas la puerta, el contenido del armario cae al suelo con un sonoro estruendo. Sin que te dé tiempo a reaccionar, una figura femenina hecha de cuero y látex sale de su interior. Su cabeza está cubierta por una máscara sin ojos, sus brazos son látigos y sus piernas zapatos de tacón. El horror murmura algo mientras se acerca más y más a ti, hasta que notas su aliento, y por fin logras entender sus palabras: «Te voy a dar placer». Luego te golpea con sus látigos e intenta apuñalarte con sus tacones."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc06elsalo",
+    "name": "El Salón Comedor",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-salon-comedor.webp",
+    "system": {
+      "slug": "el-salon-comedor",
+      "orden": 6,
+      "ala": "norte",
+      "amenaza": "sexualidad",
+      "aspecto": "Violencia sexual",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-salon-comedor.webp",
+      "descripcion": "<p>La opulenta puerta de doble hoja está decorada con filigranas de oro y tiene dos picaportes con forma de elegantes pavos reales que relucen bajo la luz del pasillo.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Las paredes del salón comedor están forradas de terciopelo azul cobalto y su techo es dos veces más alto que el del pasillo. El suelo de mármol, la alfombra, las sillas, la mesa… Todo está pintado a semejanza de las paredes y ha sido pulido hasta alcanzar el azul más vivo e intenso posible. La excepción es el techo, cubierto por un espejo que se extiende de un extremo al otro de la habitación y que resulta igual de exquisito que el resto de la sala, aunque se nota que el cristal ha sufrido el paso del tiempo. Sobre la repisa de la chimenea descansa un cuadro de tonos oscuros con un marco de rosas color añil. En la mesa hay un centro con varios ramilletes de mariposas saliendo de una espléndida mezcla de frutas, cráneos de ciervo y bayas maduras, todo rodeado de cristales azules y morados. Junto a la mesa hay una botella de champán enfriándose en una cubitera de plata.</p>",
+      "objetos": [
+        "Un centro de mesa",
+        "Un espejo de techo",
+        "Un cuadro sobre la repisa de la chimenea",
+        "Una botella de champán en hielo"
+      ],
+      "horrores": [
+        {
+          "nombre": "El cuadro sobre la repisa de la chimenea",
+          "texto": "La pintura muestra a dos figuras desnudas en este mismo salón. Ves que se tratan de Barbazul y una hermosa mujer. De repente las figuras empiezan a moverse: él, de forma violenta y metódica; ella, retorciéndose bajo su peso. La mirada de Barbazul se cruza con la tuya y notas cómo imprime más intensidad a sus movimientos mientras sus ojos se clavan en tu interior. Si te alejas del cuadro, te tropiezas con el borde de la alfombra y te das cuenta de que está empapada de sangre."
+        },
+        {
+          "nombre": "El espejo de techo",
+          "texto": "Miras fijamente en el espejo sobre tu cabeza y ves a seis mujeres sentadas alrededor de la mesa, cada una ataviada con una corona celeste de rosas y espinas. Las moscas zumban alrededor de un centro de mesa podrido del que las mujeres cogen piezas de fruta agusanada. La Novia está a salvo mientras siga mirando el espejo. Pero cada vez que apartes la vista y gires la cabeza, las novias muertas estarán un paso más cerca de ti, hasta tenerte al alcance de sus brazos. En ese momento, entran en tu mundo y te arrojan sobre la mesa para arrancarte el vestido, divertirse con tu cuerpo y prepararte para tu noche de bodas con Barbazul."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc07elsalo",
+    "name": "El Salón de Trofeos",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-salon-de-trofeos.webp",
+    "system": {
+      "slug": "el-salon-de-trofeos",
+      "orden": 7,
+      "ala": "norte",
+      "amenaza": "maternidad",
+      "aspecto": "Duelo",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-salon-de-trofeos.webp",
+      "descripcion": "<p>La puerta de cristal está decorada con relieves de multitudes de animales de diferentes formas y tamaños, muchos de ellos desconocidos para ti. La manija es de color dorado e imita la forma de una garra de lobo.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>El salón de trofeos tiene una chimenea con un fuego encendido. Sus llamas de color ocre te permiten ver la espantosa colección de cabezas de animales que adorna sus paredes. Hace calor y empiezas a sudar mientras tus ojos saltan de trofeo en trofeo. El fuerte olor de los productos químicos empleados para congelar su gesto de agonía invade tus sentidos y te provoca mareos. Das un paso atrás al ver que estás de pie sobre la piel de un oso, chocas con un pedestal y tiras al suelo a un cuervo disecado en postura de vuelo, aunque milagrosamente sobrevive intacto a la caída. Un manojo de flechas clavadas en una enorme masa de pelaje capta tu atención.</p>",
+      "objetos": [
+        "Un fuego que arde en la chimenea",
+        "Una alfombra de piel de oso",
+        "Un cuervo disecado en postura de vuelo",
+        "Unas flechas clavadas en una enorme masa de pelaje"
+      ],
+      "horrores": [
+        {
+          "nombre": "El fuego que arde en la chimenea",
+          "texto": "Si te acercas, te das cuenta de que el fuego no calienta y que arde con un ritmo extrañamente regular, por lo que sospechas que no es de este mundo. Sus llamas, frías al tacto, se vuelven azules al mismo tiempo que las cabezas de todos los animales comienzan a gritar de agonía. Por debajo de la horrible cacofonía puedes escuchar a una mujer que ruega por que perdonen la vida de su hijo a cambio de la suya."
+        },
+        {
+          "nombre": "Las flechas clavadas en una enorme masa de pelaje",
+          "texto": "Ves una figura extraña, encorvada sobre sí misma y cubierta de flechas. La cosa se pone de pie y deja caer la piel de lobo en la que estaba envuelta, revelando a un joven con numerosas flechas atravesando su piel desnuda. «¿Por qué, padre? ¿Por qué?», gime. Junto a él aparece una mujer fantasmagórica de mediana edad que viste un camisón blanco manchado de sangre. Sus ojos brillan de furia cuando le ordena que te mate. El chico no duda en lanzarse contra ti usando manos y dientes."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc08lasala",
+    "name": "La Sala de Fumadores",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-sala-de-fumadores.webp",
+    "system": {
+      "slug": "la-sala-de-fumadores",
+      "orden": 8,
+      "ala": "norte",
+      "amenaza": "cuerpo",
+      "aspecto": "Enfermedad",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-sala-de-fumadores.webp",
+      "descripcion": "<p>La puerta es negra y está pintada con penachos de humo plateado. Cuando apoyas la mejilla contra su hoja notas en la nariz la caricia de un embriagador perfume a chimenea encendida.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Tus pasos quedan ahogados por una suave alfombra tejida con flores simétricas. En las estanterías de la pared hay cajas de gran tamaño llenas de innumerables libros, botellas, cofrecillos y pipas. En la chimenea arde con vida un fuego que ilumina una elegante chaise longue y una pipa de agua de cristal azul como el cielo. En el centro de la sala hay una hermosa mesa de teca con un mortero, unas pinzas, un tintero y una caja de madera adornada con incrustaciones en plata con dibujos de gorriones.</p>",
+      "objetos": [
+        "Una pipa de agua de cristal azul",
+        "Una chaise lounge",
+        "Unas pinzas",
+        "Una caja de madera con incrustaciones de plata"
+      ],
+      "horrores": [
+        {
+          "nombre": "La pipa de agua de cristal azul",
+          "texto": "Ves un pequeño carbón colocado sobre la cazoleta de barro de la pipa, de la que sale un dulce aroma a tabaco. La manguera está rematada con una intrincada boquilla de marfil que representa a una mujer enredada y asfixiándose con su propio pelo. La base de la sisha es de cristal azul y está llena de un oscuro líquido Coges la macabra boquilla entre las manos y aspiras con fuerza, llenando los pulmones de humo. El tabaco tiene un sabor dulce y familiar, deliciosamente cobrizo. Notas una humedad entre las piernas y deslizas la mano bajo la falda, pero los dedos salen teñidos de sangre."
+        },
+        {
+          "nombre": "La caja de madera con incrustaciones de plata",
+          "texto": "La caja contiene una cantidad suficiente de papel de fumar y hierbas de áspero olor como para hacer varios cigarrillos. Hay un buen número de cigarros expertamente liados, aunque siguen ligeramente húmedos con la saliva de quien los hiciera. Si abres alguno puedes encontrar pelos en su interior: morenos, rubios, rojos, rizados, lisos… Cada cigarrillo encierra a una mujer diferente. Si enciendes uno, las paredes comienzan a derretirse y las llamas de la chimenea explotan. La figura esquelética de una mujer bañada en sangre se alza frente a ti. Vendió su cuerpo, trozo a trozo, gramo a gramo, a un hombre que se ofreció a alimentar la enfermedad de sus venas. La mujer te ruega que le des uno de tus trozos; si no lo haces, lo tomará por sí misma."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc09elteat",
+    "name": "El Teatro Privado",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-teatro-privado.webp",
+    "system": {
+      "slug": "el-teatro-privado",
+      "orden": 9,
+      "ala": "norte",
+      "amenaza": "cuerpo",
+      "aspecto": "Patrones de belleza",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-teatro-privado.webp",
+      "descripcion": "<p>Los pomos de las puertas de color morado son dos ángeles. Uno lleva el rostro cubierto por una máscara de comedia y el otro por una de tragedia. Al empujar las alas de los ángeles, las puertas se abren con un siseo.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Desciendes por la opulenta escalera de un teatro privado, iluminada por los miles de destellos de las lámparas de araña que cuelgan del techo. Ves fila tras fila de cómodos asientos. Pegado al respaldo de cada uno hay un programa anunciando la función: «Una noche de comedia, una noche para la tragedia». El escenario está adornado con relieves pintados de oro y zafiro. El sólido telón de tela negra está subido y puedes ver un animado grupo de hombres enmascarados y mujeres vestidas con unos corsés que imitan la boca de un diablo. Los actores recitan sus líneas y se mueven de aquí para allá, como si ensayaran para una tragedia. El sonido de tus pasos les hace enmudecer. Las luces de la sala se atenúan y unos focos apuntan al centro del escenario, provocando el aplauso de los actores.</p>",
+      "objetos": [
+        "Lámparas de araña relucientes",
+        "Programas",
+        "Corsés con boca de diablo",
+        "El foco"
+      ],
+      "horrores": [
+        {
+          "nombre": "El foco",
+          "texto": "Los actores te dan la bienvenida con cálidas palabras y manos demasiado largas. Empiezan a desvestirte cuidadosamente y a maquillarte. Sus dedos se deslizan sobre tu cuerpo, provocando descargas de calor por tus extremidades. Te colocan frente a un espejo gigante: desnuda, sola, imperfecta. Cae el silencio sobre el escenario y un escalofrío lame tu piel. Cuando miras en el interior del espejo te cruzas con la mirada de un reflejo deforme. Tus pechos, antaño duros y firmes, parecen bolsas con los pezones apuntando al suelo. Tu cintura se ensancha hasta fundirse con las caderas. La piel arrugada del estómago se descuelga sobre los muslos y ríos de venas azules recorren las piernas. Oyes un coro de risas a tu espalda."
+        },
+        {
+          "nombre": "Las lámparas de araña relucientes",
+          "texto": "La habitación está llena de pequeños arcos íris. Cuando te fijas, cada una de las luces encierra el reflejo de una mujer hermosísima, que baila y se contonea llena de alegría mientas desliza las manos por las curvas de su cuerpo, admirándose de su belleza. Las manos de otra persona detrás de ella empiezan a acariciar su cuerpo desnudo. La mujer deja de sonreír e intenta cubrir su cuerpo con las manos. Sus ojos se apagan y la sangre comienza a manar del cuello, bajándole por los pechos, manchando su vello púbico y formando un charco en el suelo."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc10elsalo",
+    "name": "El Salón de Baile",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-salon-de-baile.webp",
+    "system": {
+      "slug": "el-salon-de-baile",
+      "orden": 10,
+      "ala": "norte",
+      "amenaza": "sexualidad",
+      "aspecto": "Ninfomanía",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-salon-de-baile.webp",
+      "descripcion": "<p>El pasillo está presidido por una enorme puerta de doble hoja. La mitad superior es de plata; la inferior es de oro y está adornada con una estrella. Hay sendos pilares de acero a cada lado y un enorme frontón que muestra una ciudad bajo el mar, donde los peces bailan con la gente.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>El salón está iluminado por las velas de mil candelabros embellecidos con conchas y estrellas de mar plateadas. El silencio de la solitaria estancia se ve interrumpido por la aguja de un gramófono recorriendo un plato vacío. Tus tacones resuenan cuando te mueves por el reluciente suelo. En los laterales del salón hay unas largas mesas llenas de cubiertos sin usar y platos y fuentes de todas las formas y tamaños. De entre todos ellos te llama la atención una bandeja de plata con un trozo de carne. En el centro de la sala hay un gigantesco candelabro de cristal medio encendido. Está hecho a imitación de un coral, con pequeñas esculturas de peces refugiados en su interior. A su izquierda puedes ver la escultura de una mujer inuit con peces en vez de manos.</p>",
+      "objetos": [
+        "Un gramófono que gira sin disco",
+        "Un gigantesco candelabro de cristal medio encendido",
+        "Una bandeja de plata con un trozo de carne",
+        "Una escultura de una inuit"
+      ],
+      "horrores": [
+        {
+          "nombre": "La bandeja de plata con un trozo de carne",
+          "texto": "Parece que la bandeja es el único plato en uso de la mesa y que la carne está en buen estado. Te das cuenta de que es un pie humano arrancado hace poco de una mujer joven. Tus manos se tiñen del brillante rojo que sigue saliendo del pie."
+        },
+        {
+          "nombre": "La escultura de una inuit",
+          "texto": "Cuando te acercas, ves que tiene tatuados dos triángulos concéntricos en la frente y unas líneas en la barbilla. La mujer está mirando el suelo, resignada a su suerte. Levanta la cabeza, clava los ojos en ti y dice con voz clara: «Me castigaron por darme placer a mí misma y a otras mujeres. ¿Es eso justo?». Con cada nueva palabra se acerca más y más a ti. «Me cortaron los dedos y me ahogaron, pero sobreviví… y todavía puedo darte placer», dice mientras alarga sus peces hacia tu entrepierna."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc11elcuar",
+    "name": "El Cuarto del Servicio",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-cuarto-del-servicio.webp",
+    "system": {
+      "slug": "el-cuarto-del-servicio",
+      "orden": 11,
+      "ala": "oeste",
+      "amenaza": "sexualidad",
+      "aspecto": "Aborto",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-cuarto-del-servicio.webp",
+      "descripcion": "<p>Clavada sobre la hermosa puerta hay una placa de latón donde puede leerse la palabra «servicio». El sencillo pomo se abre con un suave quejido.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Junto a las paredes se alinean sendas hileras de lechos andrajosos, separados únicamente por unos cortinajes consumidos por las polillas y el paso del tiempo. A los pies de cada cama hay un baúl de madera con un nombre tallado, tachado y vuelto a tallar. Al fondo de la oscura habitación hay un solitario tocador sobre el que reposan varias botellas de cristal y un espejo sucio. En un rincón se adivina la silueta de una cuna oculta bajo una sábana. Junto a esta hay un sencillo armario de madera pintado con hadas y sirenas desteñidas. La habitación huele a sudor y cebolla, pero bajo esa capa flota un extraño olor a podrido.</p>",
+      "objetos": [
+        "Los baúles de los criados",
+        "Un tocador con botellas de cristal",
+        "Una cuna",
+        "Un armario con hadas y sirenas"
+      ],
+      "horrores": [
+        {
+          "nombre": "Los baúles de los criados",
+          "texto": "Alguien talló el nombre de Badia en el baúl. Luego otra persona lo tachó y puso Fidan, luego Pinar… y la lista sigue y sigue. Cuando tocas el pequeño cerrojo de acero, se abre y cae al suelo, invitándote a mirar en el interior. Dentro del baúl se encuentra el cuerpecito de un bebé muerto, enrollado en su propio cordón umbilical, con la boca cosida y una diminuta cruz agarrada en la mano. Al respirar sobre su cuerpo, el bebé abre los ojos de golpe. Unos gritos de terror resuenan por la habitación, atravesándote el corazón y la cabeza. Te aprietas tu frente dolorida y cuando miras hacia abajo te das cuenta de que el cordón umbilical ahora cuelga entre tus piernas y que estás unida al bebé, que no para de retorcerse, con la boca llena de dientes afilados como cuchillas."
+        },
+        {
+          "nombre": "La cuna",
+          "texto": "Te aproximas a la cuna y oyes el llanto desesperado de un niño pequeño que se propaga por la habitación semivacía. El polvo acumulado en el cuarto hace que el niño empiece a toser, pero cuando descorres el fino velo que cubre la cuna no ves más que un burdo colchón y un pequeño trozo de alambre que asoma por debajo de una manta bordada. Si tiras del alambre, acabas con una percha estirada y llena de sangre en la mano. La voz de una mujer susurra en tu oído, echándote la culpa de la situación en la que te has metido."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc12elcuar",
+    "name": "El Cuarto de la Colada",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-cuarto-de-la-colada.webp",
+    "system": {
+      "slug": "el-cuarto-de-la-colada",
+      "orden": 12,
+      "ala": "oeste",
+      "amenaza": "sexualidad",
+      "aspecto": "Humillación",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-cuarto-de-la-colada.webp",
+      "descripcion": "<p>La grasa de tus dedos ensucia la perfecta blancura de la puerta. El tirador de porcelana se desliza fácilmente bajo tu mano y la puerta se abre.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>El vapor mana de un gran bañero con agua y jabón situado en el centro de la inmaculada habitación. Losas de alabastro cubren las paredes y el suelo del cuarto. Del techo cuelga una brillante luz blanca y ves hombres y mujeres corriendo de aquí para allá mientras restriegan ropas y trapos en agua hirviendo, los ponen a secar y los planchan con gran cuidado. Hay filas y filas de cuerdas de donde cuelgan sábanas impolutas a la espera de ser dobladas y colocadas sobre una mesa plegable de dos patas unida a la pared. En el único rincón oscuro de la habitación hay una pequeña estufa negra y varias planchas de hierro.</p>",
+      "objetos": [
+        "Un bañero",
+        "Sábanas tendidas en cuerdas",
+        "Una mesa plegable",
+        "Planchas y una estufa"
+      ],
+      "horrores": [
+        {
+          "nombre": "Las planchas y la estufa",
+          "texto": "Ves una fila de planchas relucientes junto a una estufa negra al rojo vivo. Hay una joven doncella que llora arrodillada junto a la estufa mientras coloca carbones ardiendo en una plancha. La plancha se ha fundido con su mano desnuda y la joven alarga la otra, llena de ampollas, para coger otro carbón, pero en el último momento duda y se le cae al suelo. Por un instante la habitación se torna fría y oscura, las losas envejecen y se quiebran y una corriente de aire frío te golpea el cuello. Entonces, en un abrir y cerrar de ojos, el cuarto vuelve a su blancura perfecta y la chica desaparece."
+        },
+        {
+          "nombre": "La mesa plegable",
+          "texto": "Al acercarte a la mesa plegable ves a una mujer de piel pálida vestida de blanco, de pie frente a ti. Su cara está tensa y sus arrugadas manos trabajan de forma frenética doblando ropa interior mientras farfulla algo para sí misma. Se gira hacia ti y se queda sin respiración al ver lo asquerosamente sucio que está tu vestido. La mujer da un silbido y todo el ajetreo del cuarto se detiene de inmediato. Las luces parpadean, las losas de las paredes se resquebrajan y las cubas se desbordan dejando escapar un agua rojiza. «Solo las mujeres sucias de pensamientos sucios llevan la ropa en ese estado. Eres igual que la otra, una marrana que necesita una lección. ¡Te voy a lavar como Dios manda!». El agua continúa subiendo y empieza a lamer tus tobillos hasta mancharte el vestido."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc13lacoci",
+    "name": "La Cocina",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-cocina.webp",
+    "system": {
+      "slug": "la-cocina",
+      "orden": 13,
+      "ala": "oeste",
+      "amenaza": "maternidad",
+      "aspecto": "Familia",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-cocina.webp",
+      "descripcion": "<p>Al descorrer una oscura cortina de color rojo descubres una sólida puerta de roble con un tirador de plata ennegrecida. Un aroma a manjares puestos a enfriar se cuela bajo la rendija de la puerta.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Una pequeña escalera cubierta de hierba secas y mohosas baja hasta un suelo irregular donde se abre una amplia cocina hecha de piedra. Ves un antiguo horno de metal y, junto a este, una chimenea que aún humea un poco por un fuego extinguido hace horas y sobre la que cuelga una fría marmita. Un hombre rechoncho ataviado con un delantal blanco demasiado pequeño para él y un sombrero de chef dormita sobre una silla junto a la mesa del centro de la habitación. Atado al cinturón lleva un cuchillo de carnicero que se balancea sobre el suelo con cada pesada respiración. El cocinero está profundamente dormido y un hilillo de baba se desliza por sus agrietados labios. Encima de la mesa hay docenas de pasteles de carne, uno encima del otro, decorados con pequeños corazones o flores de hojaldre. Huelen igual que los que hacía la madre de la Novia para las ocasiones especiales.</p>",
+      "objetos": [
+        "Un horno",
+        "Una marmita",
+        "Un cuchillo de carnicero",
+        "Pasteles de carne"
+      ],
+      "horrores": [
+        {
+          "nombre": "La marmita",
+          "texto": "En el interior de la olla hay un pesado cucharón de hierro y un guiso frío que parece llevar varios días olvidados. Una gruesa capa de grasa coagulada impide ver por debajo de la superficie. Al extraer el cucharón, la grasa se rompe revelando un espeso fango marrón con trocitos de carne aquí y allá. Uno de los trozos resulta ser, sin duda alguna, un dedo de un pie humano."
+        },
+        {
+          "nombre": "Los pasteles de carne",
+          "texto": "Encima de la recia mesa hay un gigantesco pastel de carne y varios de menor tamaño. Algo se mueve bajo la corteza del pastel más grande, como si unos dedos intentaran abrirlo a la fuerza desde dentro. La corteza del pastel termina por abrirse y vomitar su contenido. Entre el relleno hay un corazón que late tres veces, como alguien aporreando una puerta, para luego sumirse en el silencio. A pesar del perturbador espectáculo, el pastel huele estupendamente bien: la corteza esta húmeda y ligeramente tostada y la salsa lleva unas verduras de aspecto delicioso. Seguro que nadie se daría cuenta si faltase un trocito."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc14lahabi",
+    "name": "La Habitación Frigorífica",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-habitacion-frigorifica.webp",
+    "system": {
+      "slug": "la-habitacion-frigorifica",
+      "orden": 14,
+      "ala": "oeste",
+      "amenaza": "maternidad",
+      "aspecto": "Duelo",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-habitacion-frigorifica.webp",
+      "descripcion": "<p>La puerta de la habitación está congelada y notas un zumbido de electricidad que recorre su superficie. Al girar la suave manija de hierro sientes que una placa de hielo se rompe bajo la presión de tu brazo.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Hay témpanos suspendidos de los garfios que cuelgan del techo. Al fondo de la habitación ves una unidad frigorífica que expulsa un aire glacial mientras castañetea como si tuviera una pieza suelta. Un extraño trozo de carne cuelga de un gancho helado. En una de las esquinas hay un enorme contenedor de madera lleno de paquetes de carne. Al fondo de la gélida cámara adivinas a ver una estatua de una mujer hecha con cristales de hielo y que sostiene algo contra el pecho mientras mira hacia atrás con expresión de miedo y lágrimas en las mejillas. Una ola de agua congelada envuelve su figura en flores y unos pájaros de hielo alzan el vuelo tras su delicada silueta. Su largo y elegante camisón está hecho de nieve.</p>",
+      "objetos": [
+        "Una unidad frigorífica",
+        "Una escultura",
+        "Un trozo de carne colgada de un gancho",
+        "Unos paquetes de carne"
+      ],
+      "horrores": [
+        {
+          "nombre": "Un unidad frigorífica",
+          "texto": "La unidad frigorífica tiembla y se queja por el esfuerzo necesario para mantener el frío de la cavernosa habitación. Tus dedos son lo suficientemente finos como para colarse por las rendijas del aparato. Al abrirla te encuentras un diminuto sonajero de plata bailando bajo la corriente de aire frío. Cuando lo agitas, la cámara se llena con el llanto de un bebé y el grito de una mujer. De repente, ambos ruidos quedan ahogados por el sonido de la unidad frigorífica cuando esta arranca de nuevo."
+        },
+        {
+          "nombre": "La escultura",
+          "texto": "Los ojos helados de la mujer parecen seguirte allí por donde vas. En sus manos ves el cuerpo regordete y congelado de un pequeño bebé. Al tocar la estatua produces una finísima raja en la piel de la novia, que gira la cabeza hacia ti y se sacude su camisón de nieve. En su cuerpo desnudo puedes ver un enorme corte que recorre su barriga, haciendo que el estómago le cuelgue de la herida abierta como si fuera una lengua. La mujer te ofrece el bebé congelado y mira tu falda en busca de un lugar donde calentarlo."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc15ladesp",
+    "name": "La Despensa",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-despensa.webp",
+    "system": {
+      "slug": "la-despensa",
+      "orden": 15,
+      "ala": "oeste",
+      "amenaza": "cuerpo",
+      "aspecto": "Trastornos de alimentación",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-despensa.webp",
+      "descripcion": "<p>La puerta resulta ligeramente pegajosa al tacto y desprende un olor dulce. La madera está pintada con un blanco que ha amarilleado con el tiempo, pero el elaborado picaporte gira con facilidad a pesar de los años de uso.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>La diminuta habitación está iluminada por una única bombilla que arroja una sombra sobre las partes más feas de tu cuerpo. Justo delante de ti hay varios estantes llenos de tartas y dulces bellamente decorados: galletas de almendra glaseadas como rosas, columnas de pasteles rellenos de crema, delicadas tartaletas recubiertas de perlas de azúcar y gemas comestibles… Bajo los dulces hay otro estante repleto de botes en conserva de contenido oscuro, suficientes para alimentar a toda la casa si fuera necesario. De una cuerda clavada a lo largo de un travesaño de madera cuelgan varios ramilletes de hierbas (o huesos, en algunos casos) anudados con tiras de cuero. En el suelo, a tu izquierda, hay algunas cajas de cartón viejo,así como algunos contenedores cubiertos por sábanas blancas de suave aspecto.</p>",
+      "objetos": [
+        "Tartas y dulces bellamente decorados",
+        "Botes en conserva de contenido oscuro",
+        "Ramilletes de hierbas y huesos",
+        "Un contenedor tapado con una sábana"
+      ],
+      "horrores": [
+        {
+          "nombre": "Las tartas y dulces bellamente decorados",
+          "texto": "Los dulces y tartas huelen deliciosamente y empiezas a salivar en cuanto ves que están cubiertos de azúcar glaseado, cerezas, limones caramelizados y nata. Cuando hincas tus dientes en el primero notas un estallido de azúcar que te golpea la lengua. El hambre te consume y te comes otro y otro más, atiborrándote hasta que el estómago te ruega que pares. Notas cómo el corsé se tensa y un pequeño botón sale volando. Parece que la grasa de tu estómago empieza a crecer, apilándose sobre sí misma, expandiéndose, rellenándote la cintura. Lo único capaz de detenerlo sería provocarte el vómito."
+        },
+        {
+          "nombre": "El contenedor tapado con una sábana",
+          "texto": "Retiras la sábana que cubre el contenedor y ves que está lleno de cajas y bolsas, montones de bolsas. A un lado del caos reposa una fina cuchara de madera con un mango largo y suave. Las cajas y bolsas están llenas de un vómito mohoso sobre el que flotan varios dientes. Cuando levantas la mirada ves que una mujer con los dientes rotos te vigila. Tiene un aspecto demacrado y solo habla de lo mucho que deben engordar los pasteles."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc16labode",
+    "name": "La Bodega",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-bodega.webp",
+    "system": {
+      "slug": "la-bodega",
+      "orden": 16,
+      "ala": "oeste",
+      "amenaza": "sexualidad",
+      "aspecto": "Ninfomanía",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-bodega.webp",
+      "descripcion": "<p>Introduces la llave por el agujero y empujas. La puerta, húmeda al tacto y manchada de humo, se abre fácilmente.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Un denso olor a roble podrido te llena la nariz. Desciendes cuidadosamente por unas escaleras que crujen bajo tus pies y que conducen a una bodega húmeda y pobremente iluminada. Ves a varios criados relajándose; están borrachos y ríen y se susurran cosas entre sí mientras disfrutan de una barrica de vino que han puesto sobre la mesa. Junto al barril hay un criado vestido de chaqué que hunde su cara entre los pechos de una rolliza camarera a la vez que bebe a lengüetazos el vino que esta derrama sobre su pecho. La mujer desliza la mano bajo su falda y tiembla de placer, tirando de un golpe un pequeño bolso envejecido que había sobre la mesa. Al fondo de la habitación hay dos sirvientes más holgazaneando junto a unas barricas de aspecto pesado y pasándose a golpe de besos el humo de un cigarrillo fino que se están fumando. Entre risa y risa señalan los cadáveres de ratones colocados a lo largo de la habitación en diferentes poses que simulan actos sexuales.</p>",
+      "objetos": [
+        "Una barrica de vino",
+        "Un pequeño bolso",
+        "Un cigarrillo",
+        "Ratones muertos en poses sexuales"
+      ],
+      "horrores": [
+        {
+          "nombre": "La barrica de vino",
+          "texto": "El vino que sale de la barrica es de un rojo intenso que invita a ser bebido. Notas un aroma a humo con toques a ciruela y vainilla que promete pasión y miedo. Das un paso hacia el barril y oyes un suave golpe procedente del interior. Cuando bebes sientes un intenso placer seguido al momento de náuseas y vómitos. Al mirar dentro del barril encuentras un enorme falo de madera flotando en el vino."
+        },
+        {
+          "nombre": "El pequeño bolso",
+          "texto": "En el interior del bolso encuentras el diario de una novia, donde se lamenta de su solitaria existencia en una oscura y vacía casa y relata el descubrimiento de sus deseos y apetitos sexuales. Su vía de escape fueron sus viajes a la bodega, donde podía explorar su cuerpo y usar el falo de madera que le regaló su hermana como regalo de despedida. La excitación que sentía en cada visita se tornó en miedo cuando se dio cuenta de los ojos que la espiaban desde la oscuridad… A medida que lees el diario, unas manos esqueléticas se ciernen sobre tu cuerpo, acariciando tus curvas. El cálido aliento de la novia te besa el cuello y el vino que gotea de sus dedos te mancha el vestido mientras te ruega que disfrutes de este momento con ella."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc17elcrem",
+    "name": "El Crematorio",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-crematorio.webp",
+    "system": {
+      "slug": "el-crematorio",
+      "orden": 17,
+      "ala": "oeste",
+      "amenaza": "maternidad",
+      "aspecto": "Abuso",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-crematorio.webp",
+      "descripcion": "<p>La pesada puerta del crematorio está caliente. Cuando giras el áspero tirador, notas una descarga de dolor que te atraviesa la mano.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>La habitación es pequeña, claustrofóbica y está iluminada por el brillante fuego que arde en el horno crematorio. En su interior se forman pequeñas nubes de humo que se retuercen, giran y se estiran elevándose hacia la chimenea. Justo delante de ti hay una camilla con unas sábanas sucias. Al fondo de la habitación, junto al horno, ves a un joven sentado en cuclillas frente a una pila de huesos. La ropa que lleva le está pequeña y el sudor le cae por su frente deformada. Su cara llena de marcas de viruela está contraída, el ojo izquierdo permanece oculto por una herida mal curada y la boca le apunta hacia abajo de forma antinatural. El chico abre y cierra con nerviosismo sus manos retorcidas y manchadas de hollín; en una aferra un pequeño cuchillo y en la otra una pequeña talla. «No debería estar aquí», te dice.</p>",
+      "objetos": [
+        "Un horno crematorio",
+        "Una camilla",
+        "Una pila de huesos",
+        "La talla del joven"
+      ],
+      "horrores": [
+        {
+          "nombre": "La camilla",
+          "texto": "La camilla, reconvertida en cama, está cubierta por una sábana sucia. Debajo de la almohada rellena de paja descubres un diario manchado de ceniza. En su interior se repiten las mismas palabras una y otra vez, primero con la letra de un niño pequeño y luego con la de un adulto: «Tenemos que complacer a mamá». La escritura se vuelve cada vez menos legible, hasta que las páginas acaban llenas de líneas y garabatos."
+        },
+        {
+          "nombre": "La talla del joven",
+          "texto": "Te acercas más y más, empujada por la curiosidad de ver lo que está tallando. El joven te pide con un susurro que por favor hables en voz baja, so pena de que ella se enfade. Sonríe nerviosamente y te enseña los huesos que ha tallado: criaturas de ensueño, únicas y maravillosas, minúsculos animales que expresan lo que su embotada mente ya no es capaz de verbalizar. Elige un exquisito caballo de color rosa con un reluciente cuerno blanco y te lo pone en la mano. «Para… usted», tartamudea. Luego suelta un grito de pavor, deja caer su cuchillo e intenta esconderse en el rincón más lejano de la habitación. Las llamas del horno resplandecen con fuerza. En la pila de huesos, la figura abotargada de una mujer se abre paso con sus garras y se dirige hacia ti, cinturón en mano, pero pasa de largo y se lanza hacia el chiquillo, gritándole que no haga ruido."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc18laenfe",
+    "name": "La Enfermería",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-enfermeria.webp",
+    "system": {
+      "slug": "la-enfermeria",
+      "orden": 18,
+      "ala": "oeste",
+      "amenaza": "cuerpo",
+      "aspecto": "Incapacidad",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-enfermeria.webp",
+      "descripcion": "<p>Las puertas batientes están cerradas por una cadena y un candado en forma de dos serpientes enroscadas en torno a una vara. Tu llave gira dentro de la cerradura, pero necesitas aplicar un poco de fuerza para lograr que se abra.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Una vieja silla de ruedas descansa en mitad de la polvorienta habitación. La enfermería se encuentra en la parte de atrás de la casa y consiste en un porche techado con una pared de cristales empañados de vaho. La niebla al otro lado es tan densa que la luna ilumina la sala con una luz fantasmal. Dos enfermeras caminan lentamente de un lado a otro, reponiendo las existencias en los armarios de medicinas, haciendo las camas y rellenando las lámparas de gas. Una va vestida de blanco y la otra de negro. A una le falta el ojo izquierdo y a la otra el derecho. Ambas dejan un olor a lejía a su paso y tienen el rostro marcado por la edad: en una todavía pueden verse restos de su antigua belleza, pero la otra da miedo. Tosen y jadean mientras cuidan de la habitación, como si no existiera nada más allá de sus paredes descoloridas.</p>",
+      "objetos": [
+        "Una silla de ruedas",
+        "Una neblina al otro lado de las ventanas",
+        "Un armario con medicinas",
+        "Camas"
+      ],
+      "horrores": [
+        {
+          "nombre": "La silla de ruedas",
+          "texto": "Las enfermeras se acercan con paso tranquilo y una sonrisa en la cara y te ayudan a sentarte en la silla de ruedas. La que viste de negro ajusta la silla mientras que la de blanco te adula y te dice lo mucho que te pareces a su antigua señora. «Debe de estar asustada, pero no se preocupe, cuidaremos de usted». Ves de reojo el destello de una enorme aguja que se dirige a tu pierna. Si las enfermeras te ponen la inyección, te sientes mareada y pierdes el control de tu vejiga. No sientes las piernas y necesitas la silla de ruedas para poder moverte."
+        },
+        {
+          "nombre": "La neblina al otro lado de las ventanas",
+          "texto": "La bruma al otro lado del sucio ventanal gira y se retuerce como si tuviera vida propia. Logras divisar dos oscuras figuras: una de pie, completamente quieta, y otra huyendo en una silla de ruedas. La primera levanta un brazo y oyes un disparo ahogado que atraviesa la niebla. La persona en la silla deja de moverse, pero las ruedas continúan girando hasta desaparecer de tu vista."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc19laperr",
+    "name": "La Perrera",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-perrera.webp",
+    "system": {
+      "slug": "la-perrera",
+      "orden": 19,
+      "ala": "oeste",
+      "amenaza": "sexualidad",
+      "aspecto": "Humillación",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-perrera.webp",
+      "descripcion": "<p>La diminuta llave corresponde a una pequeña y sencilla puerta encajada en otra puerta cuatro veces más grande. La madera tiene marcas de arañazos profundos y necesitas ponerte a cuatro patas para poder entrar.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Filas de jaulas se extienden por los laterales de la oscura habitación. Durante un segundo crees ver algo dentro de una de ellas, pero resulta ser un simple montón de ropa. La luz parpadeante de las lámparas de gas te engaña creando sombras y bestias donde solo hay polvo y desperdicios. Al fondo de la habitación hay una decrépita mesa de roble y una gran variedad de bozales y correas. La luz rebota sobre una correa, donde puede leerse la palabra Lady escrita con docenas de pequeños cristales rosas. A la izquierda de la mesa hay una puerta de algo más de medio metro de alto, igual que la de la entrada, aunque la trampilla chirría mientras se balancea bajo sus goznes.</p>",
+      "objetos": [
+        "Jaulas",
+        "Un montón de ropa",
+        "Un collar con el nombre de «Lady»",
+        "Una puerta para perros"
+      ],
+      "horrores": [
+        {
+          "nombre": "Las jaulas",
+          "texto": "La jaula tiene medio metro de alto y algo más de largo. Ves un candado colgando del cerrojo, pero la puerta está abierta de par en par. Cuando la Novia entra, la puerta se cierra a su espalda con un «clic». Un hombre con botas de cuero de caña alta entra en la habitación. Podría resultar guapo si no fuera por su torva mirada y la mueca de odio congelada que luce en la boca. Camina con arrogancia hasta el final de la habitación y se pone unos gruesos guantes de cuero mientras se presenta como el encargado de la perrera. Luego coge un collar de entrenamiento de la mesa y se dirige a tu jaula."
+        },
+        {
+          "nombre": "La puerta para perros",
+          "texto": "Te acercas a la trampilla para perros. Parece ser lo suficientemente grande para que puedas entrar y es posible que conduzca al exterior de la casa. Te arrastras por la puerta, pero tu falda se enrolla en tus muslos y te cuesta pasar. Un repentino olor a heces y orina te hace llorar. La caseta de perro en la que has entrado está llena a rebosar de excrementos, huesos y pelo. Detrás de ti oyes un jadeo y unos arañazos, como si un perro inexistente se hubiera escapado de su jaula. Notas algo pesado que se aplasta contra tus piernas, inmovilizándote."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc20elesta",
+    "name": "El Establo",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-establo.webp",
+    "system": {
+      "slug": "el-establo",
+      "orden": 20,
+      "ala": "oeste",
+      "amenaza": "religion",
+      "aspecto": "Instrucción",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-establo.webp",
+      "descripcion": "<p>Las enormes hojas dobles de la puerta son sencillas y están cerradas únicamente por un candado y una gruesa cadena de hierro. El viento sopla con fuerza cuando introduces la llave en la cerradura.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>El establo está desierto y no se oye ruido de bestia alguna. El brillo de las linternas tampoco revela ningún tipo de movimiento. Te internas en la habitación y compruebas que los compartimentos están tan vacíos como sospechabas. Sin embargo, la atmósfera todavía conserva olor a caballo, como si los espíritus de los incontables animales que pasaron aquí toda su vida se resistieran a irse. En un pequeño estante en mitad del establo ves una fusta de monta gruesa y enorme, con más tiras de cuero en su extremo de las que nunca hayas visto antes. A su lado hay un hierro de marcar con forma de llave con cabeza de esqueleto. En el compartimento del fondo encuentras una vieja silla de montar, un cinturón de castidad colocado encima y un alargado cráneo de caballo medio cubierto por la arena del suelo.</p>",
+      "objetos": [
+        "Una enorme fusta",
+        "Un hierro de marcar",
+        "Una vieja silla de montar y un cinturón de castidad",
+        "Un alargado cráneo de caballo"
+      ],
+      "horrores": [
+        {
+          "nombre": "La enorme fusta",
+          "texto": "Al acercarte más te das cuenta de que la fusta tiene numerosas espinas de metal de aspecto afilado engarzadas en el cuero. Si tocas una, te cortas con el metal. Son unas cuchillas muy afiladas que, en cuanto prueban tu sangre, quieren más. La fusta se alza en el aire y empieza a golpearte. Jurarías que cada vez que las tiras de cuero estallan contra tu espalda se puede oír la voz de una vieja gritando: «¡Contrólate!»."
+        },
+        {
+          "nombre": "La vieja silla de montar y el cinturón de castidad",
+          "texto": "Cuando examinas la silla te das cuenta de que está caliente. Parece que el cinturón de castidad está tapando una mancha oscura de gran tamaño. Una mujer de aspecto pálido aparece junto al cráneo del caballo. Está sangrando por todas partes y va vestida únicamente con una combinación hecha jirones. «¡Para, por favor!». La mujer levanta el brazo izquierdo, casi completamente cubierto de sangre, para protegerse la cara. «¡Lo confieso! No perdí mi virginidad por montar demasiado a caballo. Se la entregué a Marcus, el mozo del establo. Le di lo que más deseabas, ¡y ya nunca lo tendrás»."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc21elcuar",
+    "name": "El Cuarto de Costura",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-cuarto-de-costura.webp",
+    "system": {
+      "slug": "el-cuarto-de-costura",
+      "orden": 21,
+      "ala": "este",
+      "amenaza": "cuerpo",
+      "aspecto": "Patrones de belleza",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-cuarto-de-costura.webp",
+      "descripcion": "<p>La puerta, negra e increíblemente delgada, tiene un enorme tirador curvado hecho de oro, pero te cuesta un rato encontrar la pequeña y casi imperceptible bocallave.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>El cuarto de costura está caldeado por la luz de unas lámparas de aceite de diseño extravagante. Huele a cerrado y a tela vieja, aunque también hay un ligero aroma a suave perfume. El brillo de las lámparas hace pensar en costumbres viejas y olvidadas. La habitación está llena de gruesos rollos de paño, retales y trozos de tela a medio coser. En la pared cuelga una colección de tijeras de todas las formas y tamaños. Pegado a un rincón hay un maniquí marrón oscuro que viste un ajustado corsé del mismo color. En la esquina opuesta ves una máquina de coser a pedal. Está bañada en oro deslucido y tiene un trozo de tela atascado en su mecanismo.</p>",
+      "objetos": [
+        "Lámparas de aceite de diseño extravagante",
+        "Tijeras de todos los tamaños y formas",
+        "Un maniquí vestido con un ajustado corsé marrón oscuro",
+        "Una máquina de coser con un trozo de tela atascado en su mecanismo"
+      ],
+      "horrores": [
+        {
+          "nombre": "El maniquí vestido con un ajustado corsé marrón oscuro",
+          "texto": "Cuando te aproximas observas con sorpresa lo detallado que es el maniquí, así como los complejos dibujos de las costuras y lo muy ajustado que parece estar el corsé. Si tocas el maniquí, este empieza a gritar con una voz ronca. Si le respondes de cualquier forma, susurra: «No puedo… respirar». Si le aflojas el cordaje, el corsé cae al suelo y el maniquí te dice «Gracias», para luego añadir: «Lo siento». El corsé comienza a arrastrarse hacia ti, decidido a meterte en cintura, quieras o no."
+        },
+        {
+          "nombre": "La máquina de coser con un trozo de tela atascado en su mecanismo",
+          "texto": "La máquina de coser parece encontrarse en perfecto estado, bien engrasada y lista para usar. Apenas se ve, pero está decorada con unas flores doradas y las iniciales A. R. Si examinas el mecanismo, su pedal negro se pone en marcha y la máquina comienza a funcionar de nuevo, zurciendo con furia el resto de la tela y tirando después de ti para empezar a coserte la piel."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc22elestu",
+    "name": "El Estudio de Arte",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-estudio-de-arte.webp",
+    "system": {
+      "slug": "el-estudio-de-arte",
+      "orden": 22,
+      "ala": "este",
+      "amenaza": "cuerpo",
+      "aspecto": "Trastornos de alimentación",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-estudio-de-arte.webp",
+      "descripcion": "<p>La puerta de cristal, bellamente decorada, también hace las veces de espejo. Tu imagen deformada te presenta como una mujer pequeña e hinchada con la barriga colgando por encima de los muslos.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Te encuentras en un estudio de arte caótico y desordenado. Ves tubos de pintura al óleo abiertos y entremezclados con otros por estrenar y montones de pinceles baratos con los pelos apelmazados. Hay lienzos sin usar de todos los tamaños y formas, tirados por el suelo y las paredes y en bastidores grandes y pequeños. El aire apesta a aceite de linaza y aguarrás. La luz del sol apenas puede entrar por culpa de todo el material que atesta el cuarto, pero en el centro de la habitación ves un cuadro a medio terminar. Debajo de la pintura hay una enorme mancha roja que parece sangre y, junto a esta, una espátula manchada y una paleta de madera con algunos colores secos.</p>",
+      "objetos": [
+        "Tubos de óleo sin abrir y pinceles baratos",
+        "Un cuadro a medio terminar",
+        "Una enorme mancha roja",
+        "Una espátula manchada"
+      ],
+      "horrores": [
+        {
+          "nombre": "El cuadro a medio terminar",
+          "texto": "Tras inspeccionarlo con cuidado te das cuenta de que el cuadro parece ser el retrato incompleto de una joven. Sin embargo, alguien ha escrito encima las palabras «Vaca», «gorda» y «fea» en letras rojas y enormes, cubriendo la obra que hay debajo. Es difícil de asegurar, pero dirías que la mujer se parece mucho a ti. La pintura comienza a susurrar algo que no alcanzas a oír. Si te acercas, escuchas una voz que dice «Vaca, gorda, fea» una y otra vez, una y otra vez."
+        },
+        {
+          "nombre": "La espátula machada",
+          "texto": "La espátula desprende un olor acre y el mango brilla por la pátina del uso. La pala está desgastada y algo torcida y tiene una fila de pequeñas muescas que la atraviesan por la mitad. Si la tocas, comienza a mover tu brazo hacia tus labios. Sin que puedas evitarlo, abres la boca y la espátula se introduce en tu interior hasta tocar el fondo de tu garganta. Empiezas a vomitar de inmediato sobre la paleta de madera, insuflando nueva vida en la pintura reseca."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc23ellabo",
+    "name": "El Laboratorio",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-laboratorio.webp",
+    "system": {
+      "slug": "el-laboratorio",
+      "orden": 23,
+      "ala": "este",
+      "amenaza": "religion",
+      "aspecto": "Castigo",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-laboratorio.webp",
+      "descripcion": "<p>La puerta de roble, maltrecha y astillada, se estremece antes de que ni siquiera la toques. El pomo está frío al tacto y necesitas varios intentos antes de lograr que la llave abra con un clic.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>El laboratorio es una habitación cuadrada llena de trastos. El aire tiene un regusto metálico que te cala los dientes y hace que al respirar se forme una nube de vaho frente a tu cara. Las luces fluorescentes parpadean, arrojando de forma esporádica una cálida luz amarilla sobre las mesas de acero y las fuentes de cristal. Encima de la mesa que hay en mitad de la habitación ves una pila de sal junto a un quemador de aceite. Una de las esquinas de la sala está calcinada, como si alguien hubiera permitido que un fuego intenso ardiera sobre las desgastadas losas. Del techo cuelga un círculo de lingotes de cristal atados con hilo de pescar; el extremo de las barras brilla con colores extraños y grasientos. En el suelo se ven los restos de un pequeño animal: sus órganos reproductivos han sido estirados, clavados y etiquetados en un lenguaje desconocido.</p>",
+      "objetos": [
+        "Una montaña de sal",
+        "Una esquina calcinada",
+        "Una escultura móvil con barras de cristal",
+        "Un animal disecado"
+      ],
+      "horrores": [
+        {
+          "nombre": "La montaña de sal",
+          "texto": "La sal está cuidadosamente apilada en una montaña. Cuando te acercas, el quemador de aceite se enciende. Si arrojas unos granos sobre las llamas, arden al instante desprendiendo un azul sobrenatural. Al inhalar el humo sientes una fuerte sensación de virtud y rectitud. Cuando espiras, una voz distante susurra: «Hagamos al hombre a nuestra imagen; y que le estén sometidos los peces del mar y las aves del cielo, y todos los animales que se arrastran por el suelo»."
+        },
+        {
+          "nombre": "La esquina calcinada",
+          "texto": "El techo y paredes de la esquina están cubiertos por las marcas de un fuego. En el suelo hay una masa grasienta derretida que desprende un fuerte olor. Si te acercas al área calcinada, la grasa empieza a levantarse y acumularse hasta convertirse en el cuerpo quemado de una joven. La mujer araña las losas y te grita que no interfieras en su misión sagrada, mientras repite con insistencia que los animales tuvieron que morir porque necesitaba averiguar por qué ni ellos ni ella eran capaces de tener hijos. A continuación, ruega que no la vuelvan a quemar, explicando que si sus experimentos son un pecado, solo lo cometió para cumplir con su verdadera misión como mujer."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc24elcuar",
+    "name": "El Cuarto del Sótano",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-cuarto-del-sotano.webp",
+    "system": {
+      "slug": "el-cuarto-del-sotano",
+      "orden": 24,
+      "ala": "este",
+      "amenaza": "religion",
+      "aspecto": "Inframundo",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-cuarto-del-sotano.webp",
+      "descripcion": "<p>La delgada puerta está escondida bajo las escaleras, detrás de un mueble cubierto con una sábana polvorienta. Al abrirse revela unas escaleras de madera que huelen a moho y quemado.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>La pared del sótano secreto está cubierta por un florido papel de un blanco inmaculado, pero la iluminación es tosca. La habitación está inundada y el agua te alcanza hasta las pantorrillas. La chimenea de la planta de arriba llega hasta aquí y se abre en un enorme hogar. Junto a él hay un gigantesco oso disecado con ojos humanos. Ves varios objetos brillantes sumergidos, pero el agua está turbia y no eres capaz de discernirlos del todo. Pegado a la pared hay un viejo y sucio piano con las teclas deformes y combadas.</p>",
+      "objetos": [
+        "Un enorme hogar con chimenea",
+        "Un gigantesco oso disecado con ojos humanos",
+        "Varios objetos brillantes sumergidos en agua turbia",
+        "Un piano viejo y sucio de teclas deformes y combadas"
+      ],
+      "horrores": [
+        {
+          "nombre": "El enorme hogar con chimenea",
+          "texto": "El hogar parece estar muerto y frío, y sin embargo puedes distinguir un pálido resplandor procedente de su interior. Si miras por el tiro de la chimenea, el macilento rostro de una mujer con el pelo mojado te devuelve la mirada. Su expresión es tan débil y apagada que es difícil saber si lleva una máscara o no. Se mueve de forma antinatural, agarrándose a los ladrillos cubiertos de hollín. Si te retiras, alarga una mano blanca como la muerte y luego la otra, y te sigue hasta que su pelo roza el agua. Te mira cabeza abajo desde el interior de la chimenea y susurra: «Por favor, déjame salir. Por favor. No se lo contaré a nadie, lo prometo». Si la ayudas a salir, se hace con el control de tu cuerpo e intenta ahogarse de nuevo para escapar de los horrores sobrenaturales que ha invocado."
+        },
+        {
+          "nombre": "El gigantesco oso disecado con ojos humanos",
+          "texto": "El oso se alza hasta el techo con las fauces abiertas en un rugido feroz y silencioso y las zarpas sacadas, listar para pelear. Si te colocas en su ángulo de visión, el oso recobra la vida y te ataca, desesperado por obtener de ti las partes que necesita para completar su transformación de bestia a persona."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc25elaula",
+    "name": "El Aula",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-aula.webp",
+    "system": {
+      "slug": "el-aula",
+      "orden": 25,
+      "ala": "este",
+      "amenaza": "maternidad",
+      "aspecto": "Abuso",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-aula.webp",
+      "descripcion": "<p>La puerta de madera está desgastada por el uso y tiene una pequeña ventana de cristal traslúcido. En mitad del vidrio hay un nombre toscamente grabado: «Srta. Tatro». El tirador es pequeño y deslucido. Cuando lo tocas sientes un estremecimiento.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Te encuentras en un aula abandonada. El aire huele a tiza y la luz anaranjada del crepúsculo baña el contenido de la habitación: media docena de pupitres, una pizarra y la mesa de la maestra. Las tablas de madera del suelo crujen y se quejan a cada paso que das. Alguien borró la pizarra a toda prisa, pero puedes distinguir el final de una columna de frases escritas con letra temblorosa; todas acaban con las mismas palabras: «ser buena». En la pizarra hay un dibujo de una mujer vieja de rostro severo. Encima de la mesa de la maestra solo hay una pequeña maceta con una planta seca. Los pupitres de la clase parecen vacíos a excepción de uno de la fila delantera, de donde sale un ruido sofocado.</p>",
+      "objetos": [
+        "Una pizarra borrada a toda prisa",
+        "El dibujo de una mujer vieja de rostro severo",
+        "Una planta",
+        "Un pupitre"
+      ],
+      "horrores": [
+        {
+          "nombre": "La planta",
+          "texto": "La planta está decaída y marchita. El tallo y los pétalos comparten el mismo color grisáceo. Si la tocas, se revigoriza y revela una hilera de colmillos finos y afilados que se cierran sobre tu mano antes de que puedas hacer nada. A medida que se bebe tu sangre, la planta se oscurece y adquiere un tono verde plateado. Por sus ramas brotan nuevas flores de un rojo tenebroso."
+        },
+        {
+          "nombre": "El pupitre",
+          "texto": "La capa de polvo que hay sobre la tapa del pupitre parece menos gruesa que la del resto, por lo que dirías que alguien lo usó más recientemente. Si tocas su superficie, el pupitre da un salto y el sonido sofocado se intensifica. Si lo abres, descubres la cabeza de una vieja que comienza a gritar al instante, una y otra vez: «¡Tienes que ser buena! ¡Tienes que ser buena! ¡Tienes que ser buena!». Sus gritos son tan fuertes que te duelen los oídos y la cabeza. Si intentas cerrarlo de nuevo, la cabeza se mueve para interponerse entre la tapa y la mesa mientras continúa gritando y ordenándote que seas buena."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc26elcuar",
+    "name": "El Cuarto del Bebé",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-cuarto-del-bebe.webp",
+    "system": {
+      "slug": "el-cuarto-del-bebe",
+      "orden": 26,
+      "ala": "este",
+      "amenaza": "cuerpo",
+      "aspecto": "Género",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-cuarto-del-bebe.webp",
+      "descripcion": "<p>Estás frente a una puerta lisa dividida en dos secciones. La parte inferior se abre con el más leve esfuerzo, pero la superior está bloqueada, por lo que tienes que gatear para poder entrar.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Te encuentras en el polvoriento cuarto de un bebé, en el ático de la mansión. La luz del atardecer se cuela por el ojo de buey que preside la habitación. El aire está recargado, como si nadie hubiera entrado en muchos años. Hay ositos de peluche apolillados por toda la habitación: en las estanterías, sobre la pequeña camita, en el ceniciento suelo de madera… Encima de la cama sin hacer hay varios conjuntos de pijamas, azules y rosas. Al lado hay una caja de juguetes con un soldadito de plomo medio desnudo sobre la tapa. Notas algo que se mueve escabulléndose por las sombras, huyendo de la luz.</p>",
+      "objetos": [
+        "Osos de peluche",
+        "Pijamas azules y rosas",
+        "Un soldadito de plomo medio desnudo sobre una caja de juguetes",
+        "Algo oculto en las sombras"
+      ],
+      "horrores": [
+        {
+          "nombre": "Un soldadito de plomo medio desnudo sobre una caja de juguetes",
+          "texto": "La mitad desnuda del soldadito pertenece a una muñeca, pero ambas partes han sido unidas de tal manera que parecen un solo juguete. En el interior de la caja encuentras un soldado con un vestido. Bajo la falda alguien ha hecho un agujero donde deberían estar los genitales. Cuando coges el muñeco sientes un torbellino de sangre caliente que desciende por tus fríos muslos."
+        },
+        {
+          "nombre": "Algo oculto en las sombras",
+          "texto": "El sol está a punto de ponerse y no hay ninguna otra fuente de luz en la habitación, pero la penumbra te permite ver criaturas hechas a retales, como un felino con un brazo humano y cabeza de caballo, por mencionar alguno. Sin embargo, el líder del grupo es una criatura casi completamente humana, pero con el lado derecho de hombre y el izquierdo de mujer. «¡Mírate el cuerpo! ¡Está todo mal! No te preocupes, te arreglaremos», dice mientras se dirige hacia ti con unas tijeras manchadas de rojo."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc27labibl",
+    "name": "La Biblioteca",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-biblioteca.webp",
+    "system": {
+      "slug": "la-biblioteca",
+      "orden": 27,
+      "ala": "este",
+      "amenaza": "cuerpo",
+      "aspecto": "Género",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-biblioteca.webp",
+      "descripcion": "<p>El rojo intenso de las puertas de madera reluce bajo la luz. La espiral tallada sobre la superficie te recuerda a la zona donde la espalda se encuentra con las caderas de una mujer. El suave tirador de palisandro besa tus dedos cuando introduces la llave por el ojo de la cerradura.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>El interior huele a almendra, vainilla y almizcle, con un toque a humo. Estás en el interior de una enorme biblioteca con estantes que llegan hasta el elevado techo. Una escalera de latón guiada por raíles permite alcanzar hasta el último rincón; su superficie brilla como si estuviera recién pulida. Ves un rincón de lectura con un candelabro de brazos rotatorios, un sofá cama de color azul, un enorme abanico de mano hecho de plumas y una mesa donde hay una urna de cristal que cubre un libro colocado sobre un atril.</p>",
+      "objetos": [
+        "Una escalera de latón",
+        "Un sofá cama",
+        "Un abanico hecho de plumas",
+        "Un libro dentro de una urna de cristal"
+      ],
+      "horrores": [
+        {
+          "nombre": "El abanico hecho de plumas",
+          "texto": "El abanico está hecho por dos capas de plumas. Las más grandes son largas y rígidas, del color del vino; las más cortas son negras, suaves y sinuosas. Si usas el abanico, escuchas un susurro cada vez que lo agitas: «No eres lo suficientemente hermosa… No mereces tener cosas bonitas… Fíjate lo sucias que tienes las uñas…». Las uñas de la Novia comienzan a desprenderse de sus dedos y se caen al suelo."
+        },
+        {
+          "nombre": "El libro dentro de la urna de cristal",
+          "texto": "Las páginas del libro son de cuero negro con extraños grabados. El hilo usado para coser los pliegos al lomo es oscuro y áspero. Al tocar el libro descubres que las hojas, obscenamente suaves, están hechas de pieles de mujer alisadas, curtidas y cosidas entre sí. Las páginas empiezan a llenarse de letras sangrientas: los pensamientos de una mujer más preocupada por su apariencia que por los sentimientos de su marido y su creciente obsesión con convertirse en una mujer perfecta. La antigua novia aparece de repente, sentada en los peldaños de la escalera. Te reprende por todos tus defectos y se abalanza sobre ti con el propósito de arrancarte la piel para crear un nuevo libro."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc28elobse",
+    "name": "El Observatorio",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-observatorio.webp",
+    "system": {
+      "slug": "el-observatorio",
+      "orden": 28,
+      "ala": "este",
+      "amenaza": "religion",
+      "aspecto": "Rituales",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-observatorio.webp",
+      "descripcion": "<p>La imponente puerta de piedra tiene un tirador de hierro con forma de serpiente engullendo su propia cola. Necesitas empujar con toda tu fuerza para abrirla lo suficiente como para pasar.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Te encuentras en un antiguo observatorio con techo de cristal. Frente a ti hay una escalera de caracol hecha de la misma piedra que la puerta. Cuando llegas a la cúpula del observatorio ves que su estructura se ha visto reducida a una mera sombra de su antigua gloria. En el centro de la habitación hay un telescopio oxidado apuntando a las estrellas a través de uno de los paneles abiertos del techo. También hay una mesa alargada con diferentes instrumentos astronómicos, como un astrolabio de bronce o una carta estelar llena de anotaciones. En la pared hay una estantería llena de cuadernos de notas.</p>",
+      "objetos": [
+        "Un telescopio oxidado",
+        "Un astrolabio de bronce",
+        "Una carta estelar llena de anotaciones",
+        "Una estantería llena de cuadernos de notas"
+      ],
+      "horrores": [
+        {
+          "nombre": "El telescopio oxidado",
+          "texto": "El telescopio tiene varias abolladuras y hace mucho que nadie le limpia las lentes. Está claro que ha visto mejores días. Si miras por él no logras ver nada. Si intentas ajustarlo o moverlo, recupera su posición y emite un rayo de luz que te quema los ojos. Cuando recuperas la visión, descubres que tu retina ha quedado marcada con un símbolo arcano que se niega a desaparecer."
+        },
+        {
+          "nombre": "La carta estelar llena de anotaciones",
+          "texto": "Cuando estudias detenidamente la carta te das cuenta de que todas las notas están escritas con la misma letra de estilo apelmazado. Son las notas de una antigua novia con un intenso interés por la astronomía. Una de las mas largas dice: «No quiere que siga trabajando. Se queja de que no soy una “buena esposa” y me ha amenazado con quitarme mis preciados artilugios. Tengo que escapar de él, ¿pero cómo? No puedo irme sin mis investigaciones. Esta noche. Esta noche invocaré a los Poderes Antiguos en mi ayuda. Sé que responderán, pero querrán algo a cambio. Un alma. Creo que les daré la tuya». En ese momento sientes un fuerte viento procedente de la carta. Un portal se abre en el techo y unos tentáculos hechos de oscuridad se ciernen sobre ti."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc29eltall",
+    "name": "El Taller de Mecánica",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-taller-de-mecanica.webp",
+    "system": {
+      "slug": "el-taller-de-mecanica",
+      "orden": 29,
+      "ala": "este",
+      "amenaza": "maternidad",
+      "aspecto": "Familia",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-taller-de-mecanica.webp",
+      "descripcion": "<p>La doble puerta de hierro está hecha de engranajes y ruedas interconectadas. Al girar la llave el pasillo se llena con una orquesta de sonidos metálicos y las puertas se abren hacia dentro por sí solas.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>El lugar es un taller de mecánica abandonado, sin más puertas ni ventanas. Toda la iluminación proviene de un magnífico sistema de tuberías silbantes y mecanismos estridentes. El lugar apesta a encierro y abandono. Tus pasos son los primeros en años que perturban la gruesa capa de polvo que cubre el suelo. Las mesas a ambos lados de la sala están cubiertas por los instrumentos y artilugios más raros que jamás hayas visto. Te fijas en lo que parece ser un niño hecho de porcelana y mecanismos de relojería. En otra mesa hay varios frascos sucios llenos de extraños líquidos de insólito nombre y color. Sobre otra hay esparcidas varias hojas de papel escritas con una letra indescifrable, junto a una pluma con la punta llena de tinta reseca.</p>",
+      "objetos": [
+        "Un niño hecho de porcelana y mecanismos de relojería",
+        "Frascos sucios llenos de extraños líquidos",
+        "Varias hojas de papel",
+        "Una pluma con la punta llena de tinta reseca"
+      ],
+      "horrores": [
+        {
+          "nombre": "El niño hecho de porcelana y mecanismos de relojería",
+          "texto": "La creación tiene un parecido increíble con un niño humano de verdad. Tan pronto como lo acaricias, abre sus ojos y dice con voz mecánica: «¿Mami?», al tiempo que alarga las manos hacia tus pechos. Si escapas de su presa, el niño llama a sus «amigos»: homúnculos repudiados y creaciones mecánicas inacabadas pero dotadas de vida."
+        },
+        {
+          "nombre": "Los frascos sucios llenos de extraños líquidos",
+          "texto": "Uno de los recipientes parece menos cubierto de polvo que los demás. Si lo abres, una antigua novia se materializa y te ordena que la dejes en paz con sus experimentos y que le devuelvas su frasco inmediatamente. Si no lo haces, intenta arrebatártelo a la fuerza. Si se lo devuelves, añade: «Me obligó a beberme mi creación, pero antes me dijo que era “una niña mala”. Lo único que yo quería era mi propio bebé…». El recipiente contiene un potente ácido que empieza a quemarte la piel a gran velocidad."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc30elinve",
+    "name": "El Invernadero",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-invernadero.webp",
+    "system": {
+      "slug": "el-invernadero",
+      "orden": 30,
+      "ala": "este",
+      "amenaza": "sexualidad",
+      "aspecto": "Perversión",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-invernadero.webp",
+      "descripcion": "<p>Un marco de hiedra oscura rodea dos puertas de cristal que crujen cuando giras la alargada y elegante manija y empujas hacia el interior.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Te encuentras en el interior de un viejo invernadero. Los rayos de luz del ocaso tiñen de esmeralda el húmedo aire. El lugar está en calma, pero puedes escuchar el rumor de las hojas y ramas chocando contra los cristales empañados del lugar. Tus pequeños taconcitos golpean delicadamente la plataforma de madera de la entrada; la zona está llena de pequeños árboles plantados en tiestos, pero consigues deslizarte hasta unas escaleras que bajan hasta el suelo de tierra blanda y fértil. Hay dos largas mesas de madera que contienen cientos de pequeñas macetas, aunque el olor a podrido que inunda tus sentidos te obliga a arrugar la nariz. Justo al otro lado de las mesas hay un cobertizo de metal oxidado. Enfrente ves un banco de aspecto frágil situado encima de una zona de tierra de color más oscuro.</p>",
+      "objetos": [
+        "Pequeños árboles plantados en tiestos",
+        "Macetas que huelen a podrido",
+        "Un cobertizo de metal oxidado",
+        "Un banco encima de una zona de tierra de color más oscuro"
+      ],
+      "horrores": [
+        {
+          "nombre": "Las macetas que huelen a podrido",
+          "texto": "El nauseabundo olor proviene de una de las pequeñas macetas. Cuando hurgas en la superficie aparece la pequeña mano de un feto que se agarra a tus dedos con desesperación. Si buscas en el cobertizo, encuentras cubos de tierra con más fetos llorando y retorciéndose, criaturas abandonadas que necesitan de una madre."
+        },
+        {
+          "nombre": "El banco encima de una zona de tierra de color más oscuro",
+          "texto": "Alguien ha tallado en el banco las iniciales «A+L» dentro de un corazón. Enterradas bajo este hay dos mujeres abrazadas. Una va vestida como una criada, mientras que la otra lleva un anillo igual que el tuyo. Si sigues curioseando, se alzan de la tumba abrazadas entre sí. Están unidas por las muñecas, como si llevaran esposas. La sirvienta permanece callada mientras su pareja te habla de sus anhelos románticos. La criada, deseando que te unas a ellas, abre los labios, se desencaja la mandíbula y empieza a vomitar una montaña infinita de tierra. A continuación se echa encima de ti y empieza a besarte y a llenarte la boca y la nariz de tierra mientras su amante observa divertida."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc31lacapi",
+    "name": "La Capilla",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-capilla.webp",
+    "system": {
+      "slug": "la-capilla",
+      "orden": 31,
+      "ala": "sur",
+      "amenaza": "religion",
+      "aspecto": "Instrucción",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-capilla.webp",
+      "descripcion": "<p>En la puerta de metal lucen dos vidrieras que muestran a Santa Bárbara con un hacha enterrada en el cuello, decapitada a manos de su padre. La condensación acumulada en el cristal cubre toda la superficie y cuando agarras el pomo tu mano se embadurna de óxido.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Un frío glacial se cuela a través de la vidriera abierta al fondo de la capilla. Tres monjas de hábitos negros rezan en silencio, arrodilladas entre los bancos situados a lo largo del anodino templo. La luz de las velas titila en los tres candelabros que iluminan débilmente un altar cubierto por una sencilla tela dorada. Encima de cada asiento se ha colocado cuidadosamente un libro de aspecto austero forrado en cuero negro. Los libros no llevan ninguna cruz ni signo sagrado; la única marca que llevan es un grabado con el símbolo heráldico de tu marido. Un solitario rosario cuelga del reclinatorio más cercano, centelleando bajo la luz de las velas.</p>",
+      "objetos": [
+        "Unas vidrieras policromadas",
+        "Un altar",
+        "Unos libros de cuero grabados con un monograma",
+        "Un rosario"
+      ],
+      "horrores": [
+        {
+          "nombre": "El altar",
+          "texto": "Cuando te acercas al altar ves un sencillo cáliz encima de una tela dorada. Junto a este hay una fila de viales y unas hostias amarillentas. Una de las monjas se ofrece a oficiar el sacramento. Cuando te arrodillas frente a ella, te inclina la cabeza y abres los labios de forma instintiva, pero ella aprovecha para abrir uno de los viales y verter un viscoso líquido blanco en tu boca. Un sabor rancio a frutos secos te inunda el paladar y se abre camino por tu garganta. Eres incapaz de tolerar más el sabor a esperma y empiezas a tener arcadas. La monja se sobresalta y te da una bofetada con todas sus fuerzas."
+        },
+        {
+          "nombre": "Los libros de cuero grabados con un monograma",
+          "texto": "Pasas con cuidado las páginas de uno de los libros mientras tus ojos recorren el texto sagrado: hojas y hojas sobre el deber de una mujer hacia su marido y la sociedad. Cada palabra es un peso sobre tus hombros, cada página un ideal imposible de alcanzar. Solo el Señor puede salvarte. Caes de rodillas, aprietas las manos hasta clavarte las uñas y rezas. Un relámpago de dolor insoportable atraviesa tu espalda, seguido de otro y otro. Las monjas cantan pasajes del libro mientras una antigua novia te cura tu ineptitud a latigazos."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc32elaseo",
+    "name": "El Aseo de Señoras",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-aseo-de-senoras.webp",
+    "system": {
+      "slug": "el-aseo-de-senoras",
+      "orden": 32,
+      "ala": "sur",
+      "amenaza": "sexualidad",
+      "aspecto": "Aborto",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-aseo-de-senoras.webp",
+      "descripcion": "<p>La puerta es de color turquesa con filigranas doradas de porcelana blanca. La superficie del delicado y reluciente tirador de latón está impoluta; al menos, hasta que lo giras bajo tu mano para abrir la puerta.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Un placentero aroma a lavanda flota hacia ti desde un jarrón de flores secas. Te encuentras en un aseo elegantemente amueblado con una mesa de madera oscura, un lavabo de marfil, un espejo gigante y un retrete situado detrás de un pequeño biombo pintado con un paisaje exótico y un gran guerrero derrotando a una bestia. Ves unas toallas de color jade con las iniciales bordadas de tu esposo y de alguien más que no conoces. El reflejo del espejo muestra un mueble vitrina pegado a una pared verde mar con lilas y azucenas pintadas. Dos colibrís, uno con sombrero de copa y el otro con un medallón, se inclinan en una reverencia, invitándose a bailar.</p>",
+      "objetos": [
+        "Un retrete",
+        "Un biombo",
+        "Un lavabo de marfil",
+        "Un juego de toallas bordadas con iniciales"
+      ],
+      "horrores": [
+        {
+          "nombre": "El retrete",
+          "texto": "El retrete está hecho de porcelana increíblemente blanca. Por un dulce instante suspiras agradecida por haber encontrado un lugar limpio y seguro. Recuperas la compostura, pero al volver a tu cuerpo notas un dolor en la vejiga: ¿hace cuánto que no vas al servicio? Tras aliviarte, miras en el inodoro y ves que la taza está cubierta de sangre. Un pequeño cuerpo flota sin vida en el agua. Tratas de salir corriendo, pero en ese momento aparece la cabeza de una mujer empapada de sangre que se arrastra fuera del retrete mientras grita de agonía."
+        },
+        {
+          "nombre": "El lavabo de marfil",
+          "texto": "Al fijar la mirada en el espejo que hay sobre el lavabo ves el reflejo de otra persona. Es una mujer hermosa, de piel morena y pechos generosos entre los que descansa un medallón. Ves que tiene lágrimas en las mejillas y una enorme barriga. La mujer te observa mientras se lava obsesivamente las manos una y otra vez, como para distraerse de su tristeza. Si la Novia se lava las manos con el jabón, empieza a sentir unas fuertes náuseas. La sensación desaparece tras un rato, hasta la próxima vez que vuelva a lavarse las manos."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc33elbano",
+    "name": "El Baño",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-bano.webp",
+    "system": {
+      "slug": "el-bano",
+      "orden": 33,
+      "ala": "sur",
+      "amenaza": "cuerpo",
+      "aspecto": "Patrones de belleza",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-bano.webp",
+      "descripcion": "<p>La puerta es redonda por la parte superior y está rodeada por un marco con motivos oscuros. Dos pequeños anillos hacen las veces de tirador. Al tirar hacia ti, la puerta se abre en dos.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>El interior del baño está inundado de un intenso olor a aceites perfumados. La atmósfera es tórrida y opresiva. El vapor cubre las losas del suelo, decoradas al estilo arabesco con flores aguamarinas, leones con melenas como el azafrán y simurgs de color borgoña. El sumidero es de acero forjado imitando una frondosa línea de flores y hojas; de su interior sale un suave gemido provocado por el calor de sus tuberías. Encima de un decadente sofá situado al fondo de la habitación hay un arco formado por dos esculturas de dos leones de granito enfrentados entre sí, con el vapor jugando entre sus garras. En el centro del baño hay una enorme piscina de piedra con el borde tallado con caballos de aspecto gallardo que huyen de una inundación. Una mujer desnuda y musculosa mete la mano en la piscina para comprobar su temperatura. Su negro vello púbico reluce por la humedad mientras camina hacia una mesa abarrotada de aceites de baño multicolor.</p>",
+      "objetos": [
+        "Un sumidero cubierto de flores",
+        "Un arco de leones de granito",
+        "Una piscina de agua caliente",
+        "Aceites de baño"
+      ],
+      "horrores": [
+        {
+          "nombre": "El sumidero cubierto de flores",
+          "texto": "Tus dedos caben justo por las rendijas del hermoso sumidero. Los alargas todo lo que puedes hasta que notas una masa blanda y mojada. Tiras de lo que quiera que sea y te das cuenta de que es una maraña de pelo oscuro mezclada con un trozo de piel."
+        },
+        {
+          "nombre": "Los aceites de baño",
+          "texto": "Te desnudas y te sientas junto a la piscina. La mujer coge una esponja, se acerca y empieza a limpiar tu cuerpo mientras te abraza. Sus movimientos son bruscos. Empieza por restregarte los brazos con aceites y enjuagártelos con agua. Luego coge la esponja y empieza a frotarte la piel con fuerza. Ves sorprendida cómo caen al suelo capa tras capa de piel muerta. Con cada nueva tira de pellejo te das cuenta de la suciedad y la inmundicia que has traído a la casa. La mujer continúa por tu barriga, las piernas y la vagina. Cuando llega a tu cabello empieza a frotar con más energía y ves mechones de tu cabello cayendo al desagüe hasta atascarlo, pero sus manos no se detienen."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc34eldorm",
+    "name": "El Dormitorio Principal",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-dormitorio-principal.webp",
+    "system": {
+      "slug": "el-dormitorio-principal",
+      "orden": 34,
+      "ala": "sur",
+      "amenaza": "sexualidad",
+      "aspecto": "Violencia sexual",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-dormitorio-principal.webp",
+      "descripcion": "<p>Las puertas dobles son de madera de secuoya e incrustaciones de rubíes relucientes formando una granada partida por la mitad. Los picaportes de hierro negro están cubiertos de espinas que amenazan con atravesarte la piel.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>El enorme dormitorio alberga una cama ancha y baja, cubierta de pieles de zorro y sábanas de seda roja. Del techo cuelgan unas cortinas transparentes de color carmesí que rodean el lecho. A su lado hay un espejo y un tocador del mismo color, y no muy lejos, una mesita de secuoya con una fuente de frutas. La habitación, forrada con un papel marfil con dibujos de granos de trigo, está iluminada por unas lámparas de gas con forma de antorcha. En una de las esquinas hay un esqueleto de ciervo unido con alambres de oro; parece como si estuviera pastando.</p>",
+      "objetos": [
+        "Una cama cubierta de pieles de zorro y seda roja",
+        "Un tocador rojo con un espejo",
+        "Una fuente de fruta",
+        "Un esqueleto de un ciervo"
+      ],
+      "horrores": [
+        {
+          "nombre": "La fuente de fruta",
+          "texto": "La pálida piel de las granadas se abre fácilmente bajo tus dedos, revelando su vulnerable y luminoso interior. Su áspero y afrutado aroma te hace la boca agua. Mientras te atiborras de fruta oyes a una mujer que llora y ruega: «¡Para… por favor, eso no… por favor… no… no… no!». No puedes parar de comer fruta, empiezas a romper las granadas con violencia y a llenarte la boca de granos. Al final te tiras al suelo para lamer las últimas gotas de zumo, con la boca y las manos manchadas de rojo. Solo cuando te pones de pie te das cuenta de que por fin terminó el llanto."
+        },
+        {
+          "nombre": "El esqueleto de un ciervo",
+          "texto": "Los huesos blanqueados del esqueleto del ciervo están unidos por trozos de alambre que atraviesan sus articulaciones. Notas un fuerte olor a amapolas. De repente, la osamenta se gira y cae al suelo, revelando una joven de pelo blanco y ojos oscuros que se encoge sin fuerzas. Su piel está sembrada de moratones alrededor de las muñecas y muslos, y su aliento apesta a opio. La mujer deja de retorcerse y su rostro surcado de lágrimas se queda sin vida, pero su cuerpo continúa moviéndose como si un ser invisible la estuviera atacando. Finalmente su cuerpo para de moverse y la mujer exhala una nube teñida de rosa antes de desvanecerse entre los huesos tirados en el suelo."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc35lasala",
+    "name": "La Sala de Meditación",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-sala-de-meditacion.webp",
+    "system": {
+      "slug": "la-sala-de-meditacion",
+      "orden": 35,
+      "ala": "sur",
+      "amenaza": "sexualidad",
+      "aspecto": "Perversión",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-sala-de-meditacion.webp",
+      "descripcion": "<p>La puerta corredera está hecha de vidrio y madera de aspecto delicado. El orificio de la cerradura es más ancho de lo normal y la llave es un tubo áspero de madera pálida.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Las paredes de la sala de meditación están decoradas con diferentes deidades femeninas. El aire es fresco y el interior está bien iluminado por muchas velas de diferentes formas y tamaños. Hay varios cojines sobre el suelo de madera de canelo y un altar con varias estatuillas. La escultura principal representa a una mujer montada sobre un caballo formado por mujeres dándose placer entre ellas. Ves una mesa pequeña de patas cortas con un jarrón lleno de un líquido marrón oscuro. En el suelo junto a esta hay una espada corta con vaina que te llama la atención.</p>",
+      "objetos": [
+        "Un altar con estatuillas",
+        "Una escultura de una mujer montada a caballo",
+        "Un jarrón lleno de un líquido marrón oscuro",
+        "Una espada corta con vaina"
+      ],
+      "horrores": [
+        {
+          "nombre": "El jarrón lleno de un líquido marrón oscuro",
+          "texto": "El líquido huele como una especie de té fuerte. Si bebes del jarrón notas una sensación de cosquilleo que te recorre el cuerpo. La habitación empieza a girar a tu alrededor y las velas danzan al son de una música que segundos antes no podías oír. Caes al suelo, pero los cojines amortiguan el golpe. Estás a punto de desmayarte cuando ves una forma fantasmal de pie junto a ti."
+        },
+        {
+          "nombre": "La espada corta con vaina",
+          "texto": "La funda de la espada está decorada con piedras brillantes de muchos colores y con dibujos de mujeres practicando el sexo con hombres y mujeres. Si tocas el filo de la espada descubres que en realidad es un falo de metal diseñado para dar placer. Con independencia de cómo reacciones, sientes la necesidad de probarlo. Tan pronto como el frío metal te penetra, notas cómo se abre y derrama una gran cantidad de líquido espeso en tu útero. La sustancia está fría y un calambre hace que te retuerzas por dentro. El dolor es cada vez más fuerte y notas algo ceder, como si tus órganos empezaran a soltarse y a escurrirse fuera de tu cuerpo."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc36elbalc",
+    "name": "El Balcón de los Pájaros",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-balcon-de-los-pajaros.webp",
+    "system": {
+      "slug": "el-balcon-de-los-pajaros",
+      "orden": 36,
+      "ala": "sur",
+      "amenaza": "religion",
+      "aspecto": "Posesión",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-balcon-de-los-pajaros.webp",
+      "descripcion": "<p>La puerta es de cristal traslúcido decorado con cientos de pájaros dorados. La manija está bañada en oro y tiene un tacto grasiento que te provoca un escalofrío en la espalda.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>El aire fresco del cielo nocturno te recibe cuando sales a un amplio balcón de marfil que se asoma a un patio interior. Delante de ti hay un muro de diminutas plumas lechosas atadas a miles de hilos blancos que penden del techo. Pegada a una pared hay una mesa de roble con un marco hecho con ramas retorcidas; el marco no encaja con la perfección del resto del lugar y está rodeado por las esquirlas del espejo que solía ceñir. Ves cientos de jaulas colgantes, con una paloma blanca en el interior de cada una. Los pájaros están tumbados de espaldas, con la mirada absorta en más trozos de espejo. El suelo está cubierto de esquirlas plateadas y cráneos de pájaros; el viento sopla a través de sus cuencas vacías con un aullido grave y apesadumbrado.</p>",
+      "objetos": [
+        "Un marco hecho de ramas retorcidas",
+        "Unas palomas",
+        "Esquirlas plateadas",
+        "Colgantes de plumas y cráneos de pájaros"
+      ],
+      "horrores": [
+        {
+          "nombre": "El marco hecho de ramas retorcidas",
+          "texto": "Los pocos trozos de cristal que quedan en el marco están manchados con gotas de sangre seca. Sientes algo que te empuja con fuerza la cabeza y durante un segundo te asalta la visión de una mujer aterrorizada. Logras frenarte justo antes de estrellarte contra el marco vacío."
+        },
+        {
+          "nombre": "Las palomas",
+          "texto": "Una paloma yace inerte en su jaula. Tu mano se mueve para abrirla cuando sientes a alguien que se apodera de tu cuerpo. Cuando tocas al pájaro, notas cómo su corazón empieza a latir y te da un picotazo en la palma de la mano. Agarras a la paloma, pero le partes una de las alas al hacerlo. Las demás palomas comienzan a piar escandalosamente y a agitarse en sus jaulas, rodeándote con una cacofonía de miedo. El pájaro trata de liberarse, pero está indefenso. Lo colocas sobre la mesa, empuñas una ramita afilada y empiezas a balancearla sobre el ojo de la paloma. Una rabia ciega y profunda te hierve en el estómago y te pide que aniquiles a la inocente criatura. Sientes la presencia de otra persona que guía tu mano y sabes que no parará hasta acabar con todos los pájaros."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc37elaseo",
+    "name": "El Aseo",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-aseo.webp",
+    "system": {
+      "slug": "el-aseo",
+      "orden": 37,
+      "ala": "sur",
+      "amenaza": "religion",
+      "aspecto": "Castigo",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-aseo.webp",
+      "descripcion": "<p>Aunque la pintura de la puerta está agrietada y deslucida, aún puede verse que era de color blanco. Un pomo herrumbroso y una cerradura en mal estado te bloquean el paso.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Un repulsivo olor te golpea al entrar al aseo. Lo único que te impide vomitar es el miedo a que el hedor penetre en tu cuerpo a través de la boca. El baño y el bidé están sucios y abandonados. La única luz procede de una bombilla de gas, pero parpadea y amenaza con apagarse en cualquier momento. Frente a ti hay un lavabo lleno de un líquido oscuro y un espejo roto al que solo le quedan unos pocos fragmentos, pero aún puedes ver reflejada ahí tu mueca de asco. A tu derecha hay una toalla limpia que parece totalmente fuera de lugar, quizás tanto como el libro que hay sobre el retrete decorado con flores.</p>",
+      "objetos": [
+        "Un espejo roto",
+        "Un lavamanos lleno de un líquido oscuro",
+        "Una toalla de mano limpia",
+        "Un libro"
+      ],
+      "horrores": [
+        {
+          "nombre": "La toalla de mano limpia",
+          "texto": "La toalla es de una fibra gruesa y lujosa. Parece pesada y capaz de absorber mucho más líquido de lo normal. Si la tocas, empieza a gotear una sustancia roja. Unos instantes después las gotas se convierten en un chorro y antes de que te des cuenta el espeso líquido carmesí cubre el suelo del aseo. El nivel sube hasta empapar el dobladillo de tu falda y continúa reptando por tu pierna…"
+        },
+        {
+          "nombre": "El libro",
+          "texto": "La cubierta del libro ha sido arrancada, pero todavía puede leerse el nombre de la autora. Es un libro sobre sexo y otros temas escandalosos que las mujeres leen en secreto. Si lo abres, ves que cada página está cubierta siempre con la misma palabra, escrita encima del texto con tinta espesa: «Asqueroso». Cuando te miras las manos ves que están cubiertas de tinta. Intentas limpiarte, pero la tinta no se va de la piel. Si utilizas el lavabo, te ves en el espejo justo en el momento en que la tinta comienza a salirte por los ojos, la boca y los oídos."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc38lahabi",
+    "name": "La Habitación del Sexo",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-habitacion-del-sexo.webp",
+    "system": {
+      "slug": "la-habitacion-del-sexo",
+      "orden": 38,
+      "ala": "sur",
+      "amenaza": "maternidad",
+      "aspecto": "Abuso",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-habitacion-del-sexo.webp",
+      "descripcion": "<p>La puerta es fina, alta y está forrada de cuero negro mate. La reluciente manilla negra tiene forma de una mano de mujer de dedos largos y delicados. La giras y abres la puerta.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Te encuentras en una habitación grande con un techo de estaño ornamentado, pintado de negro. La sala huele a miel y sudor. La madera del suelo es negra y las paredes están cubiertas de cuero negro mate y algunos candelabros de hierro negro con velas del mismo color. Pegado a una pared hay un camastro con correas en cada esquina y un colchón forrado de cuero negro. En el centro del cuarto ves una mesa circular hecha de ébano con un jarrón de cristal negro que contiene varias rosas negras. Al otro lado del camastro hay una silla de madera tallada forrada en terciopelo negro, situada encima de una tarima con cuatro peldaños negros. A sus pies hay una cuerda de seda negra enrollada.</p>",
+      "objetos": [
+        "Un camastro negro",
+        "Un ramo de rosas negras",
+        "Una silla de madera tapizada con terciopelo negro",
+        "Una cuerda de seda"
+      ],
+      "horrores": [
+        {
+          "nombre": "El ramo de rosas negras",
+          "texto": "Los pétalos de las rosas desprenden un olor dulce y sus espinas atrapan la luz. Al inspeccionar las flores de cerca resulta evidente que están pintadas de negro. Si te inclinas, las flores se abren y a su suave perfume se une el llanto de un niño que tiene hambre y que necesita la atención de su madre. El niño llora cada vez más fuerte, hasta caer en silencio."
+        },
+        {
+          "nombre": "La cuerda de seda",
+          "texto": "La cuerda está enrollada en el suelo. Es muy suave y ves varias marcas en sus extremos, como si se hubieran empleado en varias ocasiones para atarlas con fuerza alrededor de unas manos. Al tocar la cuerda surge una mujer atravesando una pared. Se parece a ti, pero es más guapa y tiene el vientre redondo, como si acabara de dar a luz. Te suplica que la estrangules, que la castigues como penitencia por sus pensamientos impuros. Te promete que a partir de ahora solo pensará en sus deberes de madre y en cómo convertirse en un recipiente puro para su descendencia. Solo te pide que la estrangules. Si te resistes, la mujer lo intenta contigo mientras te susurra que será más placentero si dejas de resistirte."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc39elcuar",
+    "name": "El Cuarto de las Criadas",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/el-cuarto-de-las-criadas.webp",
+    "system": {
+      "slug": "el-cuarto-de-las-criadas",
+      "orden": 39,
+      "ala": "sur",
+      "amenaza": "religion",
+      "aspecto": "Rituales",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/el-cuarto-de-las-criadas.webp",
+      "descripcion": "<p>La puerta de madera es de color gris oscuro. El marco es plateado y rugoso. El tirador está empotrado en la madera y no te das cuenta de que tiene forma de boca de animal hasta que alargas la mano y agarras uno de sus colmillos.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>La habitación apesta a incienso y perfume. Hay dos filas de catres de madera con mantas blancas y grises. Esparcidos sobre las camas ves diferentes objetos que han dejado las mujeres al vestirse a toda prisa: cintas, medias, botes de kohl, peines de bisutería, etcétera. Una de las camas está más cerca de la pared que las demás y ves una mancha oscura en el suelo bajo esta. Sobre cada cabecero hay una imagen de marfil de la Virgen, con una mano apuntando a su corazón expuesto y la otra al cielo. Parece que a la más cercana le falta una mano; debajo de la figura hay un mapa de la luna pintado en la pared.</p>",
+      "objetos": [
+        "Un bote de kohl",
+        "Una mancha oscura en el suelo",
+        "Una imagen rota de la Virgen",
+        "Un mapa de la luna"
+      ],
+      "horrores": [
+        {
+          "nombre": "El bote de kohl",
+          "texto": "El bote de cristal desprende un olor amargo. El maquillaje es grasiento y muy oscuro. Ves una pequeña brocha de plata pegada al lateral. Si te pones el kohl, te embarga una sensación de gran calidez y sientes como si flotaras. Tus pupilas se dilatan hasta que todo se vuelve borroso. Notas unas manos suaves y femeninas que acarician tu cuerpo mientras cantan en un idioma desconocido."
+        },
+        {
+          "nombre": "La imagen rota de la Virgen",
+          "texto": "La mano que falta está bajo la cama. Alguien ha limado la parte rota. Cuando te la acercas a la nariz, notas algo dulce y salado, como tus dedos cuando te das placer. Tu mirada salta de la mano a la imagen y ves que la sonrisa se tuerce en un gesto de desprecio. La Virgen te convence para que uses la mano como un consolador para romper tu himen y completar así el ritual que una antigua novia empleó para intentar quedarse embarazada. Trece mujeres desnudas entran en la habitación y empiezan a ponerse kohl entre ellas. Las mujeres y la Virgen te suplican que te unas a ellas mientras te prometen placer, venganza y cualquier cosa que desees a cambio de tu alma."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  },
+  {
+    "_id": "bbHabEsc40latorr",
+    "name": "La Torre Sur",
+    "type": "habitacion",
+    "img": "systems/barbazul/assets/rooms/la-torre-sur.webp",
+    "system": {
+      "slug": "la-torre-sur",
+      "orden": 40,
+      "ala": "sur",
+      "amenaza": "cuerpo",
+      "aspecto": "Incapacidad",
+      "thumb": "systems/barbazul/assets/rooms/thumbs/la-torre-sur.webp",
+      "descripcion": "<p>La recia puerta de roble tiene dos pomos de metal grueso que descansan entren los dientes de unas criaturas deformes. A través de las ventanas puedes ver el sol poniéndose en la lejanía, mientras sus rayos pintan el horizonte de carmesí y el viento sopla con más fuerza.</p><p>La habitación os llama. Entráis y la puerta se cierra a vuestra espalda.</p><p>Estás en el interior de la torre sur. Las sombras huyen de la lámpara que cuelga del techo y que se mece sin pausa de un lado a otro. El aire está viciado y la sensación de estar respirando el aliento de un muerto te hace toser. Las paredes están cubiertas de espejos de diferentes tamaños y estilos que te devuelven una imagen distorsionada de tu cuerpo. Sobre el sucio suelo de hormigón, en el centro de la sala, hay una solitaria silla y un afilado trozo de cristal a su lado. En una de las esquinas hay una palanca doblada.</p>",
+      "objetos": [
+        "Una lámpara colgada del techo",
+        "Una silla",
+        "Un trozo de cristal",
+        "Una palanca doblada"
+      ],
+      "horrores": [
+        {
+          "nombre": "La silla",
+          "texto": "El movimiento de la luz te deslumbra. El suelo de hormigón parece frío y despiadado. Dirías que la silla es el único lugar donde puedes pararte a descansar un rato. Si te sientas, te ves reflejada por todos los espejos que te rodean. Hasta el último de ellos muestra una imagen desfigurada en la que apareces como un monstruo contrahecho. Notas cómo la luz te marea cada vez más."
+        },
+        {
+          "nombre": "El trozo de cristal",
+          "texto": "La lámpara se balancea sobre el cristal, arrancándole con cada golpe de luz un centelleo multicolor. Cuando lo miras de cerca ves la imagen de una chica tan joven e inocente como tú, pero a la que le falta una pierna. Parece más triste de lo que pudieras describir con palabras y se acaricia el muñón de forma compulsiva. Entonces te dirige la mirada y dice: «Lo siento, pero la necesito. Me hace falta. De lo contrario, nunca me amará… y no podré salir nunca más de esta torre». El rostro de la mujer sigue igual de triste mientras te obliga a usar tu propia mano para cortarte la pierna con el filo del cristal."
+        }
+      ],
+      "escenaUuid": "",
+      "notasGuardesa": ""
+    }
+  }
+]
